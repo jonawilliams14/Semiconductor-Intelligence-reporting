@@ -1,16 +1,16 @@
 # Semiconductor Intelligence Report
 
-Generated: 2026-11-24T00:47:15.137120+00:00
+Generated: 2026-11-24T22:59:26.672036+00:00
 
 Tracked entities: 53
 
 ## What matters to conductor etch this week
 
 - **Intel 18A yields hit 70% as company signs Microsoft as EMIB customer - the first company to publicly commit to Intel's new packaging technology - Tom's Hardware** - Intel Foundry: roadmap progress points to leading-edge process complexity where conductor etch timing matters.
+- **Intel 18A Yield Hits 70%: First 18A-P Customer Unnamed - shattered.io** - Intel Foundry: roadmap progress points to leading-edge process complexity where conductor etch timing matters.
 - **Morgan Stanley Sets TSMC Target Price at NT$3,088, Bullish on 2nm Capacity Doubling and 42% Implied Upside - BigGo Finance** - TSMC: roadmap progress points to leading-edge process complexity where conductor etch timing matters.
 - **UMC announces new 22nm wafer fab in Singapore - Singapore Economic Development Board (EDB)** - UMC: roadmap progress points to leading-edge process complexity where conductor etch timing matters.
 - **Microsoft Will Use Intel EMIB Packaging for Azure Silicon, but Release Omits Chip and Date - Tech Times** - Intel Foundry: advanced packaging expansion can reshape adjacent process demand and customer priority.
-- **New AI chip made using Samsung's 2nm tech uses just 5 watts of power - SamMobile** - Samsung Foundry: roadmap progress points to leading-edge process complexity where conductor etch timing matters.
 
 ## Ranked signals
 
@@ -23,6 +23,15 @@ Tom's Hardware reports that Intel 18A yields hit 70% as company signs Microsoft 
 roadmap progress points to leading-edge process complexity where conductor etch timing matters.
 
 Source: Tom's Hardware | Date: 2026-11-19
+
+### 94 - Intel Foundry - EUV roadmap
+
+[Intel 18A Yield Hits 70%: First 18A-P Customer Unnamed - shattered.io](https://news.google.com/rss/articles/CBMijgFBVV95cUxNeklaRFI5QjByTGQtWTNDcTk0WHZkSVFLTkN5dFpaUjRydVp4dTdRbUtwd29aXy1aZjNiMHZwMlBZYl9jVU05ZTNlMEI5MzFQTTJkUWFZenVHMXRFR2Z6MjRPamE3YkFKdHVvcmpjZ3dOc21ER2tPblN2TDZzN1pvS1A2VVBzQlJ6RWhGTmF3?oc=5)
+
+shattered.io reports that Intel 18A Yield Hits 70%: First 18A-P Customer Unnamed. Intel Foundry:
+roadmap progress points to leading-edge process complexity where conductor etch timing matters.
+
+Source: shattered.io | Date: 2026-11-20
 
 ### 92 - TSMC - Fab announcements
 
@@ -54,15 +63,23 @@ demand and customer priority.
 
 Source: Tech Times | Date: 2026-11-18
 
-### 83 - Samsung Foundry - Foundry customer wins
+### 85 - Intel Foundry - Advanced packaging
 
-[New AI chip made using Samsung's 2nm tech uses just 5 watts of power - SamMobile](https://news.google.com/rss/articles/CBMijgFBVV95cUxNOEVqbXExZ3BSZ2R4cmlFeFpkWHB2M2Itb0RxVUJveHJTWk10djhYeHZ6V3p6WFB2M2ZrUXFkdVBVcW11bmVmTmFCeTlUVl92ckFJaXFvRzhBVVdmWEpUTDd3RXZ4TjY5SzVGRUd2SGNRZEJnN1lfT0xmcVI2LU9iR0JCaGdqeHlTRzRYTlhB?oc=5)
+[Microsoft Picks Intel EMIB for Azure: 4 Techs, 0 Dates - shattered.io](https://news.google.com/rss/articles/CBMijgFBVV95cUxOY3M4YzBDUHZDcThTNlRhYlBfU2dnd2dnSjdCSUtfMTlVVkdUQ09obVZMSjhSdE1pM3JzdlpHRWVWNk5wSUsxWG5UaFFVMWctWm16R0dieHlFekZvQnNycjFKSFRTeUlRaGFkOGNpeVIzeUJ6c0Q2SFVnWV9hdFNBOVRRNUx3TEgzaFozTHZn?oc=5)
 
-SamMobile reports that New AI chip made using Samsung's 2nm tech uses just 5 watts of power.
-Samsung Foundry: roadmap progress points to leading-edge process complexity where conductor etch
-timing matters.
+shattered.io reports that Microsoft Picks Intel EMIB for Azure: 4 Techs, 0 Dates. Intel Foundry:
+advanced packaging expansion can reshape adjacent process demand and customer priority.
 
-Source: SamMobile | Date: 2026-11-10
+Source: shattered.io | Date: 2026-11-20
+
+### 83 - Intel Foundry - EUV roadmap
+
+[Intel (INTC) Q1 2026 Earnings Call Transcript - Fortune](https://news.google.com/rss/articles/CBMiYEFVX3lxTE8yUDZ1UVdPM3d1SGlxcHl2MWUzU2pDc0hyRHdmeFpTOEF3SkZsaUpteEszQkxjUlQ2QnFJaDJSUXBUWWZuQl9FRVNmVDZDOWJiSVhWU1EwSHBWMmdxVGRrUA?oc=5)
+
+Fortune reports that Intel (INTC) Q1 2026 Earnings Call Transcript. Intel Foundry: roadmap
+progress points to leading-edge process complexity where conductor etch timing matters.
+
+Source: Fortune | Date: 2026-11-19
 
 ### 82 - Google TPU - AI accelerator demand
 
@@ -74,15 +91,15 @@ constraints and etch-intensive foundry demand.
 
 Source: TrendForce | Date: 2026-11-18
 
-### 82 - Google TPU - AI accelerator demand
+### 80 - SK hynix - CapEx changes
 
-[[News] Google Marks First 4-TPU Year with 8tx and 8i Max, as 8i Max Doubles HBM Bandwidth to Tackle Memory Wall - TrendForce](https://news.google.com/rss/articles/CBMi7gFBVV95cUxObGZ0c3hqVWp0aWdOa20xTDJrOE1KQmNXdjlHbG5qR0pyWjFkZmh3Zk1ENV9hQnlzdi16OXdNa3pEUHR0aWpxaHdxcE5PWGZFY1Q4bUhJRVE4NTIyZUh6bno0dWxHU3ZYa05sRTktb1F4c2s5U0tmVTNCTDUtTVZ2OVhGaFdUYm55cTFHeWs3MVllNXNwUHViX1MwTElfYnlSWWhBMDBRbE5DbEYtQnpXSU5PV0Ztc3NZazBnR2tKR0Joc2tOcVpKRU13SkNmSm8yOG5BZHVLNER0NlVLekpYMmtKQzZnTWZ3WWZlNUxn?oc=5)
+[Huang's Return Calms 2 HBM Giants: Samsung, SK hynix - shattered.io](https://news.google.com/rss/articles/CBMilwFBVV95cUxNdjAyc053YVFrVXUwQ0Z6SWhFUmtqTFR5ZW55ZU5BMTNfMTduQTU2ZFZxV0R3S29kUG90SndYcFNLeUp1ODR0NU8xVWIzR2VFVEtaWndackF6X1hMektsdHRDSi1FbUpOWVJsNUdPYkJOU0hIbExmVzYwRlh4NkxyWFpyVnJLX2oyR3Naa0s5NDVuU3VGeDR3?oc=5)
 
-TrendForce reports that [News] Google Marks First 4-TPU Year with 8tx and 8i Max, as 8i Max
-Doubles HBM Bandwidth to Tackle Memory Wall. Google TPU: AI accelerator momentum is a leading
-indicator for CoWoS/HBM constraints and etch-intensive foundry demand.
+shattered.io reports that Huang's Return Calms 2 HBM Giants: Samsung, SK hynix. SK hynix: HBM
+demand can pull advanced DRAM capacity and packaging intensity forward, lifting conductor etch
+relevance.
 
-Source: TrendForce | Date: 2026-11-10
+Source: shattered.io | Date: 2026-11-24
 
 ### 79 - TSMC - Advanced packaging
 
@@ -92,26 +109,6 @@ Crypto Briefing reports that TSMC signs seven-year deal with Xintec to expand Co
 TSMC: advanced packaging expansion can reshape adjacent process demand and customer priority.
 
 Source: Crypto Briefing | Date: 2026-11-13
-
-### 79 - Intel Foundry - EUV roadmap
-
-[Intel Can Catch Taiwan Semiconductor on Physics, Not Economics - 24/7 Wall St.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNN0dUOWFhVzhyR0RRQlJvX3BxSGxHLU1WWG1UOEwxbGIwd3VxWHdaMThxaWRkVFk0ZFJhMzg4Wl9SUVNnRlBaSDk4bUNHYTNaQTZVY0RoTFV1NUE3Q2V3V3JYcWlmS2VGYzlxbzZ3OXM1cjJ6d3diQUtxd1FRakdwa2p1ODM0MXlQVmx1eFpBaXMxaTBqUy0zSnJ5bV9qRHFiM1oxUzFEQ3I?oc=5)
-
-24/7 Wall St. reports that Intel Can Catch Taiwan Semiconductor on Physics, Not Economics. Intel
-Foundry: roadmap progress points to leading-edge process complexity where conductor etch timing
-matters.
-
-Source: 24/7 Wall St. | Date: 2026-11-10
-
-### 79 - Intel Foundry - EUV roadmap
-
-[Intel Can Catch Taiwan Semiconductor on Physics, Not Economics - Yahoo Finance](https://news.google.com/rss/articles/CBMiowFBVV95cUxOaHhlSEUwYkpDS0YtN0l0U1ZUQkhWM2M3dVZpTzBkSEd1LTByZTNpNm41N1c4WFpkVElxLWtoOVdndjNmVkV0X2RydG9xSGRxZnN6eUtjUmRLXzBiYWlOMlYtbXRNZUVybmViLUNqanNmdWlka2hPQlBCTDdXY0l2a0RZWUtIX3FhNjZPWHlVaTE1cER2OVhBZ3BPSDlfb2ZzQU9v?oc=5)
-
-Yahoo Finance reports that Intel Can Catch Taiwan Semiconductor on Physics, Not Economics. Intel
-Foundry: roadmap progress points to leading-edge process complexity where conductor etch timing
-matters.
-
-Source: Yahoo Finance | Date: 2026-11-10
 
 ### 78 - NVIDIA - AI accelerator demand
 
@@ -184,26 +181,6 @@ can reshape adjacent process demand and customer priority.
 
 Source: TrendForce | Date: 2026-11-11
 
-### 75 - Samsung Foundry - Advanced packaging
-
-[Samsung's 3D Cube-H Packaging Technology Could Be Ready by Early 2027 - SammyGuru](https://news.google.com/rss/articles/CBMilAFBVV95cUxOSHN1aXBsUFpCOTU3VDdEd1Z0ZXVPd0Z2RnpaTzZMeWE2bzdXUzdWVkhmT002S0tTV051RUxTbEpSc0thaHpSdFlGMUd0TjkzQmJZZG9MSmdhTVVEdUFFQ3NZeHp4MnZGT2p4MXQ0Z20wSDJYaHNWbDEtbW0yd21SU201dGpzN05DbVlfS1NCbGFxVGNO?oc=5)
-
-SammyGuru reports that Samsung's 3D Cube-H Packaging Technology Could Be Ready by Early 2027.
-Samsung Foundry: advanced packaging expansion can reshape adjacent process demand and customer
-priority.
-
-Source: SammyGuru | Date: 2026-11-10
-
-### 75 - Intel Foundry - Advanced packaging
-
-[Intel: Valuation Meets Reality, Product Cycle Decides Next Move - Seeking Alpha](https://news.google.com/rss/articles/CBMipAFBVV95cUxPT1VfYWFfcmFCSHFLSHVUYVFVcW5HcEZTNmlibXpFVk0zRjJjM0V6RUF4c0U5Zzc5R0ZacUNhWkZKdTQwcUdIOTlHVEFZSzZFd1U2OE5jd1puN3VuZWhIZEd0LVpMM1FsV082RTdka1R6RUdZV08zWGNwWFIyNXE1T0p3ZGhkR1Z4SWE1dlpHMTdBOFg3ZWpXQ0xvdkthbmlWNmo4OA?oc=5)
-
-Seeking Alpha reports that Intel: Valuation Meets Reality, Product Cycle Decides Next Move.
-Intel Foundry: advanced packaging expansion can reshape adjacent process demand and customer
-priority.
-
-Source: Seeking Alpha | Date: 2026-11-21
-
 ### 75 - SK hynix - CapEx changes
 
 [South Korea's SK Hynix to Pour approximately $449 Billion Into Yongin, Completing 4 Fabs by 2033 - 12 Years Ahead of Schedule - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTFBjTUNnSmp4c0pGSUgxdXdjeWFGREpWa0dsTDhQamR6V3NkVFNVb0lVVFA3UE5NWG1aX1hocHBtWHhNdlBvdU9Za0JEdDZZS3ZiR01BVWkwNXJRT2o0emV4d1hRbXd3SzU1Z0E3aGdCMXdYc0RrdHc?oc=5)
@@ -223,6 +200,16 @@ language is a direct read-through to WFE budgets, timing, and tool allocation.
 
 Source: explainx.ai | Date: 2026-11-16
 
+### 73 - Samsung Electronics - NAND / DRAM pricing
+
+[BofA Warns NAND Spot Prices Down 20%; Samsung Electronics and SK Hynix Plunge Together as KOSPI Drops 3% - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE5zQ2FXd0hCR3RJWGs4dk04LWRKMkxURTl0TEVfMElMVnFPSFZmN0hqUzNMbl8xOXlra2syaVBJVXhFZHNIX1ZUeDhuVXBsREY3RTdnZ19Jc201TnZnRlBseUlqVU1rc3NMXzNSSHZ0YnYyQmVtTVE?oc=5)
+
+BigGo Finance reports that BofA Warns NAND Spot Prices Down 20%; Samsung Electronics and SK
+Hynix Plunge Together as KOSPI Drops 3%. Samsung Electronics: memory price and utilization
+momentum help estimate when deferred etch demand may return.
+
+Source: BigGo Finance | Date: 2026-11-15
+
 ### 73 - SK hynix - HBM demand
 
 [Moody's: Samsung & SK Hynix, 2 AI Memory Winners - shattered.io](https://news.google.com/rss/articles/CBMinAFBVV95cUxNNF9YRDFuWlBBeFprX3Nka1pzdU0taUdxc1dEd01OeTJHUGZIazFWclBiam1hSHZxUGhKd1oxMHF1MV9OeWJaVEtRWGlQUTc1TzB1N3BwS0ctUzRvLUg5cFNsTmlvcHM3eGRGZ1dQSF8zMmtPR3A1QmdLZXpnWmNraFBtWk12ellLZVBmOUF6bGpfb2Q0SnN4VFdXT0U?oc=5)
@@ -232,26 +219,6 @@ can pull advanced DRAM capacity and packaging intensity forward, lifting conduct
 relevance.
 
 Source: shattered.io | Date: 2026-11-21
-
-### 73 - Western Digital - NAND / DRAM pricing
-
-[Can Toshiba's Expansion Lower Hard Drive Prices, and What Does It Mean for Western Digital, Seagate and Kioxia? - TradingKey](https://news.google.com/rss/articles/CBMizAFBVV95cUxNQ2FGZXJnUXJHcmQzS1BtR0dPd1ZBT1k2OTBZWkxQdmNFSnltclF0RGhFdXZ4QmZZMGptTkkzSmQ3M1ZWdi1nUTRYMVVwWWZOeS04WGZZaTN2NlVPWXZ2ZVBfZU0yQnVwekExZUxraTNmdzZiVmRqd2M0emJfalRONjNIcm9ST29nZlBiZkJsY0lTd0dpWjVqZ0U3a1FmX0FaVkJDWTVoN091NUp6dlJBakhzVHRsNmdIYURtdEg1RmV0bWtvVmxZRDQzSDI?oc=5)
-
-TradingKey reports that Can Toshiba's Expansion Lower Hard Drive Prices, and What Does It Mean
-for Western Digital, Seagate and Kioxia?. Western Digital: memory price and utilization momentum
-help estimate when deferred etch demand may return.
-
-Source: TradingKey | Date: 2026-11-21
-
-### 72 - Texas Instruments - Fab announcements
-
-[Will Texas Instruments' 2027 Pricing Strategy Lift Profitability? - Yahoo Finance](https://news.google.com/rss/articles/CBMipwFBVV95cUxQTjc1RVlFVDBvRmtQaUxFTm5GSDNLYUd5N3Bzd1c3b0lXWTFKVUwxUVg1NFB5TWkta0hRYzJ2Tm1YXzQyeWcwa2Vwd2x3LW1HVDJPa0xfNXdhQ2ZEUVNqeXNyVzlxNzM5WVE3VnNmMWkwcW9LaW02azBwWGFlSnZscW00MU5vMDA5X3R1Wm0wOG9acGpYQU9iMGdKTGxoYjl3SXlpVGV3bw?oc=5)
-
-Yahoo Finance reports that Will Texas Instruments' 2027 Pricing Strategy Lift Profitability?.
-Texas Instruments: memory price and utilization momentum help estimate when deferred etch demand
-may return.
-
-Source: Yahoo Finance | Date: 2026-11-12
 
 ### 72 - Cerebras - AI accelerator demand
 
@@ -273,16 +240,6 @@ demand.
 
 Source: CASRAI | Date: 2026-11-16
 
-### 70 - SK hynix - CapEx changes
-
-[SK hynix sets record 31 trillion won capex on AI chip boom, eyes more in 2024 - Chosunbiz](https://news.google.com/rss/articles/CBMiekFVX3lxTE5yeVpQSGdlWFBDOHlsX0FwRThIWE4ydFNOLWxURHYxSWNxMzlHVXdYLVhOXzMtb1FWbzdwZ0FLTFFOZlVuc2pTZEVHdXptTnBoSlJRU0Z4U3M5d0tMdWdXREh0elR2eC1YSTRNajNsTS1McDRFMHZPQUJR0gGOAUFVX3lxTE1qYmxrenRjQVF2aUc4UnRFZFpsV0hNeUZOeE9kbVByUEVoZjFOR2ZES0pMdkc5d1l6RkZ3Nm8tVEdqcTdLeWtMM3RKcE5IRzZ5R0R3ZzJ4T010UE9VOUxkdkJ4dXFVMFhjallyOEdfUHNjZnhnN19pX1FjQVZzQVdhWUw1YzdUdU5fdkRtMHc?oc=5)
-
-Chosunbiz reports that SK hynix sets record 31 trillion won capex on AI chip boom, eyes more in
-2024. SK hynix: CapEx language is a direct read-through to WFE budgets, timing, and tool
-allocation.
-
-Source: Chosunbiz | Date: 2026-11-16
-
 ### 68 - NVIDIA - AI accelerator demand
 
 [[News] NVIDIA without Huang: New Tests Ahead as AMD Eyes Gains, TSMC Finds a Cushion and Memory Giants Weigh Risks - TrendForce](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQdTRhdUVYdVRzQkxqa2xxYVpUTVZOZW53TDIxX2NWc21GTjV4OS02R3JOR25GUDQ1Q1hXWXZEZUduVWNieldRSjJJc3RvaDQwNnZ3MUJVaG9BVWlOV2UxSUVoX2Q5R0otdE5RUEpCZXJ1MjJ2NXMta2JtVXV4eEkxbW1abGtwQmNLU09EZGV0cHVQclAxVjE1QWp1bE9JbHJURUVCd29NTGlZdGF0QVFUdUtkbm9waE0tWGdsc2xXRGJmUXdCdndyQXZyTHZ0NkJTUXBvcGJLOTBtM0RXbFdIRGNGV09faXJsNGc?oc=5)
@@ -303,6 +260,16 @@ packaging capacity, and advanced-node etch pull.
 
 Source: TradingKey | Date: 2026-11-12
 
+### 68 - Google TPU - AI accelerator demand
+
+[Expert Takeaways: TPUs> 2026-2027 TPU volume: Total… - Longbridge](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5CN1U2MXJHUWxIUDRmSDFmZ3pDcHgtV1NlQkFDWTQwc1dpcHJ2c29mWWZiS3VJRHNEbDNGbWpLRnFwbFNwTFVnZXF1UVc3OUdHRWVKa3d6M2tTWGN0?oc=5)
+
+Longbridge reports that Expert Takeaways: TPUs> 2026-2027 TPU volume: Total…. Google TPU: AI
+accelerator momentum is a leading indicator for CoWoS/HBM constraints and etch-intensive foundry
+demand.
+
+Source: Longbridge | Date: 2026-11-23
+
 ### 68 - Cerebras - AI accelerator demand
 
 [AI giant and Nvidia rival Cerebras readies Latin America launch - behind the plans - BNamericas](https://news.google.com/rss/articles/CBMivAFBVV95cUxPbVhIR2lpTnJ5WUN4MW1hYkpZRjlWaHpoWUVkSlJQSXhqVUxzbldka212ZnNJRXZ3LW4zLXR6Z29XQzY0U295Sk9uRWkzbW1hQ1hSRnM2UW5uLS1DUUJid200VGdZRUVXNHVxV3N3aEduSFEteWFtNzN4clJyVjdCRlFjUDZRTEplakVjS1MzRU16dXBqU0tTWWlwaGtxQ0dta3RqS0pMR3Rnbk1YeGh2TDFkZy1OcmlmSnJtNg?oc=5)
@@ -315,23 +282,13 @@ Source: BNamericas | Date: 2026-11-13
 
 ### 68 - Credo Technology - AI accelerator demand
 
-[Credo Technology Group Holding Ltd - Investor Relations - Credo Technology Group Holding Ltd - Investor Relations](https://news.google.com/rss/articles/CBMiY0FVX3lxTFAycWpxcmFHWVNOeS1scHI3Vkhidjhyb2NWZmt4NlhYWlJxNE9fSXZZbXczMTBHRGtKcEhOTTBpakxVNEZCSkpUaUU2X0d4b1kwMm80MmJwcElwQnl2MTR1Y18tdw?oc=5)
-
-Credo Technology Group Holding Ltd - Investor Relations reports that Credo Technology Group
-Holding Ltd - Investor Relations. Credo Technology: AI accelerator momentum is a leading
-indicator for CoWoS/HBM constraints and etch-intensive foundry demand.
-
-Source: Credo Technology Group Holding Ltd - Investor Relations | Date: 2026-11-20
-
-### 68 - Credo Technology - AI accelerator demand
-
 [Credo Technology Group Holding (Nasdaq:CRDO) - Stock Analysis - Simply Wall St](https://news.google.com/rss/articles/CBMikwFBVV95cUxNZ0IwWDZ0ZGpmM0h3S24yZ0tsQkVrcUFCWDlGckJtQlk5ajJhWkNxckNVY2EtUXByLS1xZk5DMkprcEw5Qkt6MTBYNVBaQXJxdWplVjlfaVMwSTBmYk5lR1FMaC1iTTV1aDZDUUJJMEtZUUhYTzVLQXZpc3JuS1lkczBnX2JPUXNvU25JQjdZd3FIVW8?oc=5)
 
 Simply Wall St reports that Credo Technology Group Holding (Nasdaq:CRDO) - Stock Analysis. Credo
 Technology: AI accelerator momentum is a leading indicator for CoWoS/HBM constraints and etch-
 intensive foundry demand.
 
-Source: Simply Wall St | Date: 2026-11-21
+Source: Simply Wall St | Date: 2026-11-22
 
 ### 67 - Samsung Foundry - Foundry customer wins
 
@@ -353,16 +310,6 @@ ramp timing, layer complexity, and tool pull-ins.
 
 Source: GlobalFoundries | Date: 2026-11-13
 
-### 66 - Tower Semiconductor - Fab announcements
-
-[Tower Semiconductor (Nasdaq:TSEM) - Stock Analysis - Simply Wall St](https://news.google.com/rss/articles/CBMihAFBVV95cUxQVmFhYlBseWxHLVN6R21pWDdCUGFmbjVEUVYyYi10SUtPZ0FZaXU4cFBPN3RmdlBTLXptd3YxTzRuN0ZYRXIyRDhNam5MZTFzVURzSDFxWVU0bHNBLTFnNlFOT3FVck5kcktubElfdWN2SGszZWllRF9sQjNRWlp4OXpWd00?oc=5)
-
-Simply Wall St reports that Tower Semiconductor (Nasdaq:TSEM) - Stock Analysis. Tower
-Semiconductor: fab and capacity signals should be checked for ramp timing, layer complexity, and
-tool pull-ins.
-
-Source: Simply Wall St | Date: 2026-11-21
-
 ### 66 - Texas Instruments - Fab announcements
 
 [Texas Instruments Inc Stock (TXN) Moved Down by 3.21% on Nov 16: Key Drivers Unveiled - TradingKey](https://news.google.com/rss/articles/CBMiigFBVV95cUxNN1BXNjBKaWNObzl3VC0zZ1N3REktY0hiVjd1bER2dF94WHBYUUpPaUtfWnRMQ1FzdmFHaDhHSVRhTXNtWElCRllfVmZ5eERIbFd6aGdoc1hVTEJWak9jNjNfbDJCLWVqNVFxdjZKOFlVRFJpREl6MG9RYWNzODRnM1o3bjBOZ3k3a1E?oc=5)
@@ -372,6 +319,26 @@ Drivers Unveiled. Texas Instruments: fab and capacity signals should be checked 
 layer complexity, and tool pull-ins.
 
 Source: TradingKey | Date: 2026-11-16
+
+### 66 - Texas Instruments - Fab announcements
+
+[Missed Texas Instruments' 85% Run? What Holders Had To Believe - Simply Wall St](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNRE1WclhGbWpEWDJVajhSR2VYcWw2R2lSRG8tLW1ORW9BQmlNS085WWRmeWh6MG5rWTFRQUJCX1BXLVZsb2EyblZqT1BZMlNfbWFDRzB2RkYyNDVkeENJcWNJd0ZBQ0ZZd2Vfdm5KYWlwTWtLSnM1Vk9uc24yYUp2SnNxdXo1TlhwcjE5Z3ctWFp4WWlGOERnVGg3ZU1KX2wtNHlWdGoxZENST2lOV0RGYnRXTFR3dGpmZjU3YjZsTmU1VTRFc2FpeFo0MWVLOVV2MHhoejdQRVB4cHNE0gHcAUFVX3lxTE1ETVZyWEZtakRYMlVqOFJHZVhxbDZHaVJEby0tbU5Fb0FCaU1LTzlZZGZ5aHowbmtZMVFBQkJfUFctVmxvYTJuVmpPUFkyU19tYUNHMHZGRjI0NWR4Q0lxY0l3RkFDRll3ZV92bkphaXBNa0tKczVWT25zbjJhSnZKc3F1ejVOWHByMTlndy1YWnhZaUY4RGdUaDdlTUpfbC00eVZ0ajFkQ1JPaU5XREZidFdMVHd0amZmNTdiNmxOZTVVNEVzYWl4WjQxZUs5VXYweGh6N1BFUHhwc0Q?oc=5)
+
+Simply Wall St reports that Missed Texas Instruments' 85% Run? What Holders Had To Believe.
+Texas Instruments: fab and capacity signals should be checked for ramp timing, layer complexity,
+and tool pull-ins.
+
+Source: Simply Wall St | Date: 2026-11-24
+
+### 63 - Samsung Foundry - Foundry customer wins
+
+[Samsung promotes 8 foundry experts in push to strengthen competitiveness - Chosunbiz](https://news.google.com/rss/articles/CBMijgFBVV95cUxPU040aUxFY1VsR21DRDlyd2h1bjhUMkJCNjNWQmc2S1FhMGxUMTZpV3ROTVBnUDJ6MTJLMm5TaFlCaldURTJ1dXY3dFEwck1RUlZhbmsxWm9BZGZwS1RhN0cwelpINFFFekZNdndyd0o5VGVYNUpaaGVzYmVHWEVvTXgwRExlRkJfLTdqa2tn0gGOAUFVX3lxTE9TTjRpTEVjVWxHbUNEOXJ3aHVuOFQyQkI2M1ZCZzZLUWEwbFQxNmlXdE5NUGdQMnoxMksyblNoWUJqV1RFMnV1djd0UTByTVFSVmFuazFab0FkZnBLVGE3RzB6Wkg0UUV6Rk12d3J3SjlUZVg1SlpoZXNiZUdYRW9NeDBETGVGQl8tN2pra2c?oc=5)
+
+Chosunbiz reports that Samsung promotes 8 foundry experts in push to strengthen competitiveness.
+Samsung Foundry: fab and capacity signals should be checked for ramp timing, layer complexity,
+and tool pull-ins.
+
+Source: Chosunbiz | Date: 2026-11-24
 
 ### 55 - STMicroelectronics - Automotive and edge silicon
 
@@ -392,16 +359,6 @@ Infineon: automotive and power-semiconductor demand can influence specialty fab 
 mature-node etch utilization.
 
 Source: digitimes | Date: 2026-11-11
-
-### 55 - Renesas - Automotive and edge silicon
-
-[Renesas Electronics (TSE:6723) Stock Forecast & Analyst Predictions - Simply Wall St](https://news.google.com/rss/articles/CBMikwFBVV95cUxOYzltSDZqblRmUnlVWkJxLTVRVldzb05qS0o0M2lfTGZLUVEzWUY2ODB0bDBKVWtVc0VobVpTTXRxVmx0dkF0TnV3S205TlV1WGFzNlI1azF6Y181Z3ZUNlBSd2NfQUZsdVpIMWdFb2QzdGhXVFRXUVJRdWVhYjhrckhSNXBNU1ZfNGtwRWRfQlRkYnM?oc=5)
-
-Simply Wall St reports that Renesas Electronics (TSE:6723) Stock Forecast & Analyst Predictions.
-Renesas: automotive and power-semiconductor demand can influence specialty fab loading and
-mature-node etch utilization.
-
-Source: Simply Wall St | Date: 2026-11-19
 
 ### 54 - Apple Silicon - GPU / CPU roadmaps
 
