@@ -1,6 +1,6 @@
 # Semiconductor Intelligence Report
 
-Generated: 2026-11-25T22:28:06.977732+00:00
+Generated: 2026-11-26T22:16:34.010098+00:00
 
 Tracked entities: 53
 
@@ -9,7 +9,7 @@ Tracked entities: 53
 - **Intel 18A yields hit 70% as company signs Microsoft as EMIB customer - the first company to publicly commit to Intel's new packaging technology - Tom's Hardware** - Intel Foundry: roadmap progress points to leading-edge process complexity where conductor etch timing matters.
 - **Intel 18A Yield Hits 70%: First 18A-P Customer Unnamed - shattered.io** - Intel Foundry: roadmap progress points to leading-edge process complexity where conductor etch timing matters.
 - **Microsoft Will Use Intel EMIB Packaging for Azure Silicon, but Release Omits Chip and Date - Tech Times** - Intel Foundry: advanced packaging expansion can reshape adjacent process demand and customer priority.
-- **Microsoft Picks Intel EMIB for Azure: 4 Techs, 0 Dates - shattered.io** - Intel Foundry: advanced packaging expansion can reshape adjacent process demand and customer priority.
+- **AI Chip Shortage: TSMC 2nm Hits 8% of Revenue in Q3 - shattered.io** - TSMC: roadmap progress points to leading-edge process complexity where conductor etch timing matters.
 - **Intel (INTC) Q1 2026 Earnings Call Transcript - Fortune** - Intel Foundry: roadmap progress points to leading-edge process complexity where conductor etch timing matters.
 
 ## Ranked signals
@@ -43,14 +43,14 @@ demand and customer priority.
 
 Source: Tech Times | Date: 2026-11-18
 
-### 85 - Intel Foundry - Advanced packaging
+### 86 - TSMC - Fab announcements
 
-[Microsoft Picks Intel EMIB for Azure: 4 Techs, 0 Dates - shattered.io](https://news.google.com/rss/articles/CBMijgFBVV95cUxOY3M4YzBDUHZDcThTNlRhYlBfU2dnd2dnSjdCSUtfMTlVVkdUQ09obVZMSjhSdE1pM3JzdlpHRWVWNk5wSUsxWG5UaFFVMWctWm16R0dieHlFekZvQnNycjFKSFRTeUlRaGFkOGNpeVIzeUJ6c0Q2SFVnWV9hdFNBOVRRNUx3TEgzaFozTHZn?oc=5)
+[AI Chip Shortage: TSMC 2nm Hits 8% of Revenue in Q3 - shattered.io](https://news.google.com/rss/articles/CBMihAFBVV95cUxOdVY3VkJrY1d2VFhES2NoWkRSTEFUMTZzYkRMSjF0Ml9Ga2JIaHl6akJrXzZLa3ltUG8zbE1BSmEyazd2UmtQN0IyZlhsOXM5OGxXTUM5c2ExRHYwZjlneVlMdU1GeTdGdWJRM0lTRS16RmhwUHpkdUVRNm1LZmx3XzhMT0w?oc=5)
 
-shattered.io reports that Microsoft Picks Intel EMIB for Azure: 4 Techs, 0 Dates. Intel Foundry:
-advanced packaging expansion can reshape adjacent process demand and customer priority.
+shattered.io reports that AI Chip Shortage: TSMC 2nm Hits 8% of Revenue in Q3. TSMC: roadmap
+progress points to leading-edge process complexity where conductor etch timing matters.
 
-Source: shattered.io | Date: 2026-11-20
+Source: shattered.io | Date: 2026-11-26
 
 ### 83 - Intel Foundry - EUV roadmap
 
@@ -103,16 +103,6 @@ Source: BigGo Finance | Date: 2026-11-16
 
 ### 78 - Microsoft Maia - AI accelerator demand
 
-[Microsoft Picks Intel EMIB to Package Future Azure Silicon - The Futurum Group](https://news.google.com/rss/articles/CBMimAFBVV95cUxPYU5id1pGX0dlXzRYV0FvMW9YLV94TGl4eWFMMEx4WFFGajFBaEtmQUZMMXMyM3RodWFYUEFGejN3eWYtV21aQkRLNlZIV24zYjBRNENFeW5hOEM3TDE0Z0hkaDhtVVJHYTdVOHVOc2tuVjZpQnpxRkExMFV1TWNWOGEyQlVQYUlmOGEtZ2pkaHBFQXJoZzZKaA?oc=5)
-
-The Futurum Group reports that Microsoft Picks Intel EMIB to Package Future Azure Silicon.
-Microsoft Maia: AI accelerator momentum is a leading indicator for CoWoS/HBM constraints and
-etch-intensive foundry demand.
-
-Source: The Futurum Group | Date: 2026-11-23
-
-### 78 - Microsoft Maia - AI accelerator demand
-
 [Microsoft Picks Intel EMIB for Azure Silicon, and the Substrate Becomes the Constraint | by Noah Bean | Nov, 2026 - Medium](https://news.google.com/rss/articles/CBMiywFBVV95cUxQYXZycFU1R2FxNXBVNV9OSzgyS2YxalZOME5Ca1ZQbjdmdDFibFBCMC1tWGI2TmduLTJvYjBVcnpiVHVRWEZlWUhvVVpoeDlGZF9YY1dxSHRVQXN4VjlYYUhTeGdOUmVfYkttWkZWVEJuekVKOEpBWWJ1TzluSTlLb2JUYTd6LTFnS0hCRUR3TGdhTDVwbFhQOV9UdHBTQ01CaWpKT2IxQ2lXbHRGeVdHRkRXUHE0UW9BY3BZSkxyY3dVQjdQUUJwM1lUVQ?oc=5)
 
 Medium reports that Microsoft Picks Intel EMIB for Azure Silicon, and the Substrate Becomes the
@@ -141,35 +131,14 @@ estimate when deferred etch demand may return.
 
 Source: 24/7 Wall St. | Date: 2026-11-19
 
-### 76 - SMIC - Fab announcements
-
-[SMIC: Full capacity is just the appetizer; price hikes are the main event? - Longbridge](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5hbXlYeTh6R3pyZFJmbTZPMEJHOHV6UVNuMUxWbHZhTVFremp2cC1OZ0o5WHdDeWxHZDZ6MlY0dGFjUlVPZGFiek5yTmpDWXNxUWlBSElMYmk5dFk?oc=5)
-
-Longbridge reports that SMIC: Full capacity is just the appetizer; price hikes are the main
-event?. SMIC: fab and capacity signals should be checked for ramp timing, layer complexity, and
-tool pull-ins.
-
-Source: Longbridge | Date: 2026-11-12
-
-### 73 - SK hynix - HBM demand
-
-[SK hynix vs Micron: Which AI Memory Player Has the Edge? - TradingView](https://news.google.com/rss/articles/CBMirwFBVV95cUxQdDZXX1Z3Y2cyLVNLazVmdnYxMVRnZ2pYODRlSHlJT3IyeHNlV2haclB6dlozWVRGMmlFVUFpTHpVdVNZT2JpdTJwLTFIT3VsOWxwdFdpMjJsX1NoSVMxWE9VTUUyQ014dVhpb0Q0a1pXUnhDX0o4YnBfdEY2SDd1T0wwZzM3NWljNzQydDBLMGJOTHBRSGtfSVVGOVZySlpLN01tcHhWc29acDZGWVo4?oc=5)
-
-TradingView reports that SK hynix vs Micron: Which AI Memory Player Has the Edge?. SK hynix: HBM
-demand can pull advanced DRAM capacity and packaging intensity forward, lifting conductor etch
-relevance.
-
-Source: TradingView | Date: 2026-11-25
-
 ### 73 - Kioxia - NAND / DRAM pricing
 
-[SK Hynix will convert Kioxia bonds and become its top shareholder - Startup Fortune](https://news.google.com/rss/articles/CBMimAFBVV95cUxNb1BPTHVNZWZBNHF2ODhpUGF5eTRrMC1GY1FBRkJZSGJxOW5udUhIalMzQnBZRnhGUmlqMFF2c2s3Nl9wV0YxRldsalZzdzRwN201OWo4azNfNmxIN0VVejZGLTh5QnZaZ0lrbFo1V0RkZGptdGUyeEtnRkFTOEVGTXN3X3JoUXdncG11SzUtZ3FtUHBXdGUtTw?oc=5)
+[Kioxia XL-FLASH Gen 3: 3 µs latency, 70% higher bit density - igor´sLAB](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdkZ6RUFfb3lGTUpfOXpoQ0ZZS19vQTMweVRqSm1kVHhuUXA5Mk1jLU5rYlpzdnBTVlJJM2tCLWJTZlY4aGJ0SXhGdV9ldWQtWXA1VHRETkNTRWhnUFd0NXExaXJvbEY3cTI5dmxFOUlIRTJ4TVJDeDVuNnlvaF9xSEx6T0VsNS1YU0ZzdnFSa09tVVZwN0k4d2JyVThhQkZ1WGtBVUI3VGZVeTBNMWFlOS10QjZfVTd0?oc=5)
 
-Startup Fortune reports that SK Hynix will convert Kioxia bonds and become its top shareholder.
-Kioxia: memory price and utilization momentum help estimate when deferred etch demand may
-return.
+igor´sLAB reports that Kioxia XL-FLASH Gen 3: 3 µs latency, 70% higher bit density. Kioxia:
+memory price and utilization momentum help estimate when deferred etch demand may return.
 
-Source: Startup Fortune | Date: 2026-11-20
+Source: igor´sLAB | Date: 2026-11-26
 
 ### 72 - Cerebras - AI accelerator demand
 
@@ -189,7 +158,7 @@ CASRAI reports that GlobalFoundries Breaks Ground on New York 300mm Chip Fab. Gl
 EDA/IP activity is an upstream signal for design starts that can become future foundry and etch
 demand.
 
-Source: CASRAI | Date: 2026-11-16
+Source: CASRAI | Date: 2026-11-21
 
 ### 68 - NVIDIA - AI accelerator demand
 
@@ -213,23 +182,13 @@ Source: BNamericas | Date: 2026-11-13
 
 ### 68 - Credo Technology - AI accelerator demand
 
-[Credo Technology Group Holding (NasdaqGS:CRDO) Stock Forecast & Analyst Predictions - Simply Wall St](https://news.google.com/rss/articles/CBMinAFBVV95cUxOOGptTEtQbFpweDFLeWZsQWlmdmZTT3BmQ1BOLUZuTjVmUlIwWHlEQTNGUTMzcmdlbVQ0dzQ2c3VvVFMxcnZyRmg0eUN4TW5wMlBKUE9qSFFKOHFMcDY5Wjg2ZlhldS1XbHQ1bXBhX1d3TFlSOU5EWFhVamtlR1JqcHpfYThmYWIxNkN0SHp4SU9XY2Q0ZFJBN3FoUC0?oc=5)
+[Credo Technology Group Holding Ltd - Investor Relations - Credo Technology Group Holding Ltd - Investor Relations](https://news.google.com/rss/articles/CBMiY0FVX3lxTFAycWpxcmFHWVNOeS1scHI3Vkhidjhyb2NWZmt4NlhYWlJxNE9fSXZZbXczMTBHRGtKcEhOTTBpakxVNEZCSkpUaUU2X0d4b1kwMm80MmJwcElwQnl2MTR1Y18tdw?oc=5)
 
-Simply Wall St reports that Credo Technology Group Holding (NasdaqGS:CRDO) Stock Forecast &
-Analyst Predictions. Credo Technology: AI accelerator momentum is a leading indicator for
-CoWoS/HBM constraints and etch-intensive foundry demand.
+Credo Technology Group Holding Ltd - Investor Relations reports that Credo Technology Group
+Holding Ltd - Investor Relations. Credo Technology: AI accelerator momentum is a leading
+indicator for CoWoS/HBM constraints and etch-intensive foundry demand.
 
-Source: Simply Wall St | Date: 2026-11-20
-
-### 67 - Samsung Foundry - Foundry customer wins
-
-[Why Big Tech is watching Samsung Galaxy S27's chip closely: Analysis - Sammy Fans](https://news.google.com/rss/articles/CBMikAFBVV95cUxOWm9xWmVtVTE5bHpKR280emJPdWNMakF4bWduLWdsdTA4WEFZMkxxWE55dG01Ym0zOXR6WFZ4Y3BtaVd1NmlqUjlTOXJROUlBSjNZMEs0OURLbVZMei05WDhEb3Z0N1hXd3RoU3QtVFlWdWxCM3g3YzN2VkFCOFpQZDJVNTVMNmFlVXU4eFNRZFfSAZYBQVVfeXFMTVlJdC0zMldnWHkyZlE4OU9tY0c2ekNFd3l1ZGc1cWM2R1pEVFVMcGE3RmktWTVaNlNPeUllcHBvZVFHRUpJQl96RTNrNjZjSVBOdU5XMUt1RlQtNnJENXBJUENmZmZLTkNBV3dmWkt3N2hfLTRJU05iWXRuVVFnZGYzWnJqVlhsRmpoS3FCMFVEU3JDb0t3?oc=5)
-
-Sammy Fans reports that Why Big Tech is watching Samsung Galaxy S27's chip closely: Analysis.
-Samsung Foundry: EDA/IP activity is an upstream signal for design starts that can become future
-foundry and etch demand.
-
-Source: Sammy Fans | Date: 2026-11-12
+Source: Credo Technology Group Holding Ltd - Investor Relations | Date: 2026-11-24
 
 ### 66 - TSMC - Fab announcements
 
@@ -272,17 +231,17 @@ Source: BigGo Finance | Date: 2026-11-16
 
 ### 66 - Texas Instruments - Fab announcements
 
-[Texas Instruments Inc Stock (TXN) Moved Down by 3.21% on Nov 16: Key Drivers Unveiled - TradingKey](https://news.google.com/rss/articles/CBMiigFBVV95cUxNN1BXNjBKaWNObzl3VC0zZ1N3REktY0hiVjd1bER2dF94WHBYUUpPaUtfWnRMQ1FzdmFHaDhHSVRhTXNtWElCRllfVmZ5eERIbFd6aGdoc1hVTEJWak9jNjNfbDJCLWVqNVFxdjZKOFlVRFJpREl6MG9RYWNzODRnM1o3bjBOZ3k3a1E?oc=5)
+[Texas Instruments Inc Stock (TXN) Moved Up by 3.75% on Nov 25: Facts Behind the Movement - TradingKey](https://news.google.com/rss/articles/CBMiigFBVV95cUxOd1NjWXVEdHBrVjBJX1A2eGlYOXVybExIclI5NGFSbjJvQmVlMWJOOXppaDEtZ3pSRDJhZGVyZXQ0VmRTTnctNHVuWXVZdmk4NS1qNlgyVGp5LVZZamFtUGg3amxrM3pfRUQtUkpQNjl3UnY5VVgwYXV0SUVDVEpPOGZYNFl1M2c0LWc?oc=5)
 
-TradingKey reports that Texas Instruments Inc Stock (TXN) Moved Down by 3.21% on Nov 16: Key
-Drivers Unveiled. Texas Instruments: fab and capacity signals should be checked for ramp timing,
-layer complexity, and tool pull-ins.
+TradingKey reports that Texas Instruments Inc Stock (TXN) Moved Up by 3.75% on Nov 25: Facts
+Behind the Movement. Texas Instruments: fab and capacity signals should be checked for ramp
+timing, layer complexity, and tool pull-ins.
 
-Source: TradingKey | Date: 2026-11-16
+Source: TradingKey | Date: 2026-11-25
 
 ### 63 - Samsung Foundry - Foundry customer wins
 
-[Samsung promotes 8 foundry experts in push to strengthen competitiveness - Chosunbiz](https://news.google.com/rss/articles/CBMijgFBVV95cUxPU040aUxFY1VsR21DRDlyd2h1bjhUMkJCNjNWQmc2S1FhMGxUMTZpV3ROTVBnUDJ6MTJLMm5TaFlCaldURTJ1dXY3dFEwck1RUlZhbmsxWm9BZGZwS1RhN0cwelpINFFFekZNdndyd0o5VGVYNUpaaGVzYmVHWEVvTXgwRExlRkJfLTdqa2tn0gGOAUFVX3lxTE9TTjRpTEVjVWxHbUNEOXJ3aHVuOFQyQkI2M1ZCZzZLUWEwbFQxNmlXdE5NUGdQMnoxMksyblNoWUJqV1RFMnV1djd0UTByTVFSVmFuazFab0FkZnBLVGE3RzB6Wkg0UUV6Rk12d3J3SjlUZVg1SlpoZXNiZUdYRW9NeDBETGVGQl8tN2pra2c?oc=5)
+[Samsung promotes 8 foundry experts in push to strengthen competitiveness - Chosunbiz](https://news.google.com/rss/articles/CBMiekFVX3lxTE5xcXdMRENkS3p6eWVhNW9wTVJVSmtSQmhUQmpaV0hfSV8zWnRHYWpEWFFyRFNCZHhvTjVxbk9faUQ0eWxCVTRUYUFXb3liX3VIZDVXV3ZmSXNKN0dwMVFrcm5zYkh1d3ptenllY2RqY21LWXVHT0F5RGpB0gGOAUFVX3lxTE9TTjRpTEVjVWxHbUNEOXJ3aHVuOFQyQkI2M1ZCZzZLUWEwbFQxNmlXdE5NUGdQMnoxMksyblNoWUJqV1RFMnV1djd0UTByTVFSVmFuazFab0FkZnBLVGE3RzB6Wkg0UUV6Rk12d3J3SjlUZVg1SlpoZXNiZUdYRW9NeDBETGVGQl8tN2pra2c?oc=5)
 
 Chosunbiz reports that Samsung promotes 8 foundry experts in push to strengthen competitiveness.
 Samsung Foundry: fab and capacity signals should be checked for ramp timing, layer complexity,
@@ -302,13 +261,13 @@ Source: Investing.com | Date: 2026-11-19
 
 ### 55 - Infineon - Automotive and edge silicon
 
-[Infineon at Deutsche Bank Virtual Investor Conference: growth bets widen By Investing.com - Investing.com](https://news.google.com/rss/articles/CBMixgFBVV95cUxQdGQtV2ZrR1U3ak1xUmU1RHEzRmwxR0JVaEgzR2Ffbm5NV2ZNUHRINV92NWZVdGpxeVd2Z19CUDY1d1RIamRCeEFPZjlNUlJJcHdVMFhEUUxUQzRObTVQYlN2M29VNG9rNFp4QVQ1d09XNkJoeVVuSGtLb0RIQ0lzYk9VZlVNbTllR3NkSTk1MDZSS1ZGNmk5X1ZfN2s4Tk1pMXNmeHFjY2I3ekd2ZGJOVUFMVndaWnM3UVRTTTFJcFE1VWg2SWc?oc=5)
+[Infineon Technologies (XTRA:IFX) Stock Forecast & Analyst Predictions - Simply Wall St](https://news.google.com/rss/articles/CBMilAFBVV95cUxOYjBJdEo4bHFPaC0yZ3NUTkEyY2h1WmZKZXRZbkRXYXcyYTZwd1BtR2JOWlEzbzZETFI4REc4bkVtMkY5SWN0Qmx6cW1mRmxxQ1E1OVZFUmJsSEdnQTRqdFhIUzg3NWYzbDVINzB2TGYzcGl1WFVqTlMzZzMxdDNVTWpFR0ppVVlVV2YtZGRGZnFjVU1W?oc=5)
 
-Investing.com reports that Infineon at Deutsche Bank Virtual Investor Conference: growth bets
-widen By Investing.com. Infineon: automotive and power-semiconductor demand can influence
-specialty fab loading and mature-node etch utilization.
+Simply Wall St reports that Infineon Technologies (XTRA:IFX) Stock Forecast & Analyst
+Predictions. Infineon: automotive and power-semiconductor demand can influence specialty fab
+loading and mature-node etch utilization.
 
-Source: Investing.com | Date: 2026-11-12
+Source: Simply Wall St | Date: 2026-11-23
 
 ### 55 - Renesas - Automotive and edge silicon
 
