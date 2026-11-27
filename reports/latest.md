@@ -1,6 +1,6 @@
 # Semiconductor Intelligence Report
 
-Generated: 2026-11-26T22:16:34.010098+00:00
+Generated: 2026-11-27T21:56:03.581243+00:00
 
 Tracked entities: 53
 
@@ -59,7 +59,7 @@ Source: shattered.io | Date: 2026-11-26
 Fortune reports that Intel (INTC) Q1 2026 Earnings Call Transcript. Intel Foundry: roadmap
 progress points to leading-edge process complexity where conductor etch timing matters.
 
-Source: Fortune | Date: 2026-11-19
+Source: Fortune | Date: 2026-11-27
 
 ### 82 - Google TPU - AI accelerator demand
 
@@ -80,15 +80,6 @@ demand can pull advanced DRAM capacity and packaging intensity forward, lifting 
 relevance.
 
 Source: shattered.io | Date: 2026-11-24
-
-### 79 - TSMC - Advanced packaging
-
-[TSMC signs seven-year deal with Xintec to expand CoWoS packaging - Crypto Briefing](https://news.google.com/rss/articles/CBMibkFVX3lxTE9UeXl0V0dXVDc5SWUwOTdxY2ttQjZYc1FhVTB4VFl4Rm0yQkVENU9YQkxFdFp5UTNzT1RCQmdNS2VYelF2b2FIaGNLc2lVNUJQMWkzenQ3OFBsR2wxU1VNb0JmajR6d2pOcW9URWZ3?oc=5)
-
-Crypto Briefing reports that TSMC signs seven-year deal with Xintec to expand CoWoS packaging.
-TSMC: advanced packaging expansion can reshape adjacent process demand and customer priority.
-
-Source: Crypto Briefing | Date: 2026-11-13
 
 ### 78 - NVIDIA - AI accelerator demand
 
@@ -133,22 +124,22 @@ Source: 24/7 Wall St. | Date: 2026-11-19
 
 ### 73 - Kioxia - NAND / DRAM pricing
 
+[SanDisk Stocks Jump 12.85% After Kioxia and Nvidia Stretch GPU Memory With SSDs - TradingView](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNSG5xb3pnM19rSGp5WldwdHVHOEN6bU9zam5nVGt5TzRXOWw4dVJjdWVlaWRNQVV1cnZ5WGFUZDMzNjFTbWIyenFWbVVwcEx0TTd4bENoT3NkbWVKWHp4dkVUZzBBeExnSzNHRU1tWndmQlNlcG5FRUo2cVAwaFpPZGp1aFRpR29UZk9zcFAtY1BKR1lhSUVkWmh1WUxtbnVqTnNLbm5saWY5c3hXU050NWllZjB1WElMa2xkNEl2LVctQm5hamJEYUpPMjZXWlFTd3J6ZQ?oc=5)
+
+TradingView reports that SanDisk Stocks Jump 12.85% After Kioxia and Nvidia Stretch GPU Memory
+With SSDs. Kioxia: memory price and utilization momentum help estimate when deferred etch demand
+may return.
+
+Source: TradingView | Date: 2026-11-27
+
+### 73 - Kioxia - NAND / DRAM pricing
+
 [Kioxia XL-FLASH Gen 3: 3 µs latency, 70% higher bit density - igor´sLAB](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdkZ6RUFfb3lGTUpfOXpoQ0ZZS19vQTMweVRqSm1kVHhuUXA5Mk1jLU5rYlpzdnBTVlJJM2tCLWJTZlY4aGJ0SXhGdV9ldWQtWXA1VHRETkNTRWhnUFd0NXExaXJvbEY3cTI5dmxFOUlIRTJ4TVJDeDVuNnlvaF9xSEx6T0VsNS1YU0ZzdnFSa09tVVZwN0k4d2JyVThhQkZ1WGtBVUI3VGZVeTBNMWFlOS10QjZfVTd0?oc=5)
 
 igor´sLAB reports that Kioxia XL-FLASH Gen 3: 3 µs latency, 70% higher bit density. Kioxia:
 memory price and utilization momentum help estimate when deferred etch demand may return.
 
 Source: igor´sLAB | Date: 2026-11-26
-
-### 72 - Cerebras - AI accelerator demand
-
-[Cerebras (CBRS) Q3 2026 Earnings Call Transcript - The Motley Fool](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMkNFWUhTRGdjQTF2dks0b3N1bW5nWTZFc1lZcGE4STBXSmhTbU8taG5HWE5zSnE1WUFwaUwxeV9iRS1JbHFocEZMSlZfb2lPYnM3bldUM0ttYk10OFN0SHoxOC1rZlprbUVuY0Q5bW5DVVZJcFRvTHo0MXJzVzJJakJEZFVSdjFwSnpTQl9fMVFxLVVia1UzQzBraE54YWVZTkFkeFAtUlU?oc=5)
-
-The Motley Fool reports that Cerebras (CBRS) Q3 2026 Earnings Call Transcript. Cerebras: AI
-accelerator momentum is a leading indicator for CoWoS/HBM constraints and etch-intensive foundry
-demand.
-
-Source: The Motley Fool | Date: 2026-11-13
 
 ### 70 - GlobalFoundries - Fab announcements
 
@@ -160,25 +151,25 @@ demand.
 
 Source: CASRAI | Date: 2026-11-21
 
-### 68 - NVIDIA - AI accelerator demand
+### 68 - Cerebras - AI accelerator demand
 
-[[News] NVIDIA without Huang: New Tests Ahead as AMD Eyes Gains, TSMC Finds a Cushion and Memory Giants Weigh Risks - TrendForce](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQdTRhdUVYdVRzQkxqa2xxYVpUTVZOZW53TDIxX2NWc21GTjV4OS02R3JOR25GUDQ1Q1hXWXZEZUduVWNieldRSjJJc3RvaDQwNnZ3MUJVaG9BVWlOV2UxSUVoX2Q5R0otdE5RUEpCZXJ1MjJ2NXMta2JtVXV4eEkxbW1abGtwQmNLU09EZGV0cHVQclAxVjE1QWp1bE9JbHJURUVCd29NTGlZdGF0QVFUdUtkbm9waE0tWGdsc2xXRGJmUXdCdndyQXZyTHZ0NkJTUXBvcGJLOTBtM0RXbFdIRGNGV09faXJsNGc?oc=5)
+[Cerebras Readies CS-5 Systems For 2027 Launch As It Bags Another Hyperscaler - The Next Platform](https://news.google.com/rss/articles/CBMizAFBVV95cUxOR0gtLXdsRGNObGIxWVdVQzQ3aW9pbGZoVXdGd0Vmc1V3VWZWb3VwZVFmbzRESzZ5YUt3LTdoUVlHaGcxTlRYTDJHdF9KSXdPRTdxMnhIQ2JSclpaMjEweEVUWkFsUFpDMjVBOW1WM3pxSXdfRmI2UHQwTU4tNEIzSjFUbDY1dGF1LUZzV0h2VldtVExCMVhCUjZ2MzdRXzNoS3kyZS1CTkhwX1p5ZEtWTWRoOTFSQ3ozbEd1SVh2eEEwRFA4OUk3dWxOY3g?oc=5)
 
-TrendForce reports that [News] NVIDIA without Huang: New Tests Ahead as AMD Eyes Gains, TSMC
-Finds a Cushion and Memory Giants Weigh Risks. NVIDIA: AI accelerator momentum is a leading
-indicator for CoWoS/HBM constraints and etch-intensive foundry demand.
+The Next Platform reports that Cerebras Readies CS-5 Systems For 2027 Launch As It Bags Another
+Hyperscaler. Cerebras: AI accelerator momentum is a leading indicator for CoWoS/HBM constraints
+and etch-intensive foundry demand.
 
-Source: TrendForce | Date: 2026-11-13
+Source: The Next Platform | Date: 2026-11-14
 
 ### 68 - Cerebras - AI accelerator demand
 
-[AI giant and Nvidia rival Cerebras readies Latin America launch - behind the plans - BNamericas](https://news.google.com/rss/articles/CBMivAFBVV95cUxPbVhIR2lpTnJ5WUN4MW1hYkpZRjlWaHpoWUVkSlJQSXhqVUxzbldka212ZnNJRXZ3LW4zLXR6Z29XQzY0U295Sk9uRWkzbW1hQ1hSRnM2UW5uLS1DUUJid200VGdZRUVXNHVxV3N3aEduSFEteWFtNzN4clJyVjdCRlFjUDZRTEplakVjS1MzRU16dXBqU0tTWWlwaGtxQ0dta3RqS0pMR3Rnbk1YeGh2TDFkZy1OcmlmSnJtNg?oc=5)
+[Cerebras: Did This "Paranoid" Founder Achieve Massive Success Through Sheer Dumb Luck or Real Innovation? - 36Kr](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5QeG9iS0ZfWWZqdTRPQ1ktbndRWmNFY0hLbU82UTl2TkRBYUFBVVpkX2t5V01ySlp0UjFlWGFmNnVnVW55cG0yLXdIX1JZbkhSa1pB?oc=5)
 
-BNamericas reports that AI giant and Nvidia rival Cerebras readies Latin America launch - behind
-the plans. Cerebras: AI accelerator momentum is a leading indicator for CoWoS/HBM constraints
-and etch-intensive foundry demand.
+36Kr reports that Cerebras: Did This "Paranoid" Founder Achieve Massive Success Through Sheer
+Dumb Luck or Real Innovation?. Cerebras: AI accelerator momentum is a leading indicator for
+CoWoS/HBM constraints and etch-intensive foundry demand.
 
-Source: BNamericas | Date: 2026-11-13
+Source: 36Kr | Date: 2026-11-24
 
 ### 68 - Credo Technology - AI accelerator demand
 
@@ -199,26 +190,6 @@ capacity signals should be checked for ramp timing, layer complexity, and tool p
 
 Source: explainx.ai | Date: 2026-11-25
 
-### 66 - GlobalFoundries - Fab announcements
-
-[GlobalFoundries breaks ground on first new semiconductor fab under landmark U.S.-Japan initiative - GlobalFoundries](https://news.google.com/rss/articles/CBMizAFBVV95cUxOb0l1QUFlMDRjTFFwek1KLWw0WFB3VDFCVGNnQTdwZVFDendWY2Y3UE5lZWxhekpBOXI2S2E1MGJqVHV4T1FicnVBWDQ3ZUc3d0pLSHBZdVJBNjhyQXRiZ0x6RGluWVhtQWhvT0RVN0pUbTM3ck9KM3hDSXBITU1laVZTOVRfU1luVzVhODYxQ1BILVczMEUxdndTd1dZMk44SE1WT3BhUXI2Skx0blduZDZycWJOTUJkR0dRSHFrQmF2bmhsNkl6RXJhcG0?oc=5)
-
-GlobalFoundries reports that GlobalFoundries breaks ground on first new semiconductor fab under
-landmark U.S.-Japan initiative. GlobalFoundries: fab and capacity signals should be checked for
-ramp timing, layer complexity, and tool pull-ins.
-
-Source: GlobalFoundries | Date: 2026-11-13
-
-### 66 - SK hynix - CapEx changes
-
-[SK Hynix Sheds 20% in 30 Days: Two Wall Street Pros Agree That 260% Gains Are Coming - 24/7 Wall St.](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOd0lCT2lHaWxWY2xLNHVGLXQ4QnNuaWpKTHJZeFlnQ2tyaWhMMGNrSDZjbGpwS3NPdXZLVFg4TThrM3lOTjJlVU1iMEFMOHUyREhMNTJOQUNsaHBvZVV5THhkTjlJdFphN3g1NHA2S1UzX0lscmtsRWdUSlN2ZXNBVkdoelp5R2ZWMzFJTDBwVGZxU2Nhd2Ftci1oU2toYXo3R1kxQVRmOUFYZTdsejRWZ2RvaEtMUEVkR1d6ZUZ6aHlVYlU?oc=5)
-
-24/7 Wall St. reports that SK Hynix Sheds 20% in 30 Days: Two Wall Street Pros Agree That 260%
-Gains Are Coming. SK hynix: CapEx language is a direct read-through to WFE budgets, timing, and
-tool allocation.
-
-Source: 24/7 Wall St. | Date: 2026-11-25
-
 ### 66 - SK hynix - CapEx changes
 
 [South Korea's SK Hynix Tops 31 Trillion Won in Capex in Just Three Quarters, Setting Annual Record - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTFB1UWFZaGtTc013ZURZeF9KWmFZcWpRRnZZM09CVDRBT2NRVVRNcDVMck84WlRkS2puNmxPNy1xUWxHdGtZd0ZyTGJqejZzZUVsVVA3b2tMYVpzR2VZQUhZVnA2d3M1ZFBEeWpyTmpkLTVhVnFUUmc?oc=5)
@@ -229,16 +200,6 @@ budgets, timing, and tool allocation.
 
 Source: BigGo Finance | Date: 2026-11-16
 
-### 66 - Texas Instruments - Fab announcements
-
-[Texas Instruments Inc Stock (TXN) Moved Up by 3.75% on Nov 25: Facts Behind the Movement - TradingKey](https://news.google.com/rss/articles/CBMiigFBVV95cUxOd1NjWXVEdHBrVjBJX1A2eGlYOXVybExIclI5NGFSbjJvQmVlMWJOOXppaDEtZ3pSRDJhZGVyZXQ0VmRTTnctNHVuWXVZdmk4NS1qNlgyVGp5LVZZamFtUGg3amxrM3pfRUQtUkpQNjl3UnY5VVgwYXV0SUVDVEpPOGZYNFl1M2c0LWc?oc=5)
-
-TradingKey reports that Texas Instruments Inc Stock (TXN) Moved Up by 3.75% on Nov 25: Facts
-Behind the Movement. Texas Instruments: fab and capacity signals should be checked for ramp
-timing, layer complexity, and tool pull-ins.
-
-Source: TradingKey | Date: 2026-11-25
-
 ### 63 - Samsung Foundry - Foundry customer wins
 
 [Samsung promotes 8 foundry experts in push to strengthen competitiveness - Chosunbiz](https://news.google.com/rss/articles/CBMiekFVX3lxTE5xcXdMRENkS3p6eWVhNW9wTVJVSmtSQmhUQmpaV0hfSV8zWnRHYWpEWFFyRFNCZHhvTjVxbk9faUQ0eWxCVTRUYUFXb3liX3VIZDVXV3ZmSXNKN0dwMVFrcm5zYkh1d3ptenllY2RqY21LWXVHT0F5RGpB0gGOAUFVX3lxTE9TTjRpTEVjVWxHbUNEOXJ3aHVuOFQyQkI2M1ZCZzZLUWEwbFQxNmlXdE5NUGdQMnoxMksyblNoWUJqV1RFMnV1djd0UTByTVFSVmFuazFab0FkZnBLVGE3RzB6Wkg0UUV6Rk12d3J3SjlUZVg1SlpoZXNiZUdYRW9NeDBETGVGQl8tN2pra2c?oc=5)
@@ -248,6 +209,16 @@ Samsung Foundry: fab and capacity signals should be checked for ramp timing, lay
 and tool pull-ins.
 
 Source: Chosunbiz | Date: 2026-11-24
+
+### 58 - Cadence - EDA / IP design starts
+
+[Cadence, ScaleBridge Labs EDA Program: 0 Prices Listed - shattered.io](https://news.google.com/rss/articles/CBMiogFBVV95cUxOQkdsc2JOazNpOG1qcUpPZWxQOWZEYmJ1eE9QOVdUSXhtSXp2V2Z5TDB3R2JkZXFJWXM0c2NpTjV0WXpxUkxON05YMUE5eVpFTnIzeW9jR3hPaHNhQ2ZSNnA4dUhPNE5hU2M3OGd5Qk9MYmtiYzl0S1ktUlFsd2tKWERLRnV1czNMVWt1d0tjbGszT29yakJEUEcwd1dqNDVnMGc?oc=5)
+
+shattered.io reports that Cadence, ScaleBridge Labs EDA Program: 0 Prices Listed. Cadence:
+EDA/IP activity is an upstream signal for design starts that can become future foundry and etch
+demand.
+
+Source: shattered.io | Date: 2026-11-27
 
 ### 55 - STMicroelectronics - Automotive and edge silicon
 
@@ -261,13 +232,13 @@ Source: Investing.com | Date: 2026-11-19
 
 ### 55 - Infineon - Automotive and edge silicon
 
-[Infineon Technologies (XTRA:IFX) Stock Forecast & Analyst Predictions - Simply Wall St](https://news.google.com/rss/articles/CBMilAFBVV95cUxOYjBJdEo4bHFPaC0yZ3NUTkEyY2h1WmZKZXRZbkRXYXcyYTZwd1BtR2JOWlEzbzZETFI4REc4bkVtMkY5SWN0Qmx6cW1mRmxxQ1E1OVZFUmJsSEdnQTRqdFhIUzg3NWYzbDVINzB2TGYzcGl1WFVqTlMzZzMxdDNVTWpFR0ppVVlVV2YtZGRGZnFjVU1W?oc=5)
+[Infineon marks innovation milestone with world's first 300mm power SiC wafer - DQ](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZVl3V2xwN0IyLU9nNVBjV01ZY0wtUVA1a0F0UkExdWFnNWwwbWF1ZVpfQzYtLWJmV3BiaEFqQkdEOGpUS1VmQTBZdFVfZ1hVdDc4T0sxS29hTGtzOGFER2pHdHp3V2xTVjZqTzB0YVc2eVRjUklVVTFCYjRlZ05FZTlkUEk1cS0yRnEtRlJSbkc3UW1XYUpoSXVxQmwxaFBScnVTMXhpQkxtT25kRzREemY2d0N5NTBBb3hOZ3M5bDjSAcABQVVfeXFMT2VZd1dscDdCMi1PZzVQY1dNWWNMLVFQNWtBdFJBMXVhZzVsMG1hdWVaX0M2LS1iZldwYmhBakJHRDhqVEtVZkEwWXRVX2dYVXQ3OE9LMUtvYUxrczhhREdqR3R6d1dsU1Y2ak8wdGFXNnlUY1JJVVUxQmI0ZWdORWU5ZFBJNXEtMkZxLUZSUm5HN1FtV2FKaEl1cUJsMWhQUnJ1UzF4aUJMbU9uZEc0RHpmNndDeTUwQW94TmdzOWw4?oc=5)
 
-Simply Wall St reports that Infineon Technologies (XTRA:IFX) Stock Forecast & Analyst
-Predictions. Infineon: automotive and power-semiconductor demand can influence specialty fab
-loading and mature-node etch utilization.
+DQ reports that Infineon marks innovation milestone with world's first 300mm power SiC wafer.
+Infineon: automotive and power-semiconductor demand can influence specialty fab loading and
+mature-node etch utilization.
 
-Source: Simply Wall St | Date: 2026-11-23
+Source: DQ | Date: 2026-11-27
 
 ### 55 - Renesas - Automotive and edge silicon
 
@@ -277,4 +248,13 @@ TechInsights reports that Renesas RH850/U2C-28nm "zonal-ready" MCU meets a shift
 toolchain reality. Renesas: automotive and power-semiconductor demand can influence specialty
 fab loading and mature-node etch utilization.
 
-Source: TechInsights | Date: 2026-11-23
+Source: TechInsights | Date: 2026-11-25
+
+### 54 - NVIDIA - GPU / CPU roadmaps
+
+[AMD vs. Nvidia Stock: Who Has the Edge in 2027? - I/O Fund](https://news.google.com/rss/articles/CBMiXEFVX3lxTFB3c3BNWEthVFEtc1NCenFFRU5MM1Q0cEhnaDA0VDlTNDh5MU5jY0pQdnEzYzRBNXZNY1ZjUXZLQm5uZ2g4bURsZjBpdEZ2cTZ5VW54di1NSmhHZGpa?oc=5)
+
+I/O Fund reports that AMD vs. Nvidia Stock: Who Has the Edge in 2027?. NVIDIA: fab and capacity
+signals should be checked for ramp timing, layer complexity, and tool pull-ins.
+
+Source: I/O Fund | Date: 2026-11-27
