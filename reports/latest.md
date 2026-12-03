@@ -1,38 +1,57 @@
 # Semiconductor Intelligence Report
 
-Generated: 2026-12-02T11:45:05.766044+00:00
+Generated: 2026-12-03T15:49:29.372545+00:00
 
 Tracked entities: 53
 
 ## What matters to conductor etch this week
 
-- **Intel 18A yields hit 70% as company signs Microsoft as EMIB customer - the first company to publicly commit to Intel's new packaging technology - Tom's Hardware** - Intel Foundry: roadmap progress points to leading-edge process complexity where conductor etch timing matters.
-- **Huawei, Kioxia challenge Samsung, SK hynix's HBM dominance - The Korea Herald** - Kioxia: HBM demand can pull advanced DRAM capacity and packaging intensity forward, lifting conductor etch relevance.
+- **Intel 18A Yield Hits 70%: First 18A-P Customer Unnamed - shattered.io** - Intel Foundry: roadmap progress points to leading-edge process complexity where conductor etch timing matters.
+- **18A Yield Worries Drag Intel Shares Lower. How to Play INTC Stock Now. - Yahoo Finance** - Intel Foundry: roadmap progress points to leading-edge process complexity where conductor etch timing matters.
+- **Weekly news roundup: Memory giants strike multi-year deals; Intel 18A hits 70% yield - digitimes** - Intel Foundry: roadmap progress points to leading-edge process complexity where conductor etch timing matters.
+- **Japan's Rapidus pushes AI-grade 2nm mass production to fiscal 2028 or later, holds firm on fiscal 2027 for standard chips - BigGo Finance** - Rapidus: roadmap progress points to leading-edge process complexity where conductor etch timing matters.
 - **AI Chip Shortage: TSMC 2nm Hits 8% of Revenue in Q3 - shattered.io** - TSMC: roadmap progress points to leading-edge process complexity where conductor etch timing matters.
-- **Huang's Return Calms 2 HBM Giants: Samsung, SK hynix - shattered.io** - SK hynix: HBM demand can pull advanced DRAM capacity and packaging intensity forward, lifting conductor etch relevance.
-- **Microsoft Picks Intel EMIB to Package Future Azure Silicon - The Futurum Group** - Microsoft Maia: AI accelerator momentum is a leading indicator for CoWoS/HBM constraints and etch-intensive foundry demand.
 
 ## Ranked signals
 
-### 99 - Intel Foundry - Advanced packaging
+### 94 - Intel Foundry - EUV roadmap
 
-[Intel 18A yields hit 70% as company signs Microsoft as EMIB customer - the first company to publicly commit to Intel's new packaging technology - Tom's Hardware](https://news.google.com/rss/articles/CBMirgJBVV95cUxNSnBJMnEtekQ4Q0M3YzhBYUI5Mk5rTzlydVBDeG9HX2JQYWUxYWpmOXBsX2R5OWVZYlM4bmJwUmg1RDRkX25zUWQyRVp1eHFKZEFoRER4SzBHajRyUDQyNGxuY1Zad3BoUWNNcnpRSTdHS3hIREwxRWpEbnpzcG56eDB6S2JnYWxTbThEd2VqSE1ZeTlHV284SGdYcU9zeTNiSmNQeUxGcFgzWlVOMTlsOUItclN6NDRlWjZsY1FrbEhERkZtNjZ6ME1BVnJtcXUyRmpnTzRfY1Qyb2hkUGVNVTdLNjZBeW43Uk5INjVYTFlUemtQSTY3bkg5V1FWOHFla21UVW5iMVlJNWtoZVhockFfTDdLMFBEY3NIWFhsSW5iZWRzY18yZE1zZzIxdw?oc=5)
+[Intel 18A Yield Hits 70%: First 18A-P Customer Unnamed - shattered.io](https://news.google.com/rss/articles/CBMijgFBVV95cUxNeklaRFI5QjByTGQtWTNDcTk0WHZkSVFLTkN5dFpaUjRydVp4dTdRbUtwd29aXy1aZjNiMHZwMlBZYl9jVU05ZTNlMEI5MzFQTTJkUWFZenVHMXRFR2Z6MjRPamE3YkFKdHVvcmpjZ3dOc21ER2tPblN2TDZzN1pvS1A2VVBzQlJ6RWhGTmF3?oc=5)
 
-Tom's Hardware reports that Intel 18A yields hit 70% as company signs Microsoft as EMIB customer
-- the first company to publicly commit to Intel's new packaging technology. Intel Foundry:
+shattered.io reports that Intel 18A Yield Hits 70%: First 18A-P Customer Unnamed. Intel Foundry:
 roadmap progress points to leading-edge process complexity where conductor etch timing matters.
 
-Source: Tom's Hardware | Date: 2026-11-19
+Source: shattered.io | Date: 2026-11-23
 
-### 87 - Kioxia - NAND / DRAM pricing
+### 94 - Intel Foundry - EUV roadmap
 
-[Huawei, Kioxia challenge Samsung, SK hynix's HBM dominance - The Korea Herald](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9Za0pOaVg2NElMWHdHYmNXQkx1dWJnTHBIeWpqVFhEbWVoU1BMT2tHdE9pNEE2QzVwUUdTS2NGclF0NjBaWEpLX0ZYbld5YnJ5eUt1RVNVVQ?oc=5)
+[18A Yield Worries Drag Intel Shares Lower. How to Play INTC Stock Now. - Yahoo Finance](https://news.google.com/rss/articles/CBMimAFBVV95cUxQX3RfeG1PbmtCMDNJQk1NRHJyVGJxbVFRb0RweDJQaHlnTzk4OHcwVFRwWDJrVXdEckg1WlVhdU1uXzVLOXhDcXVYR2p1SWdrUE9PODJwbVVyS3F0cGIzNjI2bTJ2c2hKSUt3cTQ2dTNidWRRSFRuXzJ5bGJwXy1FQWJwSUJFSjU5WWwzcjRyc0gzM0Z2VHg1QQ?oc=5)
 
-The Korea Herald reports that Huawei, Kioxia challenge Samsung, SK hynix's HBM dominance.
-Kioxia: HBM demand can pull advanced DRAM capacity and packaging intensity forward, lifting
-conductor etch relevance.
+Yahoo Finance reports that 18A Yield Worries Drag Intel Shares Lower. How to Play INTC Stock
+Now.. Intel Foundry: roadmap progress points to leading-edge process complexity where conductor
+etch timing matters.
 
-Source: The Korea Herald | Date: 2026-11-27
+Source: Yahoo Finance | Date: 2026-12-02
+
+### 94 - Intel Foundry - EUV roadmap
+
+[Weekly news roundup: Memory giants strike multi-year deals; Intel 18A hits 70% yield - digitimes](https://news.google.com/rss/articles/CBMivgFBVV95cUxPd25fcjlrOUZxU0g3QU8tU1lUZjBRNGpqQWV3ZF9OU3BLaWNzeXpKZkFucXhJeUdud3JlQmVLd0c2UUhoeXpvM0R1ZFk1eS1XeW1BTGRXMGI4YTNRazUzbU5Zamp3MG13OTl1Z1FWMzZucHUzNzd3T1lId0xkTUlZNE8zM2Zkd1lUT3VLZHd2eGZXLTFPSzNkZlU5czNiaDNSbjBrdW85MnY5b3RzcWZLTjBBX0dFNGZ2ODJvU2pB?oc=5)
+
+digitimes reports that Weekly news roundup: Memory giants strike multi-year deals; Intel 18A
+hits 70% yield. Intel Foundry: roadmap progress points to leading-edge process complexity where
+conductor etch timing matters.
+
+Source: digitimes | Date: 2026-11-30
+
+### 91 - Rapidus - EUV roadmap
+
+[Japan's Rapidus pushes AI-grade 2nm mass production to fiscal 2028 or later, holds firm on fiscal 2027 for standard chips - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTFBzekY2aTZ0QTNScndIVEdyb3QtWjJmQ0k1OTRIRjM5R2tfeXBzcVFOUEV5UnZBRVBCSExvaTg4dGZTX1lKdl9LY3RzOVJianNxZ3FHQjRGMDY4Nm1TMXZlUkx4TnU0UlJxaEdsODFISnhITzJYamc?oc=5)
+
+BigGo Finance reports that Japan's Rapidus pushes AI-grade 2nm mass production to fiscal 2028 or
+later, holds firm on fiscal 2027 for standard chips. Rapidus: roadmap progress points to
+leading-edge process complexity where conductor etch timing matters.
+
+Source: BigGo Finance | Date: 2026-12-03
 
 ### 86 - TSMC - Fab announcements
 
@@ -53,35 +72,15 @@ relevance.
 
 Source: shattered.io | Date: 2026-11-24
 
-### 78 - Microsoft Maia - AI accelerator demand
+### 77 - SK hynix - HBM demand
 
-[Microsoft Picks Intel EMIB to Package Future Azure Silicon - The Futurum Group](https://news.google.com/rss/articles/CBMimAFBVV95cUxPYU5id1pGX0dlXzRYV0FvMW9YLV94TGl4eWFMMEx4WFFGajFBaEtmQUZMMXMyM3RodWFYUEFGejN3eWYtV21aQkRLNlZIV24zYjBRNENFeW5hOEM3TDE0Z0hkaDhtVVJHYTdVOHVOc2tuVjZpQnpxRkExMFV1TWNWOGEyQlVQYUlmOGEtZ2pkaHBFQXJoZzZKaA?oc=5)
+[Coatue Management Bets on SK hynix Stock as Demand for HBM Chips Accelerates - Barchart.com](https://news.google.com/rss/articles/CBMivAFBVV95cUxQSTEtU2dualRaRnhTOWtqWUhyM0lLZUpmZHFaMHdSczhVUndScjh6ZkxZbUZCekRraGw5UkFYUnlzTzJVdzdoREp6cl9JNExTV2tRMzREWGxYZ28tRDJfM0tycGItSHhvLXZhaG1ST0dXT1djd2luRjZSWEZwbENtWXNHaFByaUtqWEVXbm90ZDNLNW15VlNEOGV1eHZhdkdSOVI3WXU1aXZrcUhyRm5wX2JjMHhFLVUxd25sdA?oc=5)
 
-The Futurum Group reports that Microsoft Picks Intel EMIB to Package Future Azure Silicon.
-Microsoft Maia: AI accelerator momentum is a leading indicator for CoWoS/HBM constraints and
-etch-intensive foundry demand.
+Barchart.com reports that Coatue Management Bets on SK hynix Stock as Demand for HBM Chips
+Accelerates. SK hynix: HBM demand can pull advanced DRAM capacity and packaging intensity
+forward, lifting conductor etch relevance.
 
-Source: The Futurum Group | Date: 2026-11-23
-
-### 78 - Microsoft Maia - AI accelerator demand
-
-[Microsoft Picks Intel EMIB for Azure Silicon, and the Substrate Becomes the Constraint | by Noah Bean | Nov, 2026 - Medium](https://news.google.com/rss/articles/CBMiywFBVV95cUxQYXZycFU1R2FxNXBVNV9OSzgyS2YxalZOME5Ca1ZQbjdmdDFibFBCMC1tWGI2TmduLTJvYjBVcnpiVHVRWEZlWUhvVVpoeDlGZF9YY1dxSHRVQXN4VjlYYUhTeGdOUmVfYkttWkZWVEJuekVKOEpBWWJ1TzluSTlLb2JUYTd6LTFnS0hCRUR3TGdhTDVwbFhQOV9UdHBTQ01CaWpKT2IxQ2lXbHRGeVdHRkRXUHE0UW9BY3BZSkxyY3dVQjdQUUJwM1lUVQ?oc=5)
-
-Medium reports that Microsoft Picks Intel EMIB for Azure Silicon, and the Substrate Becomes the
-Constraint | by Noah Bean | Nov, 2026. Microsoft Maia: AI accelerator momentum is a leading
-indicator for CoWoS/HBM constraints and etch-intensive foundry demand.
-
-Source: Medium | Date: 2026-11-19
-
-### 73 - SK hynix - HBM demand
-
-[SK hynix vs Micron: Which AI Memory Player Has the Edge? - TradingView](https://news.google.com/rss/articles/CBMirwFBVV95cUxQdDZXX1Z3Y2cyLVNLazVmdnYxMVRnZ2pYODRlSHlJT3IyeHNlV2haclB6dlozWVRGMmlFVUFpTHpVdVNZT2JpdTJwLTFIT3VsOWxwdFdpMjJsX1NoSVMxWE9VTUUyQ014dVhpb0Q0a1pXUnhDX0o4YnBfdEY2SDd1T0wwZzM3NWljNzQydDBLMGJOTHBRSGtfSVVGOVZySlpLN01tcHhWc29acDZGWVo4?oc=5)
-
-TradingView reports that SK hynix vs Micron: Which AI Memory Player Has the Edge?. SK hynix: HBM
-demand can pull advanced DRAM capacity and packaging intensity forward, lifting conductor etch
-relevance.
-
-Source: TradingView | Date: 2026-11-25
+Source: Barchart.com | Date: 2026-11-21
 
 ### 73 - SK hynix - HBM demand
 
@@ -95,13 +94,13 @@ Source: Seeking Alpha | Date: 2026-12-01
 
 ### 73 - SK hynix - HBM demand
 
-[Moody's: Samsung & SK Hynix, 2 AI Memory Winners - shattered.io](https://news.google.com/rss/articles/CBMinAFBVV95cUxNNF9YRDFuWlBBeFprX3Nka1pzdU0taUdxc1dEd01OeTJHUGZIazFWclBiam1hSHZxUGhKd1oxMHF1MV9OeWJaVEtRWGlQUTc1TzB1N3BwS0ctUzRvLUg5cFNsTmlvcHM3eGRGZ1dQSF8zMmtPR3A1QmdLZXpnWmNraFBtWk12ellLZVBmOUF6bGpfb2Q0SnN4VFdXT0U?oc=5)
+[SK hynix vs Micron: Which AI Memory Player Has the Edge? - The Globe and Mail](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOLXE1S0xQSHhxd1pRQ2MtZER1dks0WHBGNUl6TXdTclExUzJSb3lGN29tckxYYW9TR1hfWjdGY1VzbmJZMU9kSXItQ2szMGlTTXd0YUxfTG5yZmkxYnFxa1EzSXktZkE2aDJxMVFrc2hJU3NKbTAyaDVycnRuVmlUVXU5RWJLNjVGY0V2YURsc3BnSW00djFsN1RfaHlTeEhvT3FtTGR3VTdHaDlQaXRvdUhJVEZCNlR4NndvYkVOZGJBZUpfSVhDY1F5Y24tbGthZnFr?oc=5)
 
-shattered.io reports that Moody's: Samsung & SK Hynix, 2 AI Memory Winners. SK hynix: HBM demand
-can pull advanced DRAM capacity and packaging intensity forward, lifting conductor etch
-relevance.
+The Globe and Mail reports that SK hynix vs Micron: Which AI Memory Player Has the Edge?. SK
+hynix: HBM demand can pull advanced DRAM capacity and packaging intensity forward, lifting
+conductor etch relevance.
 
-Source: shattered.io | Date: 2026-11-21
+Source: The Globe and Mail | Date: 2026-11-25
 
 ### 73 - Kioxia - NAND / DRAM pricing
 
@@ -112,6 +111,16 @@ Potential for a Comeback Revealed by the Next Earnings Report [285A]. Kioxia: me
 utilization momentum help estimate when deferred etch demand may return.
 
 Source: Moomoo | Date: 2026-11-28
+
+### 73 - Kioxia - NAND / DRAM pricing
+
+[Global Top Five NAND Flash Suppliers' Combined Revenue Rose by 25.2% QoQ in 3Q26; Broad Price Hikes Helped Kioxia Reclaim Third Place, Says TrendForce - TrendForce](https://news.google.com/rss/articles/CBMicEFVX3lxTE9VbTkyR2NJOUhORTlJdWNwNi1Nc3R3aDlRSEhxdVA4LWpHQmtpR3RFeHFqbGZGM1dMdXFZbmxfaEpjX2hvQmI4Vy1OcWtsUm9wc3J0a2hCYWV1aVZpZXRUWXNCT2ZxaTJSOW52QjJPVHc?oc=5)
+
+TrendForce reports that Global Top Five NAND Flash Suppliers' Combined Revenue Rose by 25.2% QoQ
+in 3Q26; Broad Price Hikes Helped Kioxia Reclaim Third Place, Says TrendForce. Kioxia: memory
+price and utilization momentum help estimate when deferred etch demand may return.
+
+Source: TrendForce | Date: 2026-12-02
 
 ### 73 - Kioxia - NAND / DRAM pricing
 
@@ -153,16 +162,6 @@ demand.
 
 Source: CASRAI | Date: 2026-11-21
 
-### 68 - NVIDIA - AI accelerator demand
-
-[AMD vs. Nvidia Stock: Who Has the Edge Heading Into 2027? - I/O Fund](https://news.google.com/rss/articles/CBMiXEFVX3lxTFB3c3BNWEthVFEtc1NCenFFRU5MM1Q0cEhnaDA0VDlTNDh5MU5jY0pQdnEzYzRBNXZNY1ZjUXZLQm5uZ2g4bURsZjBpdEZ2cTZ5VW54di1NSmhHZGpa?oc=5)
-
-I/O Fund reports that AMD vs. Nvidia Stock: Who Has the Edge Heading Into 2027?. NVIDIA: AI
-accelerator momentum is a leading indicator for CoWoS/HBM constraints and etch-intensive foundry
-demand.
-
-Source: I/O Fund | Date: 2026-11-27
-
 ### 68 - Cerebras - AI accelerator demand
 
 [[News] AWS Unveils SRAM-Based Trainium3SR, Deepening Competition with Cerebras as NVIDIA Expands Ties - TrendForce](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPRGpLQTZrbC1uc0E5aE95NjZ4QVNKSm5LLV9mUFhsS1hndDU3Tk51eDBGNmpvOTBLYklqM0dtS1N0MUxHMXZmUndfb2U0VlY2SjlYSWF3bnc2c3ZKZlNjdTZ5d2ZPMkZpV3JRR2NPVkhqelYtSmI0UWxZR3RHaGZmREJMMUdXNHpPbGo5VFZ0NXgwYWF0RDYtc0JDaXRQZ2h4bEE2WmtoMDhFV1l4SnN5MVdVME5Td3JYVUE5UEpILTFocnJWU3J6NTZHVVJDd0NVOEFKVnVkS2hUUQ?oc=5)
@@ -172,16 +171,6 @@ Cerebras as NVIDIA Expands Ties. Cerebras: AI accelerator momentum is a leading 
 CoWoS/HBM constraints and etch-intensive foundry demand.
 
 Source: TrendForce | Date: 2026-12-02
-
-### 68 - Credo Technology - AI accelerator demand
-
-[Credo Technology Group Holding Ltd - Investor Relations - Credo Technology Group Holding Ltd - Investor Relations](https://news.google.com/rss/articles/CBMiY0FVX3lxTFAycWpxcmFHWVNOeS1scHI3Vkhidjhyb2NWZmt4NlhYWlJxNE9fSXZZbXczMTBHRGtKcEhOTTBpakxVNEZCSkpUaUU2X0d4b1kwMm80MmJwcElwQnl2MTR1Y18tdw?oc=5)
-
-Credo Technology Group Holding Ltd - Investor Relations reports that Credo Technology Group
-Holding Ltd - Investor Relations. Credo Technology: AI accelerator momentum is a leading
-indicator for CoWoS/HBM constraints and etch-intensive foundry demand.
-
-Source: Credo Technology Group Holding Ltd - Investor Relations | Date: 2026-11-30
 
 ### 68 - Credo Technology - AI accelerator demand
 
@@ -210,17 +199,7 @@ Singapore Economic Development Board (EDB) reports that Globalfoundries breaks g
 in Singapore. GlobalFoundries: fab and capacity signals should be checked for ramp timing, layer
 complexity, and tool pull-ins.
 
-Source: Singapore Economic Development Board (EDB) | Date: 2026-11-23
-
-### 66 - GlobalFoundries - Fab announcements
-
-[GLOBALFOUNDRIES (NasdaqGS:GFS) Stock Forecast & Analyst Predictions - Simply Wall St](https://news.google.com/rss/articles/CBMihwFBVV95cUxNY0FXYzRQQ0ZtbmV6UklBQ3R4cUtLcmQ0UU13UVhEOUpnN2pRYXU3REJIbnhJbVV1clBqUTRBVFoxci1MRDNCOXUyeHl0c21fUXZCVmFIalBqVjlGLW5jMzlGaVVWX2JFaVNZT045RG5kZjdMQmJyZUh2dm1zU0pxWURjdTlzTlU?oc=5)
-
-Simply Wall St reports that GLOBALFOUNDRIES (NasdaqGS:GFS) Stock Forecast & Analyst Predictions.
-GlobalFoundries: fab and capacity signals should be checked for ramp timing, layer complexity,
-and tool pull-ins.
-
-Source: Simply Wall St | Date: 2026-11-25
+Source: Singapore Economic Development Board (EDB) | Date: 2026-12-01
 
 ### 66 - Tower Semiconductor - Fab announcements
 
@@ -242,6 +221,16 @@ allocation.
 
 Source: 24/7 Wall St. | Date: 2026-12-01
 
+### 66 - SK hynix - CapEx changes
+
+[Huawei eyes AI memory market dominated by Samsung, SK Hynix, Micron - report (CFTLF:OTCMKTS) - Seeking Alpha](https://news.google.com/rss/articles/CBMipgFBVV95cUxPd2s3bU1DeTAtTFltcEktUGMzbWNkR0RjRElFcFg3TVpmYnNnVXNlWElvUGREdkFRdXJDTVozQWNURVFnelp2el95dEs5RTZlVm9mUVRINkJLTUJLNHIybTVGbVUyblhuRGNaaGtiNjZXbVZVdG53N0RUUmtnRXRrNUF0YV9sX1BqYjkySWxRYmNrblZ2bk04MWdNcFFwU0tHOFVlYUhB?oc=5)
+
+Seeking Alpha reports that Huawei eyes AI memory market dominated by Samsung, SK Hynix, Micron -
+report (CFTLF:OTCMKTS). SK hynix: CapEx language is a direct read-through to WFE budgets,
+timing, and tool allocation.
+
+Source: Seeking Alpha | Date: 2026-11-26
+
 ### 66 - Texas Instruments - Fab announcements
 
 [Will Texas Instruments' 300mm Fabs Strengthen Its Cost Advantage? - The Globe and Mail](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQMWE0WkQwRkhWNUF0OHFLWk9HcjlRaHpCYTVmdTFGWXBCMEk0UUM1Q3RoMHdMczJmNWxDN0pVY0lMM0Q5ak03ZzUwRjN2MTBxRnZDSVRvU245eC03MkFqc25CdTJ3SVhUNlRzak03SkU0cFRlV0lLVGF6RTczcUxtS3QzRU9qejlhN2p3TGJFUFdRQXJjQU1iQ0ZIcVA1QmJyRmpaWktpLXZGdTd6cGtqRU9QSlJIeExoSDdqR0ZlOWRab0FnS1ZERy14Qjk0aFhkZUVSUVpFby1fblFQdHU0ZQ?oc=5)
@@ -261,6 +250,16 @@ Behind the Movement. Texas Instruments: fab and capacity signals should be check
 timing, layer complexity, and tool pull-ins.
 
 Source: TradingKey | Date: 2026-11-25
+
+### 64 - Marvell - ASIC and custom silicon
+
+[Marvell Technology (NASDAQ:MRVL) Rebounds as Lumentum Deal Reshapes Its AI Connectivity Plans - Kalkine Media](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNQ09hN0ZEQ3pRXzNiNmJlSzhWVnVCb1NTeWpSQU1VNVpaejhVUTJHcEZYdVlncVdha3VfNkUzdGZTVDgtZ1NmalF3NFFDNWk3NzJuR0hfakJIeVNJWENxTHpheWZxUkZhTWVIU3ptLUQzNERNSk5MX2o2STdlS2VXM3ZwaDNQbXg2WE9HaXFNUnNXM0VKemN3MHp5bXpCVUltUmFNWko0RTNWN2FiNm9yYlVxNnk1THNDZGZQOXZyclFQSGh1OUxpYnhtQ1djbVVtNi13OTJiMFV5NlFnRWdReXJrSQ?oc=5)
+
+Kalkine Media reports that Marvell Technology (NASDAQ:MRVL) Rebounds as Lumentum Deal Reshapes
+Its AI Connectivity Plans. Marvell: custom silicon demand can translate into foundry starts,
+packaging capacity, and advanced-node etch pull.
+
+Source: Kalkine Media | Date: 2026-12-03
 
 ### 64 - ASE - OSAT / packaging capacity
 
@@ -283,23 +282,13 @@ Source: BigGo Finance | Date: 2026-11-29
 
 ### 58 - Cadence - EDA / IP design starts
 
-[Cadence, ScaleBridge Labs EDA Program: 0 Prices Listed - shattered.io](https://news.google.com/rss/articles/CBMiogFBVV95cUxOQkdsc2JOazNpOG1qcUpPZWxQOWZEYmJ1eE9QOVdUSXhtSXp2V2Z5TDB3R2JkZXFJWXM0c2NpTjV0WXpxUkxON05YMUE5eVpFTnIzeW9jR3hPaHNhQ2ZSNnA4dUhPNE5hU2M3OGd5Qk9MYmtiYzl0S1ktUlFsd2tKWERLRnV1czNMVWt1d0tjbGszT29yakJEUEcwd1dqNDVnMGc?oc=5)
+[Cadence, ScaleBridge Chip Program: 1 Barrier, 0 Prices - shattered.io](https://news.google.com/rss/articles/CBMiogFBVV95cUxOQkdsc2JOazNpOG1qcUpPZWxQOWZEYmJ1eE9QOVdUSXhtSXp2V2Z5TDB3R2JkZXFJWXM0c2NpTjV0WXpxUkxON05YMUE5eVpFTnIzeW9jR3hPaHNhQ2ZSNnA4dUhPNE5hU2M3OGd5Qk9MYmtiYzl0S1ktUlFsd2tKWERLRnV1czNMVWt1d0tjbGszT29yakJEUEcwd1dqNDVnMGc?oc=5)
 
-shattered.io reports that Cadence, ScaleBridge Labs EDA Program: 0 Prices Listed. Cadence:
+shattered.io reports that Cadence, ScaleBridge Chip Program: 1 Barrier, 0 Prices. Cadence:
 EDA/IP activity is an upstream signal for design starts that can become future foundry and etch
 demand.
 
 Source: shattered.io | Date: 2026-11-27
-
-### 55 - STMicroelectronics - Automotive and edge silicon
-
-[STMicroelectronics at Morgan Stanley conference: data centers drive growth By Investing.com - Investing.com India](https://news.google.com/rss/articles/CBMizwFBVV95cUxPR251N2poSm14VFZDUlZEZ0JBMWtGRE1jWXlWQkNHX0d1YmxjNXo0RFBla3l4QWFKOVBnRV92ZENmS2pDRWZYSU55Z25XS2xubHdrLUxtcjVxWGtyRDlsNVJveFZfdjZ2SEdCQTJmVWxYRGlHMUktR3NjZzZsVnNWSXhjTmhjX1BjdHBHN1ctYTdYWWVTb0ZPZF9oWk9fMnlMX1Y3bFdfckxxZW5UeHF3OTJjOG05U0ZzbEtYenE1X2VsTlozX19wdlBKOUh3WFU?oc=5)
-
-Investing.com India reports that STMicroelectronics at Morgan Stanley conference: data centers
-drive growth By Investing.com. STMicroelectronics: automotive and power-semiconductor demand can
-influence specialty fab loading and mature-node etch utilization.
-
-Source: Investing.com India | Date: 2026-11-19
 
 ### 55 - Renesas - Automotive and edge silicon
 
@@ -311,12 +300,11 @@ fab loading and mature-node etch utilization.
 
 Source: TechInsights | Date: 2026-11-25
 
-### 55 - Renesas - Automotive and edge silicon
+### 54 - NVIDIA - GPU / CPU roadmaps
 
-[Renesas Electronics (TSE:6723) Stock Forecast & Analyst Predictions - Simply Wall St](https://news.google.com/rss/articles/CBMikwFBVV95cUxOYzltSDZqblRmUnlVWkJxLTVRVldzb05qS0o0M2lfTGZLUVEzWUY2ODB0bDBKVWtVc0VobVpTTXRxVmx0dkF0TnV3S205TlV1WGFzNlI1azF6Y181Z3ZUNlBSd2NfQUZsdVpIMWdFb2QzdGhXVFRXUVJRdWVhYjhrckhSNXBNU1ZfNGtwRWRfQlRkYnM?oc=5)
+[AMD vs. Nvidia Stock: Who Has the Edge Heading Into 2027? - I/O Fund](https://news.google.com/rss/articles/CBMiXEFVX3lxTFB3c3BNWEthVFEtc1NCenFFRU5MM1Q0cEhnaDA0VDlTNDh5MU5jY0pQdnEzYzRBNXZNY1ZjUXZLQm5uZ2g4bURsZjBpdEZ2cTZ5VW54di1NSmhHZGpa?oc=5)
 
-Simply Wall St reports that Renesas Electronics (TSE:6723) Stock Forecast & Analyst Predictions.
-Renesas: automotive and power-semiconductor demand can influence specialty fab loading and
-mature-node etch utilization.
+I/O Fund reports that AMD vs. Nvidia Stock: Who Has the Edge Heading Into 2027?. NVIDIA: fab and
+capacity signals should be checked for ramp timing, layer complexity, and tool pull-ins.
 
-Source: Simply Wall St | Date: 2026-11-19
+Source: I/O Fund | Date: 2026-11-27
