@@ -1,28 +1,27 @@
 # Semiconductor Intelligence Report
 
-Generated: 2026-12-10T04:04:48.468184+00:00
+Generated: 2026-12-11T06:32:47.578499+00:00
 
 Tracked entities: 53
 
 ## What matters to conductor etch this week
 
-- **Japan's Rapidus pushes AI-grade 2nm mass production to fiscal 2028 or later, holds firm on fiscal 2027 for standard chips - BigGo Finance** - Rapidus: roadmap progress points to leading-edge process complexity where conductor etch timing matters.
+- **Intel Foundry expands EMIB, Foveros advanced packaging push - digitimes** - Intel Foundry: advanced packaging expansion can reshape adjacent process demand and customer priority.
 - **AWS still bets on TSMC, Taiwan suppliers amid CoWoS crunch, urges faster capacity expansion - digitimes** - TSMC: advanced packaging expansion can reshape adjacent process demand and customer priority.
-- **Intel Completes HBM Certification With All 3 Memory Makers, Mass-Produces 9-Reticle AI Package in Bid to Lead 'Ultra-Large Packaging' - BigGo Finance** - Intel Foundry: HBM demand can pull advanced DRAM capacity and packaging intensity forward, lifting conductor etch relevance.
-- **Intel certifies 3 HBM suppliers and starts advanced package production - Chosunbiz** - Intel Foundry: HBM demand can pull advanced DRAM capacity and packaging intensity forward, lifting conductor etch relevance.
+- **Intel Completes HBM Certification for Samsung, SK Hynix and Micron; 9x-Reticle Packaging Enters Production - BigGo Finance** - Intel Foundry: HBM demand can pull advanced DRAM capacity and packaging intensity forward, lifting conductor etch relevance.
 - **Intel Foundry customers mulling equity investments, CFO reveals - 'We do not need to raise money,' company says prepayments also being considered - Tom's Hardware** - Intel Foundry: roadmap progress points to leading-edge process complexity where conductor etch timing matters.
+- **Inventing and Building the Future in America | Semiconductors - Intel** - Intel Foundry: roadmap progress points to leading-edge process complexity where conductor etch timing matters.
 
 ## Ranked signals
 
-### 91 - Rapidus - EUV roadmap
+### 95 - Intel Foundry - Advanced packaging
 
-[Japan's Rapidus pushes AI-grade 2nm mass production to fiscal 2028 or later, holds firm on fiscal 2027 for standard chips - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTFBzekY2aTZ0QTNScndIVEdyb3QtWjJmQ0k1OTRIRjM5R2tfeXBzcVFOUEV5UnZBRVBCSExvaTg4dGZTX1lKdl9LY3RzOVJianNxZ3FHQjRGMDY4Nm1TMXZlUkx4TnU0UlJxaEdsODFISnhITzJYamc?oc=5)
+[Intel Foundry expands EMIB, Foveros advanced packaging push - digitimes](https://news.google.com/rss/articles/CBMimgFBVV95cUxQVnVRUXBnenZUcXF2R2tHQlFIai1xZFQ1M3p5Vml1NVlTU0RMUUN4Z29HSjJWa3RBa29KMXBkS1pzdUc1clM4Uk1nTy1MYk50b1VfRGVaSVpQeEljSENpOXNpb3pZVmx6TTNpNnVjOHdRdUw3YXpxQThRS19xZkZIRzZhemMycjU2cnZqcXIyTXFxRXpoSk1fNW9R?oc=5)
 
-BigGo Finance reports that Japan's Rapidus pushes AI-grade 2nm mass production to fiscal 2028 or
-later, holds firm on fiscal 2027 for standard chips. Rapidus: roadmap progress points to
-leading-edge process complexity where conductor etch timing matters.
+digitimes reports that Intel Foundry expands EMIB, Foveros advanced packaging push. Intel
+Foundry: advanced packaging expansion can reshape adjacent process demand and customer priority.
 
-Source: BigGo Finance | Date: 2026-12-03
+Source: digitimes | Date: 2026-12-08
 
 ### 89 - TSMC - Advanced packaging
 
@@ -36,24 +35,13 @@ Source: digitimes | Date: 2026-12-07
 
 ### 89 - Intel Foundry - Advanced packaging
 
-[Intel Completes HBM Certification With All 3 Memory Makers, Mass-Produces 9-Reticle AI Package in Bid to Lead 'Ultra-Large Packaging' - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTFBSaklfVFNxSkwwZnJxU1RXVl9Xc2lHWVdiWm0tMWFkbUp1cVRXYm9vRmFXRTV1UUpEWmRUYS1GeUVrXzliU3ZkaXBjYm5ZR3lOeXRDN2FoTFMtRXFnTl90cE1hblVLYmRhcDVkUXJhSkFwVkxuWXc?oc=5)
+[Intel Completes HBM Certification for Samsung, SK Hynix and Micron; 9x-Reticle Packaging Enters Production - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTFBBMW9ySVc3RXAtTnhUTkEtZFhaNG9IelBpSHRLNWp1VERKaFlSMGgyM1p5SzB5R1lHdjJWUUVLWlBHaHVpZFZOeE9yLU9Odnd5eUE0OHpXaU96bnNNUnR2VzNfd2NvMGYtOFdCenZJbDRyVDBhV3c?oc=5)
 
-BigGo Finance reports that Intel Completes HBM Certification With All 3 Memory Makers, Mass-
-Produces 9-Reticle AI Package in Bid to Lead 'Ultra-Large Packaging'. Intel Foundry: HBM demand
-can pull advanced DRAM capacity and packaging intensity forward, lifting conductor etch
-relevance.
+BigGo Finance reports that Intel Completes HBM Certification for Samsung, SK Hynix and Micron;
+9x-Reticle Packaging Enters Production. Intel Foundry: HBM demand can pull advanced DRAM
+capacity and packaging intensity forward, lifting conductor etch relevance.
 
-Source: BigGo Finance | Date: 2026-12-04
-
-### 89 - Intel Foundry - Advanced packaging
-
-[Intel certifies 3 HBM suppliers and starts advanced package production - Chosunbiz](https://news.google.com/rss/articles/CBMiekFVX3lxTFBCTDVCV1RhUENxVXhzNmdoQ2QtYjRvQnAyNmRLeVIwa1k2dzd0Yk5sd0xDTmJLQWk4bkRWR2ZkazZ4X21iSFBRT0E1RTZBclZPMnYxeXRzS0NCcWhsM0FUSjEwNjQ2aTJJZE5abVBiMGV4VDQzZ2pocWFR0gGOAUFVX3lxTE13R1RUeU5XcWlEeDQ3NElfUHJEdUZOOFJ4bWJ6WDRHc0dEaEF4TkZRSVVESkMxVGd6VTVWMWgxUjh4NjFFWFJ2LUhRT3J3eGs1V2ExTnlCS0hILUVhdUtYWVFCTWhZalF6cS05ZUk5czExZ1psUjhOa3puMHJrSTJZcWd5a1BIbGVwcndpOHc?oc=5)
-
-Chosunbiz reports that Intel certifies 3 HBM suppliers and starts advanced package production.
-Intel Foundry: HBM demand can pull advanced DRAM capacity and packaging intensity forward,
-lifting conductor etch relevance.
-
-Source: Chosunbiz | Date: 2026-12-04
+Source: BigGo Finance | Date: 2026-12-07
 
 ### 85 - Intel Foundry - EUV roadmap
 
@@ -116,63 +104,41 @@ Source: Invezz | Date: 2026-11-30
 
 ### 73 - Kioxia - NAND / DRAM pricing
 
-[Global Top Five NAND Flash Suppliers' Combined Revenue Rose by 25.2% QoQ in 3Q26; Broad Price Hikes Helped Kioxia Reclaim Third Place, Says TrendForce - TrendForce](https://news.google.com/rss/articles/CBMicEFVX3lxTE9VbTkyR2NJOUhORTlJdWNwNi1Nc3R3aDlRSEhxdVA4LWpHQmtpR3RFeHFqbGZGM1dMdXFZbmxfaEpjX2hvQmI4Vy1OcWtsUm9wc3J0a2hCYWV1aVZpZXRUWXNCT2ZxaTJSOW52QjJPVHc?oc=5)
+[Kioxia Caps Its Own NAND Pricing After a 70% Quarter, and Rules Out an SK Hynix Merger - FinanceFeeds](https://news.google.com/rss/articles/CBMie0FVX3lxTFBRbVJONzZrYnhYVGNlMkNQaVV3ZE9DbFFVeExrWjVRdENHN2xFODkxemNhekhGOXdHd3daZkdjbkNCRUdFQnR6VVJKaWtnQUE0dDdaTnY1R1cxOFNCUGYyeWlZczBNbExHdzFEWm5Md0lWYjNlVjJRMnVYVQ?oc=5)
 
-TrendForce reports that Global Top Five NAND Flash Suppliers' Combined Revenue Rose by 25.2% QoQ
-in 3Q26; Broad Price Hikes Helped Kioxia Reclaim Third Place, Says TrendForce. Kioxia: memory
-price and utilization momentum help estimate when deferred etch demand may return.
+FinanceFeeds reports that Kioxia Caps Its Own NAND Pricing After a 70% Quarter, and Rules Out an
+SK Hynix Merger. Kioxia: memory price and utilization momentum help estimate when deferred etch
+demand may return.
 
-Source: TrendForce | Date: 2026-12-02
+Source: FinanceFeeds | Date: 2026-12-03
 
-### 73 - Kioxia - NAND / DRAM pricing
+### 72 - Cerebras - AI accelerator demand
 
-[Kioxia's Hiroo Ota: NAND Shifts to Customization; Long-Term Contracts Lock In Prices, Over Half of 2028 Sales Volume Secured - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE4xZDIzTGJPTVBWZ0UxaFpQWVRHWTZpTGkwT0o5U2MyZFkwLURiNzFjVnJYamRoRi10UUkzSDA4c216TjU4VXJIa3hfNVBZUy0zcy1ZZTZtaDl5eHQ5eTlma2ZHNkMtMFBkYy15emljRE1uNTRHc0E?oc=5)
+[Cerebras vs. AMD: Which AI Chip Stock Has the Edge Right Now? - TradingView](https://news.google.com/rss/articles/CBMitAFBVV95cUxNYWFzRS0tSy1FNkNhWHJIa3h3QXlSRk1aNEtoQkZoamFZYkdQbGNPbTBHYUNsUFluUzFSdjY1UWozVkRfb2FhdDduVVhwbG1INkJQV0dMa25wbWoxckc5R3BRaU1VY1Bydk5oN09wcUVlR3o5azVwdUpUd3FPbzd3Z0s5V3dzVzlHV25ELUYxTFI4aVVkLWRoUmNCVlJGcWY2R2lpMWZ3MnV4amxzb2pYRHZUcHU?oc=5)
 
-BigGo Finance reports that Kioxia's Hiroo Ota: NAND Shifts to Customization; Long-Term Contracts
-Lock In Prices, Over Half of 2028 Sales Volume Secured. Kioxia: memory price and utilization
-momentum help estimate when deferred etch demand may return.
+TradingView reports that Cerebras vs. AMD: Which AI Chip Stock Has the Edge Right Now?.
+Cerebras: AI accelerator momentum is a leading indicator for CoWoS/HBM constraints and etch-
+intensive foundry demand.
 
-Source: BigGo Finance | Date: 2026-12-02
-
-### 73 - Western Digital - NAND / DRAM pricing
-
-[Micron, Sandisk And Western Digital: How AI Is Rewriting Memory Economics - Seeking Alpha](https://news.google.com/rss/articles/CBMisgFBVV95cUxQVkRYUFl3TjlwTkd5a21wM0VCdC1ObmRrS3NVTVNETlZiT3hCZWtfRTI5SmpBUFZNTTNxTTJtMWxjSVo3aWZNUndSNzA1X3JCMUl5NTZaeFo2Sk1XOFhOemlDaGx0ek9rcG4yZWt3Q0dYM01hUWd6WXFwZFhpTno2MVlkckNnRkhnTVpiUG1DeHkyOGdlWmFRT01EYjh1b3JaWW5qSUw2ZF9ZWHBpVnFVWmxR?oc=5)
-
-Seeking Alpha reports that Micron, Sandisk And Western Digital: How AI Is Rewriting Memory
-Economics. Western Digital: memory price and utilization momentum help estimate when deferred
-etch demand may return.
-
-Source: Seeking Alpha | Date: 2026-12-08
-
-### 70 - SK hynix - CapEx changes
-
-[Perennial No. 3 bets big on US chip revival to close gap with Samsung, SK hynix - 헤럴드경제](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1KbEFUeklmM2pxN2QwcnhDVm5tXzBnUEswNkczY0FXSGdRT1FJMVVEaVZ3bExIaG9rLUhuMFJBOTc1MUdhSkdPaW5qX3Zxd3FzT3pBQ0ozNA?oc=5)
-
-헤럴드경제 reports that Perennial No. 3 bets big on US chip revival to close gap with Samsung, SK
-hynix. SK hynix: CapEx language is a direct read-through to WFE budgets, timing, and tool
-allocation.
-
-Source: 헤럴드경제 | Date: 2026-12-02
-
-### 69 - NXP - Automotive and edge silicon
-
-[NXP taps in-house capacity as AI, auto, industry drive chip demand - digitimes](https://news.google.com/rss/articles/CBMijwFBVV95cUxOYkI1bElvdUpydzJDYlAtVHkzZWN2M0wtTVJ0ZUxDNThoU1l1d0htcUJKOW01MnpSMUhMcHBUUjlDNjlBMnhvdHJIaUJoY0s0Vk1KbzhydHVMdnlLeWNNZlhUYTZnVFlFS29YRmE0eHRFbTJtbFNoVFhVSy1yY3l6MnVYNVVuV2JXLUFkcnlRRQ?oc=5)
-
-digitimes reports that NXP taps in-house capacity as AI, auto, industry drive chip demand. NXP:
-EDA/IP activity is an upstream signal for design starts that can become future foundry and etch
-demand.
-
-Source: digitimes | Date: 2026-12-10
+Source: TradingView | Date: 2026-11-30
 
 ### 68 - NVIDIA - AI accelerator demand
 
-[AMD vs. Nvidia Stock: Who Has the Edge Heading Into 2027? - I/O Fund](https://news.google.com/rss/articles/CBMiXEFVX3lxTFB3c3BNWEthVFEtc1NCenFFRU5MM1Q0cEhnaDA0VDlTNDh5MU5jY0pQdnEzYzRBNXZNY1ZjUXZLQm5uZ2g4bURsZjBpdEZ2cTZ5VW54di1NSmhHZGpa?oc=5)
+[AMD vs. Nvidia Stock: Who Has the Edge in 2027? - I/O Fund](https://news.google.com/rss/articles/CBMiXEFVX3lxTFB3c3BNWEthVFEtc1NCenFFRU5MM1Q0cEhnaDA0VDlTNDh5MU5jY0pQdnEzYzRBNXZNY1ZjUXZLQm5uZ2g4bURsZjBpdEZ2cTZ5VW54di1NSmhHZGpa?oc=5)
 
-I/O Fund reports that AMD vs. Nvidia Stock: Who Has the Edge Heading Into 2027?. NVIDIA: AI
-accelerator momentum is a leading indicator for CoWoS/HBM constraints and etch-intensive foundry
-demand.
+I/O Fund reports that AMD vs. Nvidia Stock: Who Has the Edge in 2027?. NVIDIA: AI accelerator
+momentum is a leading indicator for CoWoS/HBM constraints and etch-intensive foundry demand.
 
 Source: I/O Fund | Date: 2026-11-27
+
+### 67 - TSMC - Advanced packaging
+
+[Best Time to Snatch TSMC Orders: Has the Perfect Opportunity Arrived? - eu.36kr.com](https://news.google.com/rss/articles/CBMiU0FVX3lxTE4yeVVtaGY5blNGMm1TUDRpQ3haVW9ZWEdOaUN1VEROeUpZcXVIdHQ2eHZ4WnNQZ3VaTEZzLW5xYXRWVWJNU0ZCcGhiZm9sX3lfdktz?oc=5)
+
+eu.36kr.com reports that Best Time to Snatch TSMC Orders: Has the Perfect Opportunity Arrived?.
+TSMC: advanced packaging expansion can reshape adjacent process demand and customer priority.
+
+Source: eu.36kr.com | Date: 2026-12-06
 
 ### 66 - TSMC - Fab announcements
 
@@ -182,6 +148,16 @@ explainx.ai reports that TSMC $365B Arizona? CEO Says $100B More on $265B. TSMC:
 capacity signals should be checked for ramp timing, layer complexity, and tool pull-ins.
 
 Source: explainx.ai | Date: 2026-12-04
+
+### 66 - TSMC - Fab announcements
+
+[TSMC's November Revenue Hits NT$561.9 Billion, a Record for the Month; Shares Close Lower at NT$2,110 on Ex-Dividend Day - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE1Pa2hHaXh4c3dwdEw5V0VZekdCSXNQdXRkWGl4UWJObzZ5djI4WmJZVDdnTmZUNU45SFlrYWZvUDEyUkNMMzZTR0NZWDlpVTktVnB3bGY0S2tMQXAtTXhJVk1VeW1MTTBwc3NlOFJnaG9PS19NaVE?oc=5)
+
+BigGo Finance reports that TSMC's November Revenue Hits NT$561.9 Billion, a Record for the
+Month; Shares Close Lower at NT$2,110 on Ex-Dividend Day. TSMC: fab and capacity signals should
+be checked for ramp timing, layer complexity, and tool pull-ins.
+
+Source: BigGo Finance | Date: 2026-12-10
 
 ### 66 - GlobalFoundries - Fab announcements
 
@@ -202,6 +178,16 @@ Predictions. Tower Semiconductor: fab and capacity signals should be checked for
 layer complexity, and tool pull-ins.
 
 Source: Simply Wall St | Date: 2026-12-07
+
+### 66 - Vanguard International Semiconductor - Fab announcements
+
+[Taiwan's VIS posts record November revenue as 8-inch wafer market tightens - Taiwan News](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBtb1RfNDZoMmI3Y0Vxd0FSZzJHUG9JSjNObk01TjNlQTlrY3ZKSWVCSWp0czh3Z2RHWjlCZFZ4ZVBkcmtKMjk5bWppWGtEb2ZlU09GRnkzOXA?oc=5)
+
+Taiwan News reports that Taiwan's VIS posts record November revenue as 8-inch wafer market
+tightens. Vanguard International Semiconductor: fab and capacity signals should be checked for
+ramp timing, layer complexity, and tool pull-ins.
+
+Source: Taiwan News | Date: 2026-12-10
 
 ### 66 - Texas Instruments - Fab announcements
 
@@ -225,13 +211,23 @@ Source: TradingKey | Date: 2026-11-27
 
 ### 66 - Texas Instruments - Fab announcements
 
-[Texas Instruments Inc Stock (TXN) Moved Up by 3.46% on Dec 3: Facts Behind the Movement - TradingKey](https://news.google.com/rss/articles/CBMiigFBVV95cUxPbDNob2hKbnlfTllBT0ViUjNOaU9KYlFsS2l2OTh2TnRheldtS1prT0pQZTJHY1ZXYm1fV2xKUXRHZElIYmd0bkkwdTNuU3FfRXRpZ01PV211UER2aXRJVXg5MVlmYmFiS3Q3dFJZWXdEakRzazdHbkFvaWhCNkpKcUtyMEpsQ0RoZGc?oc=5)
+[Texas Instruments Inc Stock (TXN) Moved Down by 4.07% on Dec 10: What Investors Need To Know - TradingKey](https://news.google.com/rss/articles/CBMiigFBVV95cUxOUFV1YnAzRHdLM05DblVGdl84ZlRndnVWazdWdGRfNHhNczhYOGZVTjF4dHJUMnVLOUk2V1VycW1hdW9DRHU0cVVGT251dlQ5ejY2LUhvcFdXNVp3QTR2eThVWWJleEdLMjdPaVhURktzYkREVzRBNnJmdW1wMG9FbUtkTHZhVUVjT0E?oc=5)
 
-TradingKey reports that Texas Instruments Inc Stock (TXN) Moved Up by 3.46% on Dec 3: Facts
-Behind the Movement. Texas Instruments: fab and capacity signals should be checked for ramp
+TradingKey reports that Texas Instruments Inc Stock (TXN) Moved Down by 4.07% on Dec 10: What
+Investors Need To Know. Texas Instruments: fab and capacity signals should be checked for ramp
 timing, layer complexity, and tool pull-ins.
 
-Source: TradingKey | Date: 2026-12-03
+Source: TradingKey | Date: 2026-12-10
+
+### 64 - Infineon - Automotive and edge silicon
+
+[CUMI and Infineon to build India's largest SiC substrate wafer fab - digitimes](https://news.google.com/rss/articles/CBMimwFBVV95cUxPMGdLdWZnMFR6NURWeEJSTHJxUkpxdXlrVDJCYUZvMEFfc2k3QmM3NE9ONnlXYW5fT0R0cGRHSTQyVDVGUnJJRXg0ei1rUnhpd1VGRGduNmtvaU1LOXU3Q3ZheGFBanJmazFJQUk5eDQ5ZWxkSnJ2SGMwelZZVTc5cGl5TW5mMmhjelhqR1AzTE0wX194alZ0UWdaQQ?oc=5)
+
+digitimes reports that CUMI and Infineon to build India's largest SiC substrate wafer fab.
+Infineon: automotive and power-semiconductor demand can influence specialty fab loading and
+mature-node etch utilization.
+
+Source: digitimes | Date: 2026-12-11
 
 ### 64 - Broadcom - ASIC and custom silicon
 
@@ -242,6 +238,16 @@ Seeking Alpha reports that Broadcom Q4 Preview: Ignore Google's TPU Cut Noise (R
 capacity, and advanced-node etch pull.
 
 Source: Seeking Alpha | Date: 2026-12-03
+
+### 64 - Marvell - ASIC and custom silicon
+
+[Broadcom, Marvell and the custom ASIC design partners - MLQ.ai](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVldkTDEydF92ZjVzUlh5cllpaDlyRVlhckk0QTRtYS1Fay1pYUQ4TzlrbnBQNVpwVG03SVRNampWdmk2XzF1VW5VY3RBM01MaXVKVm16ZnJidUI4MDlpVklwNDluUE5lTkRuWWV5WWlvV3BCUWk1VkZPWnZ6MFJWMVQ5TEVzZ2huMDdDcm9NTWZVLUxKQThBTkRpSG9nbGdtMGNDU1cyeU1RaE1OWDM3SkNqaktwSUxV?oc=5)
+
+MLQ.ai reports that Broadcom, Marvell and the custom ASIC design partners. Marvell: custom
+silicon demand can translate into foundry starts, packaging capacity, and advanced-node etch
+pull.
+
+Source: MLQ.ai | Date: 2026-12-03
 
 ### 64 - ASE - OSAT / packaging capacity
 
@@ -254,21 +260,21 @@ Source: shattered.io | Date: 2026-12-01
 
 ### 58 - Cadence - EDA / IP design starts
 
-[Cadence, ScaleBridge Chip Program: 1 Barrier, 0 Prices - shattered.io](https://news.google.com/rss/articles/CBMiogFBVV95cUxOQkdsc2JOazNpOG1qcUpPZWxQOWZEYmJ1eE9QOVdUSXhtSXp2V2Z5TDB3R2JkZXFJWXM0c2NpTjV0WXpxUkxON05YMUE5eVpFTnIzeW9jR3hPaHNhQ2ZSNnA4dUhPNE5hU2M3OGd5Qk9MYmtiYzl0S1ktUlFsd2tKWERLRnV1czNMVWt1d0tjbGszT29yakJEUEcwd1dqNDVnMGc?oc=5)
+[Cadence, ScaleBridge Labs EDA Program: 0 Prices Listed - shattered.io](https://news.google.com/rss/articles/CBMiogFBVV95cUxOQkdsc2JOazNpOG1qcUpPZWxQOWZEYmJ1eE9QOVdUSXhtSXp2V2Z5TDB3R2JkZXFJWXM0c2NpTjV0WXpxUkxON05YMUE5eVpFTnIzeW9jR3hPaHNhQ2ZSNnA4dUhPNE5hU2M3OGd5Qk9MYmtiYzl0S1ktUlFsd2tKWERLRnV1czNMVWt1d0tjbGszT29yakJEUEcwd1dqNDVnMGc?oc=5)
 
-shattered.io reports that Cadence, ScaleBridge Chip Program: 1 Barrier, 0 Prices. Cadence:
+shattered.io reports that Cadence, ScaleBridge Labs EDA Program: 0 Prices Listed. Cadence:
 EDA/IP activity is an upstream signal for design starts that can become future foundry and etch
 demand.
 
 Source: shattered.io | Date: 2026-11-27
 
-### 55 - STMicroelectronics - Automotive and edge silicon
+### 55 - Infineon - Automotive and edge silicon
 
-[How Raised AI Revenue Guidance Will Impact STMicroelectronics Stock (ENXTPA:STMPA) - Simply Wall St](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZ0NidFhEam9IYzhvZEFPX2pMZFhEYTBweG1ldUtBZ2hWSVJETzE4djhCazhCQTZGd3NHTWZMdnJJNFVrZ2k4MlFfSDdtSGU4ZWNVUUUxcWE2c1NSbU1RM01YbDA0OGItVlhhMnNtYVJEQlhfYWJ4RWlBdngzWVUzWVZOQTFKZjJEYzYzSE5rUE0xMjRIRFdZcEpUWlV1ZmxLbVhHb1VnUXFKOTlaaExZQ0tmczF5ZXRqczMwckdzalBLYnAtZzBxVWsybzU2Sm5lRnVTRG44TW8tZjYzMEFMQjBB?oc=5)
+[Infineon Technologies (XTRA:IFX) Stock Forecast & Analyst Predictions - Simply Wall St](https://news.google.com/rss/articles/CBMilAFBVV95cUxOYjBJdEo4bHFPaC0yZ3NUTkEyY2h1WmZKZXRZbkRXYXcyYTZwd1BtR2JOWlEzbzZETFI4REc4bkVtMkY5SWN0Qmx6cW1mRmxxQ1E1OVZFUmJsSEdnQTRqdFhIUzg3NWYzbDVINzB2TGYzcGl1WFVqTlMzZzMxdDNVTWpFR0ppVVlVV2YtZGRGZnFjVU1W?oc=5)
 
-Simply Wall St reports that How Raised AI Revenue Guidance Will Impact STMicroelectronics Stock
-(ENXTPA:STMPA). STMicroelectronics: automotive and power-semiconductor demand can influence
-specialty fab loading and mature-node etch utilization.
+Simply Wall St reports that Infineon Technologies (XTRA:IFX) Stock Forecast & Analyst
+Predictions. Infineon: automotive and power-semiconductor demand can influence specialty fab
+loading and mature-node etch utilization.
 
 Source: Simply Wall St | Date: 2026-12-05
 
@@ -281,3 +287,12 @@ Renesas: automotive and power-semiconductor demand can influence specialty fab l
 mature-node etch utilization.
 
 Source: Simply Wall St | Date: 2026-12-04
+
+### 54 - NVIDIA - GPU / CPU roadmaps
+
+[AMD vs. Nvidia Stock: Who Has the Edge in 2027? - Medium](https://news.google.com/rss/articles/CBMikgFBVV95cUxQUjlCVjBMM2EtODZUdVdlY3JMNHFWVWctblNaM2lQNW1MVUNEUV9DUGdkdmk4bG9jNWFQRHlZQ3RQZHlRb0Z5ZXhTbU9YU2RkTWxTV3ZuZFVTWUVfRGpjRE5iR0FnblJxcENUNnEzTHF2RnFVdVJTZWt1VVNnc2dhUXcwa2FkUmxZMl9SUDc0UVI4Zw?oc=5)
+
+Medium reports that AMD vs. Nvidia Stock: Who Has the Edge in 2027?. NVIDIA: fab and capacity
+signals should be checked for ramp timing, layer complexity, and tool pull-ins.
+
+Source: Medium | Date: 2026-12-02

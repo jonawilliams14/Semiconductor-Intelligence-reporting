@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T04:04:48.468184+00:00",
+  "generated_at": "2026-12-11T06:32:47.578499+00:00",
   "customers": [
     "TSMC",
     "Samsung Foundry",
@@ -137,36 +137,36 @@
   ],
   "brief": [
     {
-      "headline": "Japan's Rapidus pushes AI-grade 2nm mass production to fiscal 2028 or later, holds firm on fiscal 2027 for standard chips - BigGo Finance",
-      "implication": "Rapidus: roadmap progress points to leading-edge process complexity where conductor etch timing matters."
+      "headline": "Intel Foundry expands EMIB, Foveros advanced packaging push - digitimes",
+      "implication": "Intel Foundry: advanced packaging expansion can reshape adjacent process demand and customer priority."
     },
     {
       "headline": "AWS still bets on TSMC, Taiwan suppliers amid CoWoS crunch, urges faster capacity expansion - digitimes",
       "implication": "TSMC: advanced packaging expansion can reshape adjacent process demand and customer priority."
     },
     {
-      "headline": "Intel Completes HBM Certification With All 3 Memory Makers, Mass-Produces 9-Reticle AI Package in Bid to Lead 'Ultra-Large Packaging' - BigGo Finance",
-      "implication": "Intel Foundry: HBM demand can pull advanced DRAM capacity and packaging intensity forward, lifting conductor etch relevance."
-    },
-    {
-      "headline": "Intel certifies 3 HBM suppliers and starts advanced package production - Chosunbiz",
+      "headline": "Intel Completes HBM Certification for Samsung, SK Hynix and Micron; 9x-Reticle Packaging Enters Production - BigGo Finance",
       "implication": "Intel Foundry: HBM demand can pull advanced DRAM capacity and packaging intensity forward, lifting conductor etch relevance."
     },
     {
       "headline": "Intel Foundry customers mulling equity investments, CFO reveals - 'We do not need to raise money,' company says prepayments also being considered - Tom's Hardware",
       "implication": "Intel Foundry: roadmap progress points to leading-edge process complexity where conductor etch timing matters."
+    },
+    {
+      "headline": "Inventing and Building the Future in America | Semiconductors - Intel",
+      "implication": "Intel Foundry: roadmap progress points to leading-edge process complexity where conductor etch timing matters."
     }
   ],
   "signals": [
     {
-      "customer": "Rapidus",
-      "topic": "EUV roadmap",
-      "title": "Japan's Rapidus pushes AI-grade 2nm mass production to fiscal 2028 or later, holds firm on fiscal 2027 for standard chips - BigGo Finance",
-      "summary": "BigGo Finance reports that Japan's Rapidus pushes AI-grade 2nm mass production to fiscal 2028 or later, holds firm on fiscal 2027 for standard chips. Rapidus: roadmap progress points to leading-edge process complexity where conductor etch timing matters.",
-      "impact_score": 91,
-      "date": "2026-12-03",
-      "source": "BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBzekY2aTZ0QTNScndIVEdyb3QtWjJmQ0k1OTRIRjM5R2tfeXBzcVFOUEV5UnZBRVBCSExvaTg4dGZTX1lKdl9LY3RzOVJianNxZ3FHQjRGMDY4Nm1TMXZlUkx4TnU0UlJxaEdsODFISnhITzJYamc?oc=5"
+      "customer": "Intel Foundry",
+      "topic": "Advanced packaging",
+      "title": "Intel Foundry expands EMIB, Foveros advanced packaging push - digitimes",
+      "summary": "digitimes reports that Intel Foundry expands EMIB, Foveros advanced packaging push. Intel Foundry: advanced packaging expansion can reshape adjacent process demand and customer priority.",
+      "impact_score": 95,
+      "date": "2026-12-08",
+      "source": "digitimes",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVnVRUXBnenZUcXF2R2tHQlFIai1xZFQ1M3p5Vml1NVlTU0RMUUN4Z29HSjJWa3RBa29KMXBkS1pzdUc1clM4Uk1nTy1MYk50b1VfRGVaSVpQeEljSENpOXNpb3pZVmx6TTNpNnVjOHdRdUw3YXpxQThRS19xZkZIRzZhemMycjU2cnZqcXIyTXFxRXpoSk1fNW9R?oc=5"
     },
     {
       "customer": "TSMC",
@@ -181,22 +181,12 @@
     {
       "customer": "Intel Foundry",
       "topic": "Advanced packaging",
-      "title": "Intel Completes HBM Certification With All 3 Memory Makers, Mass-Produces 9-Reticle AI Package in Bid to Lead 'Ultra-Large Packaging' - BigGo Finance",
-      "summary": "BigGo Finance reports that Intel Completes HBM Certification With All 3 Memory Makers, Mass-Produces 9-Reticle AI Package in Bid to Lead 'Ultra-Large Packaging'. Intel Foundry: HBM demand can pull advanced DRAM capacity and packaging intensity forward, lifting conductor etch relevance.",
+      "title": "Intel Completes HBM Certification for Samsung, SK Hynix and Micron; 9x-Reticle Packaging Enters Production - BigGo Finance",
+      "summary": "BigGo Finance reports that Intel Completes HBM Certification for Samsung, SK Hynix and Micron; 9x-Reticle Packaging Enters Production. Intel Foundry: HBM demand can pull advanced DRAM capacity and packaging intensity forward, lifting conductor etch relevance.",
       "impact_score": 89,
-      "date": "2026-12-04",
+      "date": "2026-12-07",
       "source": "BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBSaklfVFNxSkwwZnJxU1RXVl9Xc2lHWVdiWm0tMWFkbUp1cVRXYm9vRmFXRTV1UUpEWmRUYS1GeUVrXzliU3ZkaXBjYm5ZR3lOeXRDN2FoTFMtRXFnTl90cE1hblVLYmRhcDVkUXJhSkFwVkxuWXc?oc=5"
-    },
-    {
-      "customer": "Intel Foundry",
-      "topic": "Advanced packaging",
-      "title": "Intel certifies 3 HBM suppliers and starts advanced package production - Chosunbiz",
-      "summary": "Chosunbiz reports that Intel certifies 3 HBM suppliers and starts advanced package production. Intel Foundry: HBM demand can pull advanced DRAM capacity and packaging intensity forward, lifting conductor etch relevance.",
-      "impact_score": 89,
-      "date": "2026-12-04",
-      "source": "Chosunbiz",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBCTDVCV1RhUENxVXhzNmdoQ2QtYjRvQnAyNmRLeVIwa1k2dzd0Yk5sd0xDTmJLQWk4bkRWR2ZkazZ4X21iSFBRT0E1RTZBclZPMnYxeXRzS0NCcWhsM0FUSjEwNjQ2aTJJZE5abVBiMGV4VDQzZ2pocWFR0gGOAUFVX3lxTE13R1RUeU5XcWlEeDQ3NElfUHJEdUZOOFJ4bWJ6WDRHc0dEaEF4TkZRSVVESkMxVGd6VTVWMWgxUjh4NjFFWFJ2LUhRT3J3eGs1V2ExTnlCS0hILUVhdUtYWVFCTWhZalF6cS05ZUk5czExZ1psUjhOa3puMHJrSTJZcWd5a1BIbGVwcndpOHc?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBBMW9ySVc3RXAtTnhUTkEtZFhaNG9IelBpSHRLNWp1VERKaFlSMGgyM1p5SzB5R1lHdjJWUUVLWlBHaHVpZFZOeE9yLU9Odnd5eUE0OHpXaU96bnNNUnR2VzNfd2NvMGYtOFdCenZJbDRyVDBhV3c?oc=5"
     },
     {
       "customer": "Intel Foundry",
@@ -261,62 +251,42 @@
     {
       "customer": "Kioxia",
       "topic": "NAND / DRAM pricing",
-      "title": "Global Top Five NAND Flash Suppliers' Combined Revenue Rose by 25.2% QoQ in 3Q26; Broad Price Hikes Helped Kioxia Reclaim Third Place, Says TrendForce - TrendForce",
-      "summary": "TrendForce reports that Global Top Five NAND Flash Suppliers' Combined Revenue Rose by 25.2% QoQ in 3Q26; Broad Price Hikes Helped Kioxia Reclaim Third Place, Says TrendForce. Kioxia: memory price and utilization momentum help estimate when deferred etch demand may return.",
+      "title": "Kioxia Caps Its Own NAND Pricing After a 70% Quarter, and Rules Out an SK Hynix Merger - FinanceFeeds",
+      "summary": "FinanceFeeds reports that Kioxia Caps Its Own NAND Pricing After a 70% Quarter, and Rules Out an SK Hynix Merger. Kioxia: memory price and utilization momentum help estimate when deferred etch demand may return.",
       "impact_score": 73,
-      "date": "2026-12-02",
-      "source": "TrendForce",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9VbTkyR2NJOUhORTlJdWNwNi1Nc3R3aDlRSEhxdVA4LWpHQmtpR3RFeHFqbGZGM1dMdXFZbmxfaEpjX2hvQmI4Vy1OcWtsUm9wc3J0a2hCYWV1aVZpZXRUWXNCT2ZxaTJSOW52QjJPVHc?oc=5"
+      "date": "2026-12-03",
+      "source": "FinanceFeeds",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBRbVJONzZrYnhYVGNlMkNQaVV3ZE9DbFFVeExrWjVRdENHN2xFODkxemNhekhGOXdHd3daZkdjbkNCRUdFQnR6VVJKaWtnQUE0dDdaTnY1R1cxOFNCUGYyeWlZczBNbExHdzFEWm5Md0lWYjNlVjJRMnVYVQ?oc=5"
     },
     {
-      "customer": "Kioxia",
-      "topic": "NAND / DRAM pricing",
-      "title": "Kioxia's Hiroo Ota: NAND Shifts to Customization; Long-Term Contracts Lock In Prices, Over Half of 2028 Sales Volume Secured - BigGo Finance",
-      "summary": "BigGo Finance reports that Kioxia's Hiroo Ota: NAND Shifts to Customization; Long-Term Contracts Lock In Prices, Over Half of 2028 Sales Volume Secured. Kioxia: memory price and utilization momentum help estimate when deferred etch demand may return.",
-      "impact_score": 73,
-      "date": "2026-12-02",
-      "source": "BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4xZDIzTGJPTVBWZ0UxaFpQWVRHWTZpTGkwT0o5U2MyZFkwLURiNzFjVnJYamRoRi10UUkzSDA4c216TjU4VXJIa3hfNVBZUy0zcy1ZZTZtaDl5eHQ5eTlma2ZHNkMtMFBkYy15emljRE1uNTRHc0E?oc=5"
-    },
-    {
-      "customer": "Western Digital",
-      "topic": "NAND / DRAM pricing",
-      "title": "Micron, Sandisk And Western Digital: How AI Is Rewriting Memory Economics - Seeking Alpha",
-      "summary": "Seeking Alpha reports that Micron, Sandisk And Western Digital: How AI Is Rewriting Memory Economics. Western Digital: memory price and utilization momentum help estimate when deferred etch demand may return.",
-      "impact_score": 73,
-      "date": "2026-12-08",
-      "source": "Seeking Alpha",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVkRYUFl3TjlwTkd5a21wM0VCdC1ObmRrS3NVTVNETlZiT3hCZWtfRTI5SmpBUFZNTTNxTTJtMWxjSVo3aWZNUndSNzA1X3JCMUl5NTZaeFo2Sk1XOFhOemlDaGx0ek9rcG4yZWt3Q0dYM01hUWd6WXFwZFhpTno2MVlkckNnRkhnTVpiUG1DeHkyOGdlWmFRT01EYjh1b3JaWW5qSUw2ZF9ZWHBpVnFVWmxR?oc=5"
-    },
-    {
-      "customer": "SK hynix",
-      "topic": "CapEx changes",
-      "title": "Perennial No. 3 bets big on US chip revival to close gap with Samsung, SK hynix - \ud5e4\ub7f4\ub4dc\uacbd\uc81c",
-      "summary": "\ud5e4\ub7f4\ub4dc\uacbd\uc81c reports that Perennial No. 3 bets big on US chip revival to close gap with Samsung, SK hynix. SK hynix: CapEx language is a direct read-through to WFE budgets, timing, and tool allocation.",
-      "impact_score": 70,
-      "date": "2026-12-02",
-      "source": "\ud5e4\ub7f4\ub4dc\uacbd\uc81c",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1KbEFUeklmM2pxN2QwcnhDVm5tXzBnUEswNkczY0FXSGdRT1FJMVVEaVZ3bExIaG9rLUhuMFJBOTc1MUdhSkdPaW5qX3Zxd3FzT3pBQ0ozNA?oc=5"
-    },
-    {
-      "customer": "NXP",
-      "topic": "Automotive and edge silicon",
-      "title": "NXP taps in-house capacity as AI, auto, industry drive chip demand - digitimes",
-      "summary": "digitimes reports that NXP taps in-house capacity as AI, auto, industry drive chip demand. NXP: EDA/IP activity is an upstream signal for design starts that can become future foundry and etch demand.",
-      "impact_score": 69,
-      "date": "2026-12-10",
-      "source": "digitimes",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYkI1bElvdUpydzJDYlAtVHkzZWN2M0wtTVJ0ZUxDNThoU1l1d0htcUJKOW01MnpSMUhMcHBUUjlDNjlBMnhvdHJIaUJoY0s0Vk1KbzhydHVMdnlLeWNNZlhUYTZnVFlFS29YRmE0eHRFbTJtbFNoVFhVSy1yY3l6MnVYNVVuV2JXLUFkcnlRRQ?oc=5"
+      "customer": "Cerebras",
+      "topic": "AI accelerator demand",
+      "title": "Cerebras vs. AMD: Which AI Chip Stock Has the Edge Right Now? - TradingView",
+      "summary": "TradingView reports that Cerebras vs. AMD: Which AI Chip Stock Has the Edge Right Now?. Cerebras: AI accelerator momentum is a leading indicator for CoWoS/HBM constraints and etch-intensive foundry demand.",
+      "impact_score": 72,
+      "date": "2026-11-30",
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYWFzRS0tSy1FNkNhWHJIa3h3QXlSRk1aNEtoQkZoamFZYkdQbGNPbTBHYUNsUFluUzFSdjY1UWozVkRfb2FhdDduVVhwbG1INkJQV0dMa25wbWoxckc5R3BRaU1VY1Bydk5oN09wcUVlR3o5azVwdUpUd3FPbzd3Z0s5V3dzVzlHV25ELUYxTFI4aVVkLWRoUmNCVlJGcWY2R2lpMWZ3MnV4amxzb2pYRHZUcHU?oc=5"
     },
     {
       "customer": "NVIDIA",
       "topic": "AI accelerator demand",
-      "title": "AMD vs. Nvidia Stock: Who Has the Edge Heading Into 2027? - I/O Fund",
-      "summary": "I/O Fund reports that AMD vs. Nvidia Stock: Who Has the Edge Heading Into 2027?. NVIDIA: AI accelerator momentum is a leading indicator for CoWoS/HBM constraints and etch-intensive foundry demand.",
+      "title": "AMD vs. Nvidia Stock: Who Has the Edge in 2027? - I/O Fund",
+      "summary": "I/O Fund reports that AMD vs. Nvidia Stock: Who Has the Edge in 2027?. NVIDIA: AI accelerator momentum is a leading indicator for CoWoS/HBM constraints and etch-intensive foundry demand.",
       "impact_score": 68,
       "date": "2026-11-27",
       "source": "I/O Fund",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB3c3BNWEthVFEtc1NCenFFRU5MM1Q0cEhnaDA0VDlTNDh5MU5jY0pQdnEzYzRBNXZNY1ZjUXZLQm5uZ2g4bURsZjBpdEZ2cTZ5VW54di1NSmhHZGpa?oc=5"
+    },
+    {
+      "customer": "TSMC",
+      "topic": "Advanced packaging",
+      "title": "Best Time to Snatch TSMC Orders: Has the Perfect Opportunity Arrived? - eu.36kr.com",
+      "summary": "eu.36kr.com reports that Best Time to Snatch TSMC Orders: Has the Perfect Opportunity Arrived?. TSMC: advanced packaging expansion can reshape adjacent process demand and customer priority.",
+      "impact_score": 67,
+      "date": "2026-12-06",
+      "source": "eu.36kr.com",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4yeVVtaGY5blNGMm1TUDRpQ3haVW9ZWEdOaUN1VEROeUpZcXVIdHQ2eHZ4WnNQZ3VaTEZzLW5xYXRWVWJNU0ZCcGhiZm9sX3lfdktz?oc=5"
     },
     {
       "customer": "TSMC",
@@ -327,6 +297,16 @@
       "date": "2026-12-04",
       "source": "explainx.ai",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRk5QZ2F5Qk5XdzNkcmpxbW02ZU90eG5XSkpxbFM3ME5TeVhmWWgzLXhnV2w3WWc0d3hhWlZPSmphOGlqWnMzdE5vOFVBbk8wd3ktaWJPTTNCRTI2UG1lWXRNRko2bnZpd3ZkLXZJR3FiY3F6YU1lQnJBYk9hUkRlbVdCZmVUTTRUampMaUJERXkyNU1GU1cxbkdB?oc=5"
+    },
+    {
+      "customer": "TSMC",
+      "topic": "Fab announcements",
+      "title": "TSMC's November Revenue Hits NT$561.9 Billion, a Record for the Month; Shares Close Lower at NT$2,110 on Ex-Dividend Day - BigGo Finance",
+      "summary": "BigGo Finance reports that TSMC's November Revenue Hits NT$561.9 Billion, a Record for the Month; Shares Close Lower at NT$2,110 on Ex-Dividend Day. TSMC: fab and capacity signals should be checked for ramp timing, layer complexity, and tool pull-ins.",
+      "impact_score": 66,
+      "date": "2026-12-10",
+      "source": "BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Pa2hHaXh4c3dwdEw5V0VZekdCSXNQdXRkWGl4UWJObzZ5djI4WmJZVDdnTmZUNU45SFlrYWZvUDEyUkNMMzZTR0NZWDlpVTktVnB3bGY0S2tMQXAtTXhJVk1VeW1MTTBwc3NlOFJnaG9PS19NaVE?oc=5"
     },
     {
       "customer": "GlobalFoundries",
@@ -347,6 +327,16 @@
       "date": "2026-12-07",
       "source": "Simply Wall St",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOT2xONy1HaVV6dDg5a3FGd2FkQXhERm5QamRjeUZOYnh3dTN2c3UtRlpBaWJPN1JQSjRXdm1RTG9teXp2SkZabTBTb3RzZ0ZibTMteDhaTTVPUFZlclRhdHpSWGd4aEFBOFUwQkEtbXFnTU5oSDhrbWxBd2FwbFRqN1BCa2hSZl92MTQxb3pB?oc=5"
+    },
+    {
+      "customer": "Vanguard International Semiconductor",
+      "topic": "Fab announcements",
+      "title": "Taiwan's VIS posts record November revenue as 8-inch wafer market tightens - Taiwan News",
+      "summary": "Taiwan News reports that Taiwan's VIS posts record November revenue as 8-inch wafer market tightens. Vanguard International Semiconductor: fab and capacity signals should be checked for ramp timing, layer complexity, and tool pull-ins.",
+      "impact_score": 66,
+      "date": "2026-12-10",
+      "source": "Taiwan News",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBtb1RfNDZoMmI3Y0Vxd0FSZzJHUG9JSjNObk01TjNlQTlrY3ZKSWVCSWp0czh3Z2RHWjlCZFZ4ZVBkcmtKMjk5bWppWGtEb2ZlU09GRnkzOXA?oc=5"
     },
     {
       "customer": "Texas Instruments",
@@ -371,12 +361,22 @@
     {
       "customer": "Texas Instruments",
       "topic": "Fab announcements",
-      "title": "Texas Instruments Inc Stock (TXN) Moved Up by 3.46% on Dec 3: Facts Behind the Movement - TradingKey",
-      "summary": "TradingKey reports that Texas Instruments Inc Stock (TXN) Moved Up by 3.46% on Dec 3: Facts Behind the Movement. Texas Instruments: fab and capacity signals should be checked for ramp timing, layer complexity, and tool pull-ins.",
+      "title": "Texas Instruments Inc Stock (TXN) Moved Down by 4.07% on Dec 10: What Investors Need To Know - TradingKey",
+      "summary": "TradingKey reports that Texas Instruments Inc Stock (TXN) Moved Down by 4.07% on Dec 10: What Investors Need To Know. Texas Instruments: fab and capacity signals should be checked for ramp timing, layer complexity, and tool pull-ins.",
       "impact_score": 66,
-      "date": "2026-12-03",
+      "date": "2026-12-10",
       "source": "TradingKey",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbDNob2hKbnlfTllBT0ViUjNOaU9KYlFsS2l2OTh2TnRheldtS1prT0pQZTJHY1ZXYm1fV2xKUXRHZElIYmd0bkkwdTNuU3FfRXRpZ01PV211UER2aXRJVXg5MVlmYmFiS3Q3dFJZWXdEakRzazdHbkFvaWhCNkpKcUtyMEpsQ0RoZGc?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUFV1YnAzRHdLM05DblVGdl84ZlRndnVWazdWdGRfNHhNczhYOGZVTjF4dHJUMnVLOUk2V1VycW1hdW9DRHU0cVVGT251dlQ5ejY2LUhvcFdXNVp3QTR2eThVWWJleEdLMjdPaVhURktzYkREVzRBNnJmdW1wMG9FbUtkTHZhVUVjT0E?oc=5"
+    },
+    {
+      "customer": "Infineon",
+      "topic": "Automotive and edge silicon",
+      "title": "CUMI and Infineon to build India's largest SiC substrate wafer fab - digitimes",
+      "summary": "digitimes reports that CUMI and Infineon to build India's largest SiC substrate wafer fab. Infineon: automotive and power-semiconductor demand can influence specialty fab loading and mature-node etch utilization.",
+      "impact_score": 64,
+      "date": "2026-12-11",
+      "source": "digitimes",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMGdLdWZnMFR6NURWeEJSTHJxUkpxdXlrVDJCYUZvMEFfc2k3QmM3NE9ONnlXYW5fT0R0cGRHSTQyVDVGUnJJRXg0ei1rUnhpd1VGRGduNmtvaU1LOXU3Q3ZheGFBanJmazFJQUk5eDQ5ZWxkSnJ2SGMwelZZVTc5cGl5TW5mMmhjelhqR1AzTE0wX194alZ0UWdaQQ?oc=5"
     },
     {
       "customer": "Broadcom",
@@ -387,6 +387,16 @@
       "date": "2026-12-03",
       "source": "Seeking Alpha",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQb0pSUHFJTVZjSi1yOEZQakEtT19mOFBGcm5zcU50SFR0S1czOHl3ZWVzYlg3bnlydlYtOTk1SVJweVNSTnZxb3FabDlJVTJHdWJQM0RVN2ZxNjh1MzhkSTBocVBKaDFRWDFmcng2aXlLZjJJcTBzVnBDbXVoRG9HbGFaNUxvY1JwQk1veW9vUmJlV2s?oc=5"
+    },
+    {
+      "customer": "Marvell",
+      "topic": "ASIC and custom silicon",
+      "title": "Broadcom, Marvell and the custom ASIC design partners - MLQ.ai",
+      "summary": "MLQ.ai reports that Broadcom, Marvell and the custom ASIC design partners. Marvell: custom silicon demand can translate into foundry starts, packaging capacity, and advanced-node etch pull.",
+      "impact_score": 64,
+      "date": "2026-12-03",
+      "source": "MLQ.ai",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVldkTDEydF92ZjVzUlh5cllpaDlyRVlhckk0QTRtYS1Fay1pYUQ4TzlrbnBQNVpwVG03SVRNampWdmk2XzF1VW5VY3RBM01MaXVKVm16ZnJidUI4MDlpVklwNDluUE5lTkRuWWV5WWlvV3BCUWk1VkZPWnZ6MFJWMVQ5TEVzZ2huMDdDcm9NTWZVLUxKQThBTkRpSG9nbGdtMGNDU1cyeU1RaE1OWDM3SkNqaktwSUxV?oc=5"
     },
     {
       "customer": "ASE",
@@ -401,22 +411,22 @@
     {
       "customer": "Cadence",
       "topic": "EDA / IP design starts",
-      "title": "Cadence, ScaleBridge Chip Program: 1 Barrier, 0 Prices - shattered.io",
-      "summary": "shattered.io reports that Cadence, ScaleBridge Chip Program: 1 Barrier, 0 Prices. Cadence: EDA/IP activity is an upstream signal for design starts that can become future foundry and etch demand.",
+      "title": "Cadence, ScaleBridge Labs EDA Program: 0 Prices Listed - shattered.io",
+      "summary": "shattered.io reports that Cadence, ScaleBridge Labs EDA Program: 0 Prices Listed. Cadence: EDA/IP activity is an upstream signal for design starts that can become future foundry and etch demand.",
       "impact_score": 58,
       "date": "2026-11-27",
       "source": "shattered.io",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQkdsc2JOazNpOG1qcUpPZWxQOWZEYmJ1eE9QOVdUSXhtSXp2V2Z5TDB3R2JkZXFJWXM0c2NpTjV0WXpxUkxON05YMUE5eVpFTnIzeW9jR3hPaHNhQ2ZSNnA4dUhPNE5hU2M3OGd5Qk9MYmtiYzl0S1ktUlFsd2tKWERLRnV1czNMVWt1d0tjbGszT29yakJEUEcwd1dqNDVnMGc?oc=5"
     },
     {
-      "customer": "STMicroelectronics",
+      "customer": "Infineon",
       "topic": "Automotive and edge silicon",
-      "title": "How Raised AI Revenue Guidance Will Impact STMicroelectronics Stock (ENXTPA:STMPA) - Simply Wall St",
-      "summary": "Simply Wall St reports that How Raised AI Revenue Guidance Will Impact STMicroelectronics Stock (ENXTPA:STMPA). STMicroelectronics: automotive and power-semiconductor demand can influence specialty fab loading and mature-node etch utilization.",
+      "title": "Infineon Technologies (XTRA:IFX) Stock Forecast & Analyst Predictions - Simply Wall St",
+      "summary": "Simply Wall St reports that Infineon Technologies (XTRA:IFX) Stock Forecast & Analyst Predictions. Infineon: automotive and power-semiconductor demand can influence specialty fab loading and mature-node etch utilization.",
       "impact_score": 55,
       "date": "2026-12-05",
       "source": "Simply Wall St",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZ0NidFhEam9IYzhvZEFPX2pMZFhEYTBweG1ldUtBZ2hWSVJETzE4djhCazhCQTZGd3NHTWZMdnJJNFVrZ2k4MlFfSDdtSGU4ZWNVUUUxcWE2c1NSbU1RM01YbDA0OGItVlhhMnNtYVJEQlhfYWJ4RWlBdngzWVUzWVZOQTFKZjJEYzYzSE5rUE0xMjRIRFdZcEpUWlV1ZmxLbVhHb1VnUXFKOTlaaExZQ0tmczF5ZXRqczMwckdzalBLYnAtZzBxVWsybzU2Sm5lRnVTRG44TW8tZjYzMEFMQjBB?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYjBJdEo4bHFPaC0yZ3NUTkEyY2h1WmZKZXRZbkRXYXcyYTZwd1BtR2JOWlEzbzZETFI4REc4bkVtMkY5SWN0Qmx6cW1mRmxxQ1E1OVZFUmJsSEdnQTRqdFhIUzg3NWYzbDVINzB2TGYzcGl1WFVqTlMzZzMxdDNVTWpFR0ppVVlVV2YtZGRGZnFjVU1W?oc=5"
     },
     {
       "customer": "Renesas",
@@ -427,6 +437,16 @@
       "date": "2026-12-04",
       "source": "Simply Wall St",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYzltSDZqblRmUnlVWkJxLTVRVldzb05qS0o0M2lfTGZLUVEzWUY2ODB0bDBKVWtVc0VobVpTTXRxVmx0dkF0TnV3S205TlV1WGFzNlI1azF6Y181Z3ZUNlBSd2NfQUZsdVpIMWdFb2QzdGhXVFRXUVJRdWVhYjhrckhSNXBNU1ZfNGtwRWRfQlRkYnM?oc=5"
+    },
+    {
+      "customer": "NVIDIA",
+      "topic": "GPU / CPU roadmaps",
+      "title": "AMD vs. Nvidia Stock: Who Has the Edge in 2027? - Medium",
+      "summary": "Medium reports that AMD vs. Nvidia Stock: Who Has the Edge in 2027?. NVIDIA: fab and capacity signals should be checked for ramp timing, layer complexity, and tool pull-ins.",
+      "impact_score": 54,
+      "date": "2026-12-02",
+      "source": "Medium",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUjlCVjBMM2EtODZUdVdlY3JMNHFWVWctblNaM2lQNW1MVUNEUV9DUGdkdmk4bG9jNWFQRHlZQ3RQZHlRb0Z5ZXhTbU9YU2RkTWxTV3ZuZFVTWUVfRGpjRE5iR0FnblJxcENUNnEzTHF2RnFVdVJTZWt1VVNnc2dhUXcwa2FkUmxZMl9SUDc0UVI4Zw?oc=5"
     }
   ]
 }
