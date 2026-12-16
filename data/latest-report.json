@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T10:45:50.420094+00:00",
+  "generated_at": "2026-12-16T06:30:28.926118+00:00",
   "customers": [
     "TSMC",
     "Samsung Foundry",
@@ -141,6 +141,10 @@
       "implication": "Intel Foundry: roadmap progress points to leading-edge process complexity where conductor etch timing matters."
     },
     {
+      "headline": "Google's 9th-Gen TPU: CoWoS vs EMIB-T, 0 Confirmed - shattered.io",
+      "implication": "Google TPU: AI accelerator momentum is a leading indicator for CoWoS/HBM constraints and etch-intensive foundry demand."
+    },
+    {
       "headline": "Intel certifies 3 HBM suppliers and starts advanced package production - Chosunbiz",
       "implication": "Intel Foundry: HBM demand can pull advanced DRAM capacity and packaging intensity forward, lifting conductor etch relevance."
     },
@@ -149,12 +153,8 @@
       "implication": "Intel Foundry: HBM demand can pull advanced DRAM capacity and packaging intensity forward, lifting conductor etch relevance."
     },
     {
-      "headline": "Intel Foundry customers mulling equity investments, CFO reveals - 'We do not need to raise money,' company says prepayments also being considered - Tom's Hardware",
-      "implication": "Intel Foundry: roadmap progress points to leading-edge process complexity where conductor etch timing matters."
-    },
-    {
-      "headline": "Samsung could design and make Google's next-generation 2nm server processor - SamMobile",
-      "implication": "Samsung Foundry: roadmap progress points to leading-edge process complexity where conductor etch timing matters."
+      "headline": "Can SK hynix's HBM, DRAM & NAND Portfolio Drive Long-Term Growth? - The Globe and Mail",
+      "implication": "SK hynix: HBM demand can pull advanced DRAM capacity and packaging intensity forward, lifting conductor etch relevance."
     }
   ],
   "signals": [
@@ -167,6 +167,16 @@
       "date": "2026-12-10",
       "source": "SemiAnalysis",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjcjNHSnVleHdlOVdRSXpFaERCbHJXT1R1dmNoSS1Pek9xZnJfdnA5OEdRazZUemxlRjVfN0Vfd0Q1Y2pfcHBNNHo3S0ZOaVhwaFFjeWwyUmwzQQ?oc=5"
+    },
+    {
+      "customer": "Google TPU",
+      "topic": "AI accelerator demand",
+      "title": "Google's 9th-Gen TPU: CoWoS vs EMIB-T, 0 Confirmed - shattered.io",
+      "summary": "shattered.io reports that Google's 9th-Gen TPU: CoWoS vs EMIB-T, 0 Confirmed. Google TPU: AI accelerator momentum is a leading indicator for CoWoS/HBM constraints and etch-intensive foundry demand.",
+      "impact_score": 90,
+      "date": "2026-12-07",
+      "source": "shattered.io",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMGlON01QYXdIVVhFRFlWS0hZSzlZeUhsdnYtb29ic19DTmthRmVybE9ZU2FuZC1tcUJfMkl5RDk5WWItYVlBZWJ3ZWM0cVp6Y2MyeFlkNHhSMWFRaDNtVWc4ZUp0czFheHJjekNkeG1FVG1XRDNpWHJCTU5fOUZVcU9TYWloSWdRZUU0NERIMTA?oc=5"
     },
     {
       "customer": "Intel Foundry",
@@ -189,6 +199,16 @@
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBBMW9ySVc3RXAtTnhUTkEtZFhaNG9IelBpSHRLNWp1VERKaFlSMGgyM1p5SzB5R1lHdjJWUUVLWlBHaHVpZFZOeE9yLU9Odnd5eUE0OHpXaU96bnNNUnR2VzNfd2NvMGYtOFdCenZJbDRyVDBhV3c?oc=5"
     },
     {
+      "customer": "SK hynix",
+      "topic": "HBM demand",
+      "title": "Can SK hynix's HBM, DRAM & NAND Portfolio Drive Long-Term Growth? - The Globe and Mail",
+      "summary": "The Globe and Mail reports that Can SK hynix's HBM, DRAM & NAND Portfolio Drive Long-Term Growth?. SK hynix: HBM demand can pull advanced DRAM capacity and packaging intensity forward, lifting conductor etch relevance.",
+      "impact_score": 87,
+      "date": "2026-12-16",
+      "source": "The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQcVlRb09MeWxvX3ZyY0h2bUE2b2tURno2d21PZWJvZEdwWTRTaGNKZ3hHdDZ5MW5PM25ycGdHdGVTeDNJdlNYUUJfeXppSkM3SjQxU3NPeVlMay14NEJWWTJhcjNoT2hSUjZvaTRlV0xIeTE2bWk0TzlINTVGU0d5M1ZncGxaUEk0YUxfenl6dmpaTWtFLTRPWTdHelJEUDRvaHVEcC1Nbmh0WHh0eEFCUktYTDBLSnk1a0NoNy0wNElFMGJCNEI0SVowbnQ3RzhRYkJQTmdHUDM0YkJSM2VLYUVR?oc=5"
+    },
+    {
       "customer": "Intel Foundry",
       "topic": "EUV roadmap",
       "title": "Intel Foundry customers mulling equity investments, CFO reveals - 'We do not need to raise money,' company says prepayments also being considered - Tom's Hardware",
@@ -209,16 +229,6 @@
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcHowSHZPQWNCaUNzYTc4SGluTkRsSmc3MmRCVWtYU0VfY0ZEQmlOc0dUNlZjRWF4eGttWW9IRTVXaFVvdzE2Z1hpMTFOQnRpdVFZRHY2SjlNQjJCTWRVYXZELXN5TzFXcWp3SlVLUXpLeWczeGhPQ2dja2RrU2llUlQ4UThOQjZGZ0RaNzlZdWcwZmdOa29QTk9qZnJ1c1la?oc=5"
     },
     {
-      "customer": "TSMC",
-      "topic": "Advanced packaging",
-      "title": "MediaTek Patent Bridges TSMC and Intel Packaging Divide as Google May Adopt EMIB-Like Solution by 2028 - BigGo Finance",
-      "summary": "BigGo Finance reports that MediaTek Patent Bridges TSMC and Intel Packaging Divide as Google May Adopt EMIB-Like Solution by 2028. TSMC: advanced packaging expansion can reshape adjacent process demand and customer priority.",
-      "impact_score": 77,
-      "date": "2026-12-07",
-      "source": "BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBBVmoyOGhTT19ITHlCM3RSd0VaSWd3R1R6R1g1NnlkbnduTzgzRW1VQlFxZjB2dFdXQXFtUFlyVjJmbXlvOENzakFPcFRNOXpvaXJOeDc0U181RVoxWFZ1cWdnR0tiMWlQOVlCYVkzOF9zdE9pSGc?oc=5"
-    },
-    {
       "customer": "Intel Foundry",
       "topic": "Advanced packaging",
       "title": "[News] Intel Sets January Opening for Penang Plant: Inside Its Global Advanced Packaging Push - TrendForce",
@@ -237,6 +247,16 @@
       "date": "2026-12-14",
       "source": "SammyGuru",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcExGZmU4ZVd1ZkQtUFp2ZkRtQ1FwRGpnMk9fOVBybzR1QWdnLUVNeGNXMjFXM3J2UFpSZGc4NHVWbmkxRkNlSWJsaEpDdGc1b05qY2JoZmo3RjBJb2JmUW9PTllFX0RrQTVWVkN3RFlfcG15ajNYeHVmUER3MFllMjcyRVFrLXQ0T0VDTHVnamRqNVhD?oc=5"
+    },
+    {
+      "customer": "Micron Technology",
+      "topic": "HBM demand",
+      "title": "Micron Technology (MU) Stock Gets Fair Value Trim As Analysts Split On AI Memory Demand - Yahoo Finance",
+      "summary": "Yahoo Finance reports that Micron Technology (MU) Stock Gets Fair Value Trim As Analysts Split On AI Memory Demand. Micron Technology: HBM demand can pull advanced DRAM capacity and packaging intensity forward, lifting conductor etch relevance.",
+      "impact_score": 73,
+      "date": "2026-12-16",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQ0JqR21BYmtSbUwydnVYa3dvWkQ5d0NlMnJBY2UxcWFLXzdMVFhGZ2hVNGhqR3hOazV2UjRYaU5xYXJpdjM4cFhOekFlZXZROWltT2QxSko3VUxucnZlRUlaVTE4dlEwck1ULWtoV1Q0My0waDJrWUtFeGwwMEUxMy1OeXA1cGdUMEw4bnUyNEJ0bGpQQ0RHeS01OHg?oc=5"
     },
     {
       "customer": "SK hynix",
@@ -289,26 +309,6 @@
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcm5Ud2hOMFJJUU81Mm8wcFJ0S3FUclRkcDcxSzJCT1lXbzhZLXg0Uk5EUkFTd0tNZ0JJa2ZxTlVPVHlid2hnMk1iUnIxa0xRWl96M3hjMUk0VU1DTTVWeVlrcDVLTE1VRFNRNXloZGFnTVVOaUJtNk1pdjFVbUlUcGsxRUVLelJVOVpB?oc=5"
     },
     {
-      "customer": "Credo Technology",
-      "topic": "AI accelerator demand",
-      "title": "Credo Technology Group Holding Ltd - Investor Relations - Credo Investor Relations",
-      "summary": "Credo Investor Relations reports that Credo Technology Group Holding Ltd - Investor Relations. Credo Technology: AI accelerator momentum is a leading indicator for CoWoS/HBM constraints and etch-intensive foundry demand.",
-      "impact_score": 68,
-      "date": "2026-12-11",
-      "source": "Credo Investor Relations",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAycWpxcmFHWVNOeS1scHI3Vkhidjhyb2NWZmt4NlhYWlJxNE9fSXZZbXczMTBHRGtKcEhOTTBpakxVNEZCSkpUaUU2X0d4b1kwMm80MmJwcElwQnl2MTR1Y18tdw?oc=5"
-    },
-    {
-      "customer": "Credo Technology",
-      "topic": "AI accelerator demand",
-      "title": "Credo Technology Group Holding (NasdaqGS:CRDO) Stock Forecast & Analyst Predictions - Simply Wall St",
-      "summary": "Simply Wall St reports that Credo Technology Group Holding (NasdaqGS:CRDO) Stock Forecast & Analyst Predictions. Credo Technology: AI accelerator momentum is a leading indicator for CoWoS/HBM constraints and etch-intensive foundry demand.",
-      "impact_score": 68,
-      "date": "2026-12-09",
-      "source": "Simply Wall St",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOGptTEtQbFpweDFLeWZsQWlmdmZTT3BmQ1BOLUZuTjVmUlIwWHlEQTNGUTMzcmdlbVQ0dzQ2c3VvVFMxcnZyRmg0eUN4TW5wMlBKUE9qSFFKOHFMcDY5Wjg2ZlhldS1XbHQ1bXBhX1d3TFlSOU5EWFhVamtlR1JqcHpfYThmYWIxNkN0SHp4SU9XY2Q0ZFJBN3FoUC0?oc=5"
-    },
-    {
       "customer": "TSMC",
       "topic": "Advanced packaging",
       "title": "Can AI demand support TSMC's massive capital expenditures from 2027 to 2030? - Longbridge",
@@ -327,26 +327,6 @@
       "date": "2026-12-10",
       "source": "BigGo Finance",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Pa2hHaXh4c3dwdEw5V0VZekdCSXNQdXRkWGl4UWJObzZ5djI4WmJZVDdnTmZUNU45SFlrYWZvUDEyUkNMMzZTR0NZWDlpVTktVnB3bGY0S2tMQXAtTXhJVk1VeW1MTTBwc3NlOFJnaG9PS19NaVE?oc=5"
-    },
-    {
-      "customer": "Micron Technology",
-      "topic": "Fab announcements",
-      "title": "Micron Technology (NasdaqGS:MU) previsi\u00f3n de las acciones y estimaciones de analistas - Simply Wall St",
-      "summary": "Simply Wall St reports that Micron Technology (NasdaqGS:MU) previsi\u00f3n de las acciones y estimaciones de analistas. Micron Technology: fab and capacity signals should be checked for ramp timing, layer complexity, and tool pull-ins.",
-      "impact_score": 66,
-      "date": "2026-12-11",
-      "source": "Simply Wall St",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPM25mbW5LSkhIRXZjUGhXNEJwQWhkT1dmTnVFbHhkQ1BMQlF6TGdpYm94TkxSZVNMTURDTVdqRUloenZKQ25nVGpCbDY2dzJjTktXRS1rRkMxMndadFIxaldtY0lfUjQ3WHZuUDUyeFYtQlgyVWc0ZkR0YmZpWVNGeDdZbWZTOWc4cVg0cA?oc=5"
-    },
-    {
-      "customer": "SK hynix",
-      "topic": "CapEx changes",
-      "title": "Weekly Recap: SK hynix invests over $4 billion in Indiana facility and plans first Japan plant - TradingView",
-      "summary": "TradingView reports that Weekly Recap: SK hynix invests over $4 billion in Indiana facility and plans first Japan plant. SK hynix: CapEx language is a direct read-through to WFE budgets, timing, and tool allocation.",
-      "impact_score": 66,
-      "date": "2026-12-14",
-      "source": "TradingView",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPRGJFTVZMdGhIY0ZhanJSVjVqa1ptZ1N0ZU53ZnJBbmdvNm9BWU9MRzFQSzZTOVJoZlZsNWdXbVU5eW9EU2VtQXc2NUJCWjZaN2p1RlEyTmRHMXVzYnRuaUxZaXZMVFE1QXlaZS1CRnl6RFJGZ1M2S0hJZ0c2UGV1azZGVG9xcTVvcUFNbUtkc3JLRVNYQkYxX015ZWlKTWYtRnpkanhseS01ZDNaczNVMXRlR2xvc1ZweTR1cU1SOFdVNVlfY0NHV3g2Q0dtR3pJZTV4UjlWdkd2TjJ6b25ET2FWcThiNnBGT1E?oc=5"
     },
     {
       "customer": "Texas Instruments",
@@ -369,6 +349,16 @@
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUFV1YnAzRHdLM05DblVGdl84ZlRndnVWazdWdGRfNHhNczhYOGZVTjF4dHJUMnVLOUk2V1VycW1hdW9DRHU0cVVGT251dlQ5ejY2LUhvcFdXNVp3QTR2eThVWWJleEdLMjdPaVhURktzYkREVzRBNnJmdW1wMG9FbUtkTHZhVUVjT0E?oc=5"
     },
     {
+      "customer": "Texas Instruments",
+      "topic": "Fab announcements",
+      "title": "Texas Instruments Inc Stock (TXN) Moved Down by 3.20% on Dec 7: What Signal Does It Send? - TradingKey",
+      "summary": "TradingKey reports that Texas Instruments Inc Stock (TXN) Moved Down by 3.20% on Dec 7: What Signal Does It Send?. Texas Instruments: fab and capacity signals should be checked for ramp timing, layer complexity, and tool pull-ins.",
+      "impact_score": 66,
+      "date": "2026-12-07",
+      "source": "TradingKey",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQaUJhejBadjVQS2pxT2xiamZMMUhvTkVRdERwX1gwUjM4QUNkVDk5clpPVFBnalFZRm1uOGtyZFEtYUNaZkVBUFRnV2hPa0RhSDZEYURIQzZRX3k0bXVSRFZORFVHdDBndzZOOUhVMkFpdHRFa1RjcEI3SlA4VGVOaFZiT1RqRFZiTkE?oc=5"
+    },
+    {
       "customer": "Broadcom",
       "topic": "ASIC and custom silicon",
       "title": "Broadcom Q4 Preview: Ignore Google's TPU Cut Noise (Rating Upgrade) (NASDAQ:AVGO) - Seeking Alpha",
@@ -377,16 +367,6 @@
       "date": "2026-12-03",
       "source": "Seeking Alpha",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQb0pSUHFJTVZjSi1yOEZQakEtT19mOFBGcm5zcU50SFR0S1czOHl3ZWVzYlg3bnlydlYtOTk1SVJweVNSTnZxb3FabDlJVTJHdWJQM0RVN2ZxNjh1MzhkSTBocVBKaDFRWDFmcng2aXlLZjJJcTBzVnBDbXVoRG9HbGFaNUxvY1JwQk1veW9vUmJlV2s?oc=5"
-    },
-    {
-      "customer": "ASE",
-      "topic": "OSAT / packaging capacity",
-      "title": "ASE CPO Targets Under 5 pJ/Bit for AI Data Centers - shattered.io",
-      "summary": "shattered.io reports that ASE CPO Targets Under 5 pJ/Bit for AI Data Centers. ASE: advanced packaging expansion can reshape adjacent process demand and customer priority.",
-      "impact_score": 64,
-      "date": "2026-12-01",
-      "source": "shattered.io",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOY0hiT2N0bEh4TWlhZGIyRllhSG5RaEY1ZWZnYm9SZk1LXy1SMktrczU1MUVTXzNiSklQY2t3WWNvM2MyNEFiUTlhOXRsWndhT2RrLUx2bWV6UGJNWjlBSzBvUng1NzhSWXM2OGR1Q0VrTWFJekNBNnFZZzYzNzlYdXFJSGtkLXBC?oc=5"
     },
     {
       "customer": "Infineon",
@@ -407,6 +387,36 @@
       "date": "2026-12-11",
       "source": "Bisinfotech",
       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQV3VhbFFYX1lyand4VXlvaEFwV1Q3X3BKUGVKQ3Vscm1xWmQ3V2ltaGZXbk81ajNNSng4cFZ0dHYwM2NCUVZNbTV0cmJUTjdOMXpEODRvRTBLeUxQOFMyUXEwM0hvODVRNXlBaGpwMVV6M1p4SGFRODRLaXhhZjQyNDh2UTdDU0NWOFdXSTFpZFRFU3ktWW9BWk4xcENJaG9mb0VRcFEtRUFOanpfRTBZRGFFLTNzcWU2TTY4M2tpMUdhUElZYUhsbFcxY3JmZi1LZzNYNGdybmZTSE0yUnRXN25tSmEydw?oc=5"
+    },
+    {
+      "customer": "Renesas",
+      "topic": "Automotive and edge silicon",
+      "title": "Renesas to acquire Sharp's Kameyama Plant for \u00a585 billion to boost power chip output - Data Centre Solutions",
+      "summary": "Data Centre Solutions reports that Renesas to acquire Sharp's Kameyama Plant for \u00a585 billion to boost power chip output. Renesas: EDA/IP activity is an upstream signal for design starts that can become future foundry and etch demand.",
+      "impact_score": 59,
+      "date": "2026-12-15",
+      "source": "Data Centre Solutions",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQN1UzMFV3SGo5Q1BWd1p1OEs4ZktFZVkxVlQ2NDExOElfWUNueEE3Tm0xdWhvRlVtWDNBNldUcExSY2kzQ3NHbTNIQjNXY25zdGdXLXM3SGxUTHRqQ2tyLTBKMkFqdG9qQ3JwVklLTmxhOExCbWY5aDhnMUs1WGpKbFNoOU5CcFFMRjhBd1hNcGpsUDM2VUhMYnJtY3JRSkhETkRqZllmUGQwNTMzOTJnOW9rckh0Z1M2d05MckRUeV9Ecnc?oc=5"
+    },
+    {
+      "customer": "Renesas",
+      "topic": "Automotive and edge silicon",
+      "title": "Renesas and Sharp Enter into Agreement for Renesas to Acquire Sharp's Kameyama Plant No. 2 and Begin Exploring Collaboration - Renesas",
+      "summary": "Renesas reports that Renesas and Sharp Enter into Agreement for Renesas to Acquire Sharp's Kameyama Plant No. 2 and Begin Exploring Collaboration. Renesas: automotive and power-semiconductor demand can influence specialty fab loading and mature-node etch utilization.",
+      "impact_score": 55,
+      "date": "2026-12-15",
+      "source": "Renesas",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPLTZjTkE3eWNuRGdZQVZHTVRCQllONzlVOFpNZm0wSXVLNkR0dVpWOVdhYkNqYmQzSXJiMjc4dHZOSmNqMmdYWWlZQ1UzZmFQaTI1V0dYYU1oS0FDQUg2SmZqZ05VcWl6OENGZHM5R2l2a0RqODRNVUxIeGV3eHZTZTNHOGJ4bGpzWGZtYlIxUzJ6UHFVZmVJNE40YVVEOGlzcW1WeEtaNGhKUXYyMElnNUVrQ0tOSVJaM0dzd1lzbXlMUFBaSjJBWUNUQ3IzV0dWTEctQ1RB?oc=5"
+    },
+    {
+      "customer": "Renesas",
+      "topic": "Automotive and edge silicon",
+      "title": "Renesas Electronics (TSE:6723) Stock Forecast & Analyst Predictions - Simply Wall St",
+      "summary": "Simply Wall St reports that Renesas Electronics (TSE:6723) Stock Forecast & Analyst Predictions. Renesas: automotive and power-semiconductor demand can influence specialty fab loading and mature-node etch utilization.",
+      "impact_score": 55,
+      "date": "2026-12-09",
+      "source": "Simply Wall St",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYzltSDZqblRmUnlVWkJxLTVRVldzb05qS0o0M2lfTGZLUVEzWUY2ODB0bDBKVWtVc0VobVpTTXRxVmx0dkF0TnV3S205TlV1WGFzNlI1azF6Y181Z3ZUNlBSd2NfQUZsdVpIMWdFb2QzdGhXVFRXUVJRdWVhYjhrckhSNXBNU1ZfNGtwRWRfQlRkYnM?oc=5"
     },
     {
       "customer": "NVIDIA",
