@@ -1,16 +1,16 @@
 # Semiconductor Intelligence Report
 
-Generated: 2026-12-17T18:22:19.950736+00:00
+Generated: 2026-12-18T18:04:01.344318+00:00
 
 Tracked entities: 53
 
 ## What matters to conductor etch this week
 
 - **VLSI 2026 Roundup: TSMC A16 vs. Intel 18A-P and Samsung SF2P - SemiAnalysis** - Intel Foundry: roadmap progress points to leading-edge process complexity where conductor etch timing matters.
+- **Intel CEO Lip-Bu Tan's "Execution" Is Leading To "Intact" Foundry Business Performance, Says Analyst, With 14A Chip Tech On Track For 2028 Production - Wccftech** - Intel Foundry: roadmap progress points to leading-edge process complexity where conductor etch timing matters.
 - **TSMC targets 830x AI memory bandwidth leap by 2029 with 3D-stacked SRAM - CoWoS roadmap scales to 24 HBM5E stacks on massive interposers over 12,000 mm² - Tom's Hardware** - TSMC: HBM demand can pull advanced DRAM capacity and packaging intensity forward, lifting conductor etch relevance.
 - **Google's 9th-Gen TPU: CoWoS vs EMIB-T, 0 Confirmed - shattered.io** - Google TPU: AI accelerator momentum is a leading indicator for CoWoS/HBM constraints and etch-intensive foundry demand.
-- **[News] MediaTek Patent Combines TSMC CoWoS-L, Intel EMIB; Google Reportedly Eyes EMIB-Like Tech for 2028-29 - TrendForce** - TSMC: advanced packaging expansion can reshape adjacent process demand and customer priority.
-- **Intel certifies 3 HBM suppliers and starts advanced package production - Chosunbiz** - Intel Foundry: HBM demand can pull advanced DRAM capacity and packaging intensity forward, lifting conductor etch relevance.
+- **AWS still bets on TSMC, Taiwan suppliers amid CoWoS crunch, urges faster capacity expansion - digitimes** - TSMC: advanced packaging expansion can reshape adjacent process demand and customer priority.
 
 ## Ranked signals
 
@@ -22,7 +22,17 @@ SemiAnalysis reports that VLSI 2026 Roundup: TSMC A16 vs. Intel 18A-P and Samsun
 Foundry: roadmap progress points to leading-edge process complexity where conductor etch timing
 matters.
 
-Source: SemiAnalysis | Date: 2026-12-10
+Source: SemiAnalysis | Date: 2026-12-09
+
+### 98 - Intel Foundry - EUV roadmap
+
+[Intel CEO Lip-Bu Tan's "Execution" Is Leading To "Intact" Foundry Business Performance, Says Analyst, With 14A Chip Tech On Track For 2028 Production - Wccftech](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNT1QyaGl0aWZFNXRDQ1dGaVV6dUdPdmh3ZnM1SGlMSlBtcXlMYlpFN18xWVVUeWFNX1lGNHJyLW5YSE5KS0dHdjVTZU93UXlMOHhTdDRpbXdjZ0xTaEdNWW5GZm5kWEhuaHBhRV9hcnFpaERlZ2J2a2phZFhOY1daWmFNb3NjNmJyek5haWJMNjk3ZHBDMWlWenB4YXNuUDdXdF9CLUluc3YtdjdmdUtWdzFOQmQ5dC1PNXQ2S2hVTXUxZnR2RDdxR2pzekdXQ21ZS0dhNWxKdGpsN25BUHYxQW1mTWUxUV9ONVl3dEtWT2hkd2NOU0dZ0gH8AUFVX3lxTE8tMW01ZkZPU3hzSER5SXNzd19qcnhRNkI4WGw3STJZWEJlRThDMGd1VG9yM2NscDM5RHN1UlJVOVNSOXdERE9SOG0xQjlOcGlTY3N0LWl2T2h0c0sybGtJR215MHRnX1lvOUpUcGtEZ09HNEdoYU5tMTJHbWJpWV9oeXBCaEt3NlRmUmFGTDl0TkdnWklaUGpDRUJuNmtfMi1QQTBZM3V6dnNod1JtWk1TNzRrdUlFa19pd0tGeTBJVm1HVjlyVVBBSjc2NkJGQnZrV3F1cF8xUzNrSFlrTGprcXVQMUk2TWhoemJRMkhYdTh2UDFfeWlUa0Rfaw?oc=5)
+
+Wccftech reports that Intel CEO Lip-Bu Tan's "Execution" Is Leading To "Intact" Foundry Business
+Performance, Says Analyst, With 14A Chip Tech On Track For 2028 Production. Intel Foundry:
+roadmap progress points to leading-edge process complexity where conductor etch timing matters.
+
+Source: Wccftech | Date: 2026-12-17
 
 ### 93 - TSMC - Advanced packaging
 
@@ -47,23 +57,13 @@ Source: shattered.io | Date: 2026-12-07
 
 ### 89 - TSMC - Advanced packaging
 
-[[News] MediaTek Patent Combines TSMC CoWoS-L, Intel EMIB; Google Reportedly Eyes EMIB-Like Tech for 2028-29 - TrendForce](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQVkFXMmxNRmNyeTB4TlhRM0JDNzI5MjhUUWJhWEU1cENzRFJMU3M4WmFsX3dqRkFVNWw5V2NpTGhNR0xMVW9PT0R0dHN0dWk4VGhpd1RFMW9XVVJiS2cxclRGYi1JSkh5Ui04c3QwOFJHalc1X0pLY25Xa1dKVk1IXzFKblVPYkN0WjFfVlZMblR0aF94MWw0N0cyU2g5Q1lKR0JsWEZKaTZMWVIydjBxLW5BX2VKTkIwNVd6R19GVTU3QUJzdXBHN3dBbEVzSWgwaUtDMzlXdHRzRUg0ZFM4Xw?oc=5)
+[AWS still bets on TSMC, Taiwan suppliers amid CoWoS crunch, urges faster capacity expansion - digitimes](https://news.google.com/rss/articles/CBMihgFBVV95cUxNRkdQeHJueEVyQ1RQSWlQSllPOTJHQzB5T1ZMUVQwVEdkYy1xSENMN21Yb0ZjMW1neVEzcC1oOEVkS1g5NVpYc0ttZzlSc2o3aGJ0bmFuSGNGSDVBLXdXemxFQ0N1UXMtd2lwTFlpcVM3cXJvVV9GY3V3UGRYWDROdjJtRlZtUQ?oc=5)
 
-TrendForce reports that [News] MediaTek Patent Combines TSMC CoWoS-L, Intel EMIB; Google
-Reportedly Eyes EMIB-Like Tech for 2028-29. TSMC: advanced packaging expansion can reshape
-adjacent process demand and customer priority.
+digitimes reports that AWS still bets on TSMC, Taiwan suppliers amid CoWoS crunch, urges faster
+capacity expansion. TSMC: advanced packaging expansion can reshape adjacent process demand and
+customer priority.
 
-Source: TrendForce | Date: 2026-12-07
-
-### 89 - Intel Foundry - Advanced packaging
-
-[Intel certifies 3 HBM suppliers and starts advanced package production - Chosunbiz](https://news.google.com/rss/articles/CBMiekFVX3lxTFBCTDVCV1RhUENxVXhzNmdoQ2QtYjRvQnAyNmRLeVIwa1k2dzd0Yk5sd0xDTmJLQWk4bkRWR2ZkazZ4X21iSFBRT0E1RTZBclZPMnYxeXRzS0NCcWhsM0FUSjEwNjQ2aTJJZE5abVBiMGV4VDQzZ2pocWFR0gGOAUFVX3lxTE13R1RUeU5XcWlEeDQ3NElfUHJEdUZOOFJ4bWJ6WDRHc0dEaEF4TkZRSVVESkMxVGd6VTVWMWgxUjh4NjFFWFJ2LUhRT3J3eGs1V2ExTnlCS0hILUVhdUtYWVFCTWhZalF6cS05ZUk5czExZ1psUjhOa3puMHJrSTJZcWd5a1BIbGVwcndpOHc?oc=5)
-
-Chosunbiz reports that Intel certifies 3 HBM suppliers and starts advanced package production.
-Intel Foundry: HBM demand can pull advanced DRAM capacity and packaging intensity forward,
-lifting conductor etch relevance.
-
-Source: Chosunbiz | Date: 2026-12-04
+Source: digitimes | Date: 2026-12-07
 
 ### 89 - Intel Foundry - Advanced packaging
 
@@ -95,26 +95,6 @@ conductor etch timing matters.
 
 Source: BigGo Finance | Date: 2026-12-16
 
-### 85 - Intel Foundry - EUV roadmap
-
-[Intel Foundry customers mulling equity investments, CFO reveals - 'We do not need to raise money,' company says prepayments also being considered - Tom's Hardware](https://news.google.com/rss/articles/CBMiowJBVV95cUxPMG8wTFRxbG45U2xRWm0xMmF3eC1aa29MSVJRWW9rdjBzX05aVkFtMTlNUV9oSjY1bjczV3pHLUxZeUhxTHRkeEhTS2RlYWxZc2hTZy1wY0xScXhTMjFHd2VXWjRBUmFzYkFTb2w2em9wdXF1TjE0ZHphdS12bF9kZVpZVS1nU1ZzZS1QRXV4dGJjdk41UGNWbDJiSm9JY19Uak82NFhmVUJvVDZjZldkSVZ4dThfN2tBdmFNb3pEV1FGallieVUxeWFxMzJEV1diMGZMSjg1YXJuRUtnVk14SWlURGpnWEZveExtWWR6SXhxQ08zS1RrLW5FNTFfd3ZGYldIem02alBPTzA0NTNHOHJYMWZ0a1czdm1DMUM1U1p1Z2M?oc=5)
-
-Tom's Hardware reports that Intel Foundry customers mulling equity investments, CFO reveals -
-'We do not need to raise money,' company says prepayments also being considered. Intel Foundry:
-roadmap progress points to leading-edge process complexity where conductor etch timing matters.
-
-Source: Tom's Hardware | Date: 2026-12-04
-
-### 85 - Intel Foundry - EUV roadmap
-
-[Intel says foundry customers have expressed interest in equity investments - RuntimeWire](https://news.google.com/rss/articles/CBMipwFBVV95cUxPSGxGQm9aNW9Iei1CRnJUUkxfc0NUVnQ1VEVWNV9rbjNjb2d4ZUx0cGx3bjJpVWZESHJpaUNzaWw4UjFCOVpEenFFOFRoOW9ZZTJ3M0Npc2tORmdUbDZDWDNHUlYwTTVoU05vcmRKTEtncnhtYk10blZrN0pHQTFkZ1E1eHdZc1p5YTZUMEhRRXpYbGhOYjJMMDY3ajQ3TDlxYmI4c3oxaw?oc=5)
-
-RuntimeWire reports that Intel says foundry customers have expressed interest in equity
-investments. Intel Foundry: roadmap progress points to leading-edge process complexity where
-conductor etch timing matters.
-
-Source: RuntimeWire | Date: 2026-12-04
-
 ### 82 - TSMC - Fab announcements
 
 [TSMC Picks Texas for $22.6B 2nm Fab, 2,099 Jobs - shattered.io](https://news.google.com/rss/articles/CBMijAFBVV95cUxNSFBPdDJ1bHVrZ3ZzZ0xkRHpCRU00VWgxT3ctS2F4UnR1cElnUmQ5Z245OE82Um5hUWtIenQyMm9jaTNhaEdnYWxZVnZzWEkwVmRvY0dLQjJyQWhxX1BsSDNaYkNrSlBYUUI4WW5ma1k2WFppSWQzY19JNWs5YTNmbEk2aDlJVGpZaGFuOQ?oc=5)
@@ -122,7 +102,7 @@ Source: RuntimeWire | Date: 2026-12-04
 shattered.io reports that TSMC Picks Texas for $22.6B 2nm Fab, 2,099 Jobs. TSMC: roadmap
 progress points to leading-edge process complexity where conductor etch timing matters.
 
-Source: shattered.io | Date: 2026-12-17
+Source: shattered.io | Date: 2026-12-18
 
 ### 80 - Amazon Trainium - AI accelerator demand
 
@@ -143,6 +123,16 @@ processor. Samsung Foundry: roadmap progress points to leading-edge process comp
 conductor etch timing matters.
 
 Source: SamMobile | Date: 2026-12-15
+
+### 79 - Intel Foundry - Advanced packaging
+
+[Intel Reportedly Partners with Toray to Overcome Packaging Bottlenecks; Equipment Market Expected to Grow by Over 250% in Three Years - Moomoo](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYlJxck1Gb2lvVGxxMURZUTFieWNxZW4tSHlUVnFrdFBpSmtHU3MwLTNrUjU1YXE3OW5LTnpVWEFhRGluMXh3RjhkNXpTZnRjZ1B3Rm1zT2NKbmo3ZVZTTkxDNXhXd0FTcTdDcGh4RHhGeWZUT2NTMjhpWlJpd2MwN3FSWVZVd3JSMWwxVHJqLWRmM2Rrd3A0YWNpVGk2WjExMHpyZ2ZtWnNWWmpPS0JRcUVNdk9QWDJwQ1RVOGxTYzZOUQ?oc=5)
+
+Moomoo reports that Intel Reportedly Partners with Toray to Overcome Packaging Bottlenecks;
+Equipment Market Expected to Grow by Over 250% in Three Years. Intel Foundry: advanced packaging
+expansion can reshape adjacent process demand and customer priority.
+
+Source: Moomoo | Date: 2026-12-15
 
 ### 75 - Intel Foundry - Advanced packaging
 
@@ -194,16 +184,6 @@ intensive foundry demand.
 
 Source: Seeking Alpha | Date: 2026-12-05
 
-### 70 - SK hynix - CapEx changes
-
-[SK hynix Nears AAA Rating by 2028, Poised to Become First Memory Chipmaker to Reach Top Tier - 뉴스톱](https://news.google.com/rss/articles/CBMiXkFVX3lxTE02RUZrcDZMdFJLVldESFFmOVVWNC12Ynd2Vnp5bWVvSktJOFpEUUw1QVY1TndSU29ZWHhGeDdhR3AydHFFU3dtY1E0ZlpXMlVxbVg1NXdOYnJXbGVSSXc?oc=5)
-
-뉴스톱 reports that SK hynix Nears AAA Rating by 2028, Poised to Become First Memory Chipmaker to
-Reach Top Tier. SK hynix: CapEx language is a direct read-through to WFE budgets, timing, and
-tool allocation.
-
-Source: 뉴스톱 | Date: 2026-12-16
-
 ### 68 - Alchip - ASIC and custom silicon
 
 [MediaTek, Alchip, GUC face margin squeeze as turnkey ASIC sales surge - digitimes](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcm5Ud2hOMFJJUU81Mm8wcFJ0S3FUclRkcDcxSzJCT1lXbzhZLXg0Uk5EUkFTd0tNZ0JJa2ZxTlVPVHlid2hnMk1iUnIxa0xRWl96M3hjMUk0VU1DTTVWeVlrcDVLTE1VRFNRNXloZGFnTVVOaUJtNk1pdjFVbUlUcGsxRUVLelJVOVpB?oc=5)
@@ -216,16 +196,6 @@ Source: digitimes | Date: 2026-12-14
 
 ### 68 - Credo Technology - AI accelerator demand
 
-[Credo Technology Group Holding Ltd - Investor Relations - Credo Investor Relations](https://news.google.com/rss/articles/CBMiY0FVX3lxTFAycWpxcmFHWVNOeS1scHI3Vkhidjhyb2NWZmt4NlhYWlJxNE9fSXZZbXczMTBHRGtKcEhOTTBpakxVNEZCSkpUaUU2X0d4b1kwMm80MmJwcElwQnl2MTR1Y18tdw?oc=5)
-
-Credo Investor Relations reports that Credo Technology Group Holding Ltd - Investor Relations.
-Credo Technology: AI accelerator momentum is a leading indicator for CoWoS/HBM constraints and
-etch-intensive foundry demand.
-
-Source: Credo Investor Relations | Date: 2026-12-14
-
-### 68 - Credo Technology - AI accelerator demand
-
 [Credo Technology Group Holding (NasdaqGS:CRDO) Stock Forecast & Analyst Predictions - Simply Wall St](https://news.google.com/rss/articles/CBMinAFBVV95cUxOOGptTEtQbFpweDFLeWZsQWlmdmZTT3BmQ1BOLUZuTjVmUlIwWHlEQTNGUTMzcmdlbVQ0dzQ2c3VvVFMxcnZyRmg0eUN4TW5wMlBKUE9qSFFKOHFMcDY5Wjg2ZlhldS1XbHQ1bXBhX1d3TFlSOU5EWFhVamtlR1JqcHpfYThmYWIxNkN0SHp4SU9XY2Q0ZFJBN3FoUC0?oc=5)
 
 Simply Wall St reports that Credo Technology Group Holding (NasdaqGS:CRDO) Stock Forecast &
@@ -233,16 +203,6 @@ Analyst Predictions. Credo Technology: AI accelerator momentum is a leading indi
 CoWoS/HBM constraints and etch-intensive foundry demand.
 
 Source: Simply Wall St | Date: 2026-12-14
-
-### 67 - TSMC - Advanced packaging
-
-[Can AI demand support TSMC's massive capital expenditures from 2027 to 2030? - Longbridge](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5FaFRJTEI0MXhfTno5WTJ0NUg0b0EwYlhpeFlOQTk1Z2hpbHBrVk5oRUkwOF9STkMzRWI4bjk3YjJRZ2tkSzZ0dUtvTl8tbTlYdUJ3?oc=5)
-
-Longbridge reports that Can AI demand support TSMC's massive capital expenditures from 2027 to
-2030?. TSMC: advanced packaging expansion can reshape adjacent process demand and customer
-priority.
-
-Source: Longbridge | Date: 2026-12-11
 
 ### 67 - Samsung Foundry - Foundry customer wins
 
@@ -273,16 +233,6 @@ and tool pull-ins.
 
 Source: Simply Wall St | Date: 2026-12-14
 
-### 66 - Tower Semiconductor - Fab announcements
-
-[Tower Semiconductor (NasdaqGS:TSEM) Stock Forecast & Analyst Predictions - Simply Wall St](https://news.google.com/rss/articles/CBMijgFBVV95cUxOT2xONy1HaVV6dDg5a3FGd2FkQXhERm5QamRjeUZOYnh3dTN2c3UtRlpBaWJPN1JQSjRXdm1RTG9teXp2SkZabTBTb3RzZ0ZibTMteDhaTTVPUFZlclRhdHpSWGd4aEFBOFUwQkEtbXFnTU5oSDhrbWxBd2FwbFRqN1BCa2hSZl92MTQxb3pB?oc=5)
-
-Simply Wall St reports that Tower Semiconductor (NasdaqGS:TSEM) Stock Forecast & Analyst
-Predictions. Tower Semiconductor: fab and capacity signals should be checked for ramp timing,
-layer complexity, and tool pull-ins.
-
-Source: Simply Wall St | Date: 2026-12-14
-
 ### 66 - Vanguard International Semiconductor - Fab announcements
 
 [Taiwan's VIS posts record November revenue as 8-inch wafer market tightens - Taiwan News](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBtb1RfNDZoMmI3Y0Vxd0FSZzJHUG9JSjNObk01TjNlQTlrY3ZKSWVCSWp0czh3Z2RHWjlCZFZ4ZVBkcmtKMjk5bWppWGtEb2ZlU09GRnkzOXA?oc=5)
@@ -292,6 +242,15 @@ tightens. Vanguard International Semiconductor: fab and capacity signals should 
 ramp timing, layer complexity, and tool pull-ins.
 
 Source: Taiwan News | Date: 2026-12-10
+
+### 66 - SK hynix - CapEx changes
+
+[SK Hynix climbs 7% as shares rebound from recent pullback (SKHY) - Seeking Alpha](https://news.google.com/rss/articles/CBMipAFBVV95cUxPS1hkUnFOZFc5U21aSjllN19tSjhSME5WM24wMWJFcDRrV0pEeHZtTW5QbXYxQXJyVG13UVhlaTI3SEg2LUQ2WkZWWVNHSWhWUkdqeWE2enFDcTJObmc5d1ZrU3NtY2l5Sm92aENzeEhGcHk1Umx5WHBhemNhdXZaaGFRU2Z3aXJhdTFZZGE2VFBoYzROR2hXa0xkX1hDb0lraWFUSw?oc=5)
+
+Seeking Alpha reports that SK Hynix climbs 7% as shares rebound from recent pullback (SKHY). SK
+hynix: CapEx language is a direct read-through to WFE budgets, timing, and tool allocation.
+
+Source: Seeking Alpha | Date: 2026-12-16
 
 ### 66 - Texas Instruments - Fab announcements
 
@@ -322,16 +281,6 @@ Analysis. Texas Instruments: fab and capacity signals should be checked for ramp
 complexity, and tool pull-ins.
 
 Source: TradingKey | Date: 2026-12-17
-
-### 64 - Broadcom - ASIC and custom silicon
-
-[Unpacking Broadcom Earnings, Export Control Whack-a-Mole, and TSMC's November Softness｜The Circuit - BigGo Finance](https://news.google.com/rss/articles/CBMiX0FVX3lxTE4wRkUybkF5RU0zQk9GQ0pCYlJCWFg3d3lyc3ZBaGphemFLSW9nLVctWDJmTEgwZTVTTlhUdFZkelp1dTc2Uk1IM0lWRE9jMHJOaUkwcFcwa2NZVXMyREM0?oc=5)
-
-BigGo Finance reports that Unpacking Broadcom Earnings, Export Control Whack-a-Mole, and TSMC's
-November Softness｜The Circuit. Broadcom: custom silicon demand can translate into foundry
-starts, packaging capacity, and advanced-node etch pull.
-
-Source: BigGo Finance | Date: 2026-12-14
 
 ### 62 - Infineon - Automotive and edge silicon
 
