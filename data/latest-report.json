@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T19:29:50.680504+00:00",
+  "generated_at": "2026-12-25T19:17:05.597533+00:00",
   "customers": [
     "TSMC",
     "Samsung Foundry",
@@ -145,8 +145,8 @@
       "implication": "Samsung Foundry: roadmap progress points to leading-edge process complexity where conductor etch timing matters."
     },
     {
-      "headline": "TSMC Technology Forum Signals Strong Momentum: N2 and CoWoS Capacity Surge, Glass Substrate Packaging Ignites New Opportunities - finance.biggo.com",
-      "implication": "TSMC: advanced packaging expansion can reshape adjacent process demand and customer priority."
+      "headline": "[News] Samsung, Broadcom Reportedly Advance Panel-Level Packaging for AI XPUs with 12 HBM Stacks - TrendForce",
+      "implication": "Samsung Foundry: HBM demand can pull advanced DRAM capacity and packaging intensity forward, lifting conductor etch relevance."
     },
     {
       "headline": "Can SK hynix's HBM, DRAM & NAND Portfolio Drive Long-Term Growth? - TradingView",
@@ -179,14 +179,14 @@
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ZS2RWVEZtR1BBTEotN2lkR2tZa3pWWDA1ZkVRUzlPWE44aFJvTTcyTlFyRU5qbEhxNlhMaHo4OFVmaFdSN093dVUxc1Y2TG0xUEVpM2ZOemsyelZpSmg4cjRKWGkxcEh2d2hITWtwSnFWUWdIWkE?oc=5"
     },
     {
-      "customer": "TSMC",
+      "customer": "Samsung Foundry",
       "topic": "Advanced packaging",
-      "title": "TSMC Technology Forum Signals Strong Momentum: N2 and CoWoS Capacity Surge, Glass Substrate Packaging Ignites New Opportunities - finance.biggo.com",
-      "summary": "finance.biggo.com reports that TSMC Technology Forum Signals Strong Momentum: N2 and CoWoS Capacity Surge, Glass Substrate Packaging Ignites New Opportunities. TSMC: advanced packaging expansion can reshape adjacent process demand and customer priority.",
+      "title": "[News] Samsung, Broadcom Reportedly Advance Panel-Level Packaging for AI XPUs with 12 HBM Stacks - TrendForce",
+      "summary": "TrendForce reports that [News] Samsung, Broadcom Reportedly Advance Panel-Level Packaging for AI XPUs with 12 HBM Stacks. Samsung Foundry: HBM demand can pull advanced DRAM capacity and packaging intensity forward, lifting conductor etch relevance.",
       "impact_score": 89,
-      "date": "2026-12-20",
-      "source": "finance.biggo.com",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5vSDZqSDVObkxHdGQ3WHRFU2w0R2lLNThreG1VdHE0OElMSFZxYWxTQXN6OTZoY1QxTm1mSnJPcHNxdDFzTEJ6Z1NsUVFyWFZocEZtYUNYR3hkd1Rrb3hubmNSQzN5LWlBRU1GTjRwY0pvbEFBREE?oc=5"
+      "date": "2026-12-23",
+      "source": "TrendForce",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUTQ2cTgtZS1KTXJMbHpUQnJ0R0RLcndaRWFuZTR2dDVmak13UlczcVFmT0FkT183UF85NFBOLTI5aXFxSGpBVE9NelhWNXBVVDVRT3pfYjRnaUUwazBIaF9DRjhzTHR1MGQ1YnNEMXNrQXcza3Q2UXk5SGJHc3diVWhacnkweF9UVlZZc3NobklrUERiRW5UMG03T2pDT1REam03aE1fS1F6R2JJWFdxbzctWW5sVm04SktOYmdEZ1g2QVQ5UUlXWTR1SmhBQTFLWW13?oc=5"
     },
     {
       "customer": "SK hynix",
@@ -209,6 +209,16 @@
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPdHN6WkdhVFQ1THVLYnpkVll4YWlRcjhGYldYWGdCc3ZDTW5sQ2ozWmlLbnV0eTUxZlV6N1FLZEJOcTRhbWoxRTFEV2U3YWxKVUl6WXpfd1RNeTg2allBNU9KRm9IR0VhN0wzWUJOZkdXazZiUzdPTkFPZExtdHhOZ2dZR1hqNVU5d04wbzRnUTlUSEVBMlVNNGxIRXdyeHJQbm1tSmVPVUFJQ2xISVI1cU9Ob3Rkb1BPRzlOVzRnWDlpdkZaWDdqbDFrMWR3TWF0aTdaanNRYl9BbmRLM0E?oc=5"
     },
     {
+      "customer": "TSMC",
+      "topic": "Advanced packaging",
+      "title": "What Is TSMC CoWoS Packaging and Why Is It an AI Chip Bottleneck? - I/O Fund",
+      "summary": "I/O Fund reports that What Is TSMC CoWoS Packaging and Why Is It an AI Chip Bottleneck?. TSMC: advanced packaging expansion can reshape adjacent process demand and customer priority.",
+      "impact_score": 83,
+      "date": "2026-12-21",
+      "source": "I/O Fund",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBtazV4VnFaYlJCQWdBdC1iNDN0YmtNRGxkdVZZaDRGSWxtWW92RGJ1WGNPUVRwcGk4Zjg3YkFyN0ZaSDFLUC1EWDkxMzlVWk5Nd2h1N1Q0Y1NTSVBHbWJJVFdNenJ5TUF5MWlUNS1ubXJ0MExuV0NLMg?oc=5"
+    },
+    {
       "customer": "Samsung Foundry",
       "topic": "Foundry customer wins",
       "title": "Samsung highlights DeepX chip collaboration as partnership expands to 2nm - Chosunbiz",
@@ -227,16 +237,6 @@
       "date": "2026-12-16",
       "source": "BigGo Finance",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1SU2lSVjMtZmZwdGo5UzNIZWx6WnF3dHo2UXBkSXJtN0RsUEs1Vmo5WVN5YkhVbUVUNi1kX2tuc0tLLUhuVzJMMG5DVTdVcENuRFZ6ZXFjN0h3RDlIOWl5U1B4S21LbUpOZzVkUU53MnB4cy1tSnc?oc=5"
-    },
-    {
-      "customer": "Samsung Foundry",
-      "topic": "Advanced packaging",
-      "title": "Square Panels Hold Triple the Chips; Samsung Weighs Giheung PLP Expansion - Seoul Economic Daily",
-      "summary": "Seoul Economic Daily reports that Square Panels Hold Triple the Chips; Samsung Weighs Giheung PLP Expansion. Samsung Foundry: advanced packaging expansion can reshape adjacent process demand and customer priority.",
-      "impact_score": 79,
-      "date": "2026-12-22",
-      "source": "Seoul Economic Daily",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaGhRNC15M3ZINmZzbHdIUl94YlNHVHV1bjhwanNFbmFvWnV6bm13TUdpU2hXTDhKeFNNNC1XMm44SDNwbExHbm9hNGR3dUU3NlcwcUxDMVZZVWJWbDZLSDdGNDRqVXlmVDI5OHpBaTROcWtoWWJhQU1lLXNWVmNjSUNFR3FqOUUwMW5sTUozQkN4M3hxaWdQUGhHbnBnbkpPZWtZ?oc=5"
     },
     {
       "customer": "Samsung Foundry",
@@ -279,14 +279,14 @@
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbVRrbzZrQU91Nnc0dVYtNHNnaUNsQW04NC1KVHZIYlNTVWxwQmxTeHRLUmpmOE5FanRxeGRrQ3F4YjhqWDRwNjV4cm5hRVE3bmRaakdMOGJ4dkphamE1bkFRdG5LYjRPZTVVem1WNVdnSk93c0FBREFhY3gweG5pS0IyQVRzWHd4Y1pPQlRJMGdmb0txMklaY3VSOWZoSm1KSnZ2VnRuQjllQXYwbWxxRUVERVA?oc=5"
     },
     {
-      "customer": "Intel Foundry",
-      "topic": "Advanced packaging",
-      "title": "[News] Intel Sets January Opening for Penang Plant: Inside Its Global Advanced Packaging Push - TrendForce",
-      "summary": "TrendForce reports that [News] Intel Sets January Opening for Penang Plant: Inside Its Global Advanced Packaging Push. Intel Foundry: advanced packaging expansion can reshape adjacent process demand and customer priority.",
-      "impact_score": 75,
-      "date": "2026-12-11",
-      "source": "TrendForce",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRnFsQzRwd1Bidzc5LTNvSGhuRzRNN1BhTUd1b3ZlMVIwT3FXRk8xZE42VGFTellyUEhsY3hwYjBrNGRsdnZFUWRxY1l4TTlaUzB5a0pxZThPUWhPVUpzdUJfRkc4bjhuazZiU0NUVmh6NERnczdMVTlsWGdHX3Z3Nm1tZEU5cHV5NkE5ejVvdS1pNXgtZ1Jxdmd4LWc5cFk1VnAxclNGTktvcHdqU0t3TW0xLUF1M3BLWjRyM1RQVG10YW9YMFk0Sk5QV2l5d1E?oc=5"
+      "customer": "Micron Technology",
+      "topic": "HBM demand",
+      "title": "Micron Technology (MU) Stock Gets Fair Value Trim As Analysts Split On AI Memory Demand - Yahoo Finance",
+      "summary": "Yahoo Finance reports that Micron Technology (MU) Stock Gets Fair Value Trim As Analysts Split On AI Memory Demand. Micron Technology: HBM demand can pull advanced DRAM capacity and packaging intensity forward, lifting conductor etch relevance.",
+      "impact_score": 73,
+      "date": "2026-12-15",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQ0JqR21BYmtSbUwydnVYa3dvWkQ5d0NlMnJBY2UxcWFLXzdMVFhGZ2hVNGhqR3hOazV2UjRYaU5xYXJpdjM4cFhOekFlZXZROWltT2QxSko3VUxucnZlRUlaVTE4dlEwck1ULWtoV1Q0My0waDJrWUtFeGwwMEUxMy1OeXA1cGdUMEw4bnUyNEJ0bGpQQ0RHeS01OHg?oc=5"
     },
     {
       "customer": "SK hynix",
@@ -299,14 +299,14 @@
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9pOVp4ZnRJS1lXaVRoWThfMHEtLTRIdGtGOUlGdmFVc1V6cWt0aF9YT182cGZuU1BMY2ZyanlZM3B4VlNNT3hKRTl4T2Vwak1QaFJVaVJSVkxNWEh5Q1REWg?oc=5"
     },
     {
-      "customer": "NVIDIA",
-      "topic": "AI accelerator demand",
-      "title": "Nvidia GPUs vs. Server CPUs: The AI Chip Story of 2027 - I/O Fund",
-      "summary": "I/O Fund reports that Nvidia GPUs vs. Server CPUs: The AI Chip Story of 2027. NVIDIA: AI accelerator momentum is a leading indicator for CoWoS/HBM constraints and etch-intensive foundry demand.",
-      "impact_score": 72,
+      "customer": "Kioxia",
+      "topic": "NAND / DRAM pricing",
+      "title": "Kioxia All Set to Raise the NAND Game in AI SSDs - EE Times",
+      "summary": "EE Times reports that Kioxia All Set to Raise the NAND Game in AI SSDs. Kioxia: memory price and utilization momentum help estimate when deferred etch demand may return.",
+      "impact_score": 73,
       "date": "2026-12-18",
-      "source": "I/O Fund",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1HTXRFNm1xbTJROUdmTDk3NzY2OUhFSGNEaTdKYjE1bWZhVEQtNno2SHpqc0t2UGItTmFQdEkyV2k5Y19NT0VTMS1iWkZVS0g3dVJ6b1NMMFdNdUEyOVpvY3R5bVpfVHNFTG9tRXFR?oc=5"
+      "source": "EE Times",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE42c2tiRExVdVhWQzREcGVMb1hGSFFjbnotbE81X0liYUt2a2JhZmxnbGVaZTRyMHdjbktPRVBjQTJONXF3alZ2a0ctWWl1Smo5WEEyZFBCUVFwVWJwQmdGc3labEtnTERkQXZXQXNaZmczSTBkblBRcG44SzdQdw?oc=5"
     },
     {
       "customer": "Cerebras",
@@ -329,6 +329,16 @@
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE00aUk5TGNDdlY1VjBLY2RJZ080NFhBdUVEM0ZJQVJTd2h5bGVub0g4UzdqcWdFY2NUODdIQmZ6ZlFUS0k2RXE0dzVzSDhvTzVEck0wdXFneWxkSGdrcXQ3blMyUmZoT3cteTNSbHg3WENXQm9HcFE?oc=5"
     },
     {
+      "customer": "SK hynix",
+      "topic": "CapEx changes",
+      "title": "Samsung, SK hynix to Pour Over 120 Trillion Won Into Chip Plants This Year - BigGo Finance",
+      "summary": "BigGo Finance reports that Samsung, SK hynix to Pour Over 120 Trillion Won Into Chip Plants This Year. SK hynix: CapEx language is a direct read-through to WFE budgets, timing, and tool allocation.",
+      "impact_score": 70,
+      "date": "2026-12-21",
+      "source": "BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA0TzBDNk53LW9lcUprSjQ0MnpNZ3NxaTI1UGVFcVU1Um1yWUZ6LWJMM0kxZVdJOEc4R0ZubThEZjRGYVNuTEJZN3djMlJ0cHM1SnR3SkZKN1VTQ1E2amdZWjZHZmZXZjFJT0VyMHdNaXZRQjh3WVE?oc=5"
+    },
+    {
       "customer": "Texas Instruments",
       "topic": "Fab announcements",
       "title": "Texas Instruments Stock and Other US Chip Plays Facing New Export Controls - Simply Wall St",
@@ -339,6 +349,16 @@
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUHNObzZNNmZmXzN6WkxJYl93RHJZMDlZS3RieV9rQzdiLVVkZUJuSldWMUF5dG1oU3VOUThQdk5wX0F6Z3hiS3JzYWxzc3NYUkgyR1phVE13SC03X3ZxTFB2NmVud05sNDVBenI5a29aLXFrcWNZQVlhNjdDX1NZNHMtNFVEUks0Rk12Qmg0NHFQNkRQcGhhRlp3VUZaMUszbTNrNDRWRzBDWGlJRDZkcmNNN0ZCd3oxY2lOSjlBd2NtUFFlWjhIVUExVFQ5T1dHZVhCTEUyR2fSAd4BQVVfeXFMTkR4a190VkVKbGdsNnB1MU44NU5MRVNwSkZET2lvVEZkaGtLaVp0QnpDQWZJTW5VZlpYRU9QanZUay1XdW00WmpjSGRySC1aUnljX2NaT2pkN3ZZeUlrOGgwTXlQcGx3Rm5HRXZ2NnNRbm82SURNWmUyMGUxUGx6Y210WHY1TU9yN2p0WTRyQ1BZVjBleXhLUTlrVkJabjBtdkJKV3M5VlhPZG5mb0FTM3JCQ2ZDdTQ0a0xQaUVqVk4zVTFIRTJleDY4TENQSDIxdFVCeGY0TkVrWjRPWkRB?oc=5"
     },
     {
+      "customer": "Broadcom",
+      "topic": "ASIC and custom silicon",
+      "title": "AI Inference Is Reshaping the Chip Landscape: Mizuho Sees ASIC Shipments Overtaking GPUs Next Year, With Broadcom the Biggest Winner - WEEX",
+      "summary": "WEEX reports that AI Inference Is Reshaping the Chip Landscape: Mizuho Sees ASIC Shipments Overtaking GPUs Next Year, With Broadcom the Biggest Winner. Broadcom: custom silicon demand can translate into foundry starts, packaging capacity, and advanced-node etch pull.",
+      "impact_score": 68,
+      "date": "2026-12-25",
+      "source": "WEEX",
+      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQYmpLTnZlTV9wMlNrLUtfWDlTdjc3ODZhcDNnLWQ0MS11RjM3WE1xZXlrdVJWSVpmX19qcXhJa3FLV0RjQTZwbEo2RUY3a3RUMkltalFBc20xOXh5RWxWUTZJTEZQa0NZbDN0UGptRGxYYWM3UzNTdnZVel96QUhCci1JVjN5ZnduTTlrTGRvcTk4aVU3TTJEektpMjY0Unkyb3FBdVpUUVZsTkJIeF9RektwNDRmVDNnR2VwU3JHY0xMRE95RnlvZi1Pcms4MVQxd2hqVmtfUUVydW8yQmpkTXlOc1hGUWloVVhzYjFTbGNyOEkzZy1ROVJnXzN4ZTFlVnVTdkNZRkVBTndEMllhX3Q3bm4wTlU?oc=5"
+    },
+    {
       "customer": "Global Unichip",
       "topic": "ASIC and custom silicon",
       "title": "MediaTek, Alchip, GUC face margin squeeze as turnkey ASIC sales surge - digitimes",
@@ -347,26 +367,6 @@
       "date": "2026-12-14",
       "source": "digitimes",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcm5Ud2hOMFJJUU81Mm8wcFJ0S3FUclRkcDcxSzJCT1lXbzhZLXg0Uk5EUkFTd0tNZ0JJa2ZxTlVPVHlid2hnMk1iUnIxa0xRWl96M3hjMUk0VU1DTTVWeVlrcDVLTE1VRFNRNXloZGFnTVVOaUJtNk1pdjFVbUlUcGsxRUVLelJVOVpB?oc=5"
-    },
-    {
-      "customer": "Credo Technology",
-      "topic": "AI accelerator demand",
-      "title": "Credo Technology Group Holding Ltd - Investor Relations - Credo Technology Group Holding Ltd - Investor Relations",
-      "summary": "Credo Technology Group Holding Ltd - Investor Relations reports that Credo Technology Group Holding Ltd - Investor Relations. Credo Technology: AI accelerator momentum is a leading indicator for CoWoS/HBM constraints and etch-intensive foundry demand.",
-      "impact_score": 68,
-      "date": "2026-12-21",
-      "source": "Credo Technology Group Holding Ltd - Investor Relations",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAycWpxcmFHWVNOeS1scHI3Vkhidjhyb2NWZmt4NlhYWlJxNE9fSXZZbXczMTBHRGtKcEhOTTBpakxVNEZCSkpUaUU2X0d4b1kwMm80MmJwcElwQnl2MTR1Y18tdw?oc=5"
-    },
-    {
-      "customer": "Credo Technology",
-      "topic": "AI accelerator demand",
-      "title": "Credo Technology Group Holding (NasdaqGS:CRDO) Stock Forecast & Analyst Predictions - Simply Wall St",
-      "summary": "Simply Wall St reports that Credo Technology Group Holding (NasdaqGS:CRDO) Stock Forecast & Analyst Predictions. Credo Technology: AI accelerator momentum is a leading indicator for CoWoS/HBM constraints and etch-intensive foundry demand.",
-      "impact_score": 68,
-      "date": "2026-12-18",
-      "source": "Simply Wall St",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOGptTEtQbFpweDFLeWZsQWlmdmZTT3BmQ1BOLUZuTjVmUlIwWHlEQTNGUTMzcmdlbVQ0dzQ2c3VvVFMxcnZyRmg0eUN4TW5wMlBKUE9qSFFKOHFMcDY5Wjg2ZlhldS1XbHQ1bXBhX1d3TFlSOU5EWFhVamtlR1JqcHpfYThmYWIxNkN0SHp4SU9XY2Q0ZFJBN3FoUC0?oc=5"
     },
     {
       "customer": "GlobalFoundries",
@@ -401,32 +401,22 @@
     {
       "customer": "SK hynix",
       "topic": "CapEx changes",
-      "title": "SK Hynix Bets $39B on Becoming AI's Memory Platform - futurumgroup.com",
-      "summary": "futurumgroup.com reports that SK Hynix Bets $39B on Becoming AI's Memory Platform. SK hynix: CapEx language is a direct read-through to WFE budgets, timing, and tool allocation.",
+      "title": "SK hynix: Samsung May Be Catching Up At The Worst Possible Time (NASDAQ:SKHY) - Seeking Alpha",
+      "summary": "Seeking Alpha reports that SK hynix: Samsung May Be Catching Up At The Worst Possible Time (NASDAQ:SKHY). SK hynix: CapEx language is a direct read-through to WFE budgets, timing, and tool allocation.",
       "impact_score": 66,
-      "date": "2026-12-23",
-      "source": "futurumgroup.com",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPd1hUVGp2SzliU2MtWFdNWFFmUHhWaEtCOVRydkRsLU9LYTk5R2dzNnRYWTJ1U2FwX1oybEVKbHJ1TnNNdnpDSnBYcXFwc1FnVndQRUFEamZxa1B1aDU0MU42b0JHank0SjdQc2ttYzk5YUdHSHI1YVI0a2hwX3ZFNVlBYnlDajF6ZTFLRA?oc=5"
-    },
-    {
-      "customer": "SK hynix",
-      "topic": "CapEx changes",
-      "title": "SK Hynix climbs 7% as shares rebound from recent pullback (SKHY) - Seeking Alpha",
-      "summary": "Seeking Alpha reports that SK Hynix climbs 7% as shares rebound from recent pullback (SKHY). SK hynix: CapEx language is a direct read-through to WFE budgets, timing, and tool allocation.",
-      "impact_score": 66,
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "source": "Seeking Alpha",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPS1hkUnFOZFc5U21aSjllN19tSjhSME5WM24wMWJFcDRrV0pEeHZtTW5QbXYxQXJyVG13UVhlaTI3SEg2LUQ2WkZWWVNHSWhWUkdqeWE2enFDcTJObmc5d1ZrU3NtY2l5Sm92aENzeEhGcHk1Umx5WHBhemNhdXZaaGFRU2Z3aXJhdTFZZGE2VFBoYzROR2hXa0xkX1hDb0lraWFUSw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMjZ5c0tCWWc1Z1V2Qm9Vd1VIRERvSmloeUxrVkRDN1lEMGlmcjVpSWJPTldWWkNWN0VNX2lxd0hsRndoUXcwckxhdTFkY2dPdTQ3X0NUNlhVQXNkZG5sQ3UxM2FmT0NRN1NrMk1ackF1NWpUckhWaUc4NjhyUzJkZ0dmYm9YTXBOdk5lbDFvMzRkMzdieTlsV1piVWpYaXJjdVlaRGt3?oc=5"
     },
     {
       "customer": "Texas Instruments",
       "topic": "Fab announcements",
-      "title": "Texas Instruments Inc Stock (TXN) Moved Up by 4.66% on Dec 17: A Full Analysis - TradingKey",
-      "summary": "TradingKey reports that Texas Instruments Inc Stock (TXN) Moved Up by 4.66% on Dec 17: A Full Analysis. Texas Instruments: fab and capacity signals should be checked for ramp timing, layer complexity, and tool pull-ins.",
+      "title": "Texas Instruments Falls 2.40%; Onshoring Costs Matter - JournalArta",
+      "summary": "JournalArta reports that Texas Instruments Falls 2.40%; Onshoring Costs Matter. Texas Instruments: fab and capacity signals should be checked for ramp timing, layer complexity, and tool pull-ins.",
       "impact_score": 66,
-      "date": "2026-12-17",
-      "source": "TradingKey",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYmRfaEM1UkpWZlJtWXU4Yk9nSHNodEc1U0M5aTJGWWt5cS1qcUJnSjRTdHVScXF4ejI2TGU3a0NrR3B0a1BSWEVIT2RXOTZjWDhrYnpna1NRMXVZTm43YUk0S0JzQ0FSc2xPVkpERkZSelRPMzB1LXl4NW1MTFRkWjJHMU9TbEpISGc?oc=5"
+      "date": "2026-12-23",
+      "source": "JournalArta",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRGZPYzd1NFlsdVF5SzZ6bnlZQjUtWUl2OEl3WVYwWk5sTVJvTUtlc0pMTFQyblpHVkgwdk1VcmQzT284MG9NMkhuZmdQTkt4LXN2X0JTWWM5Z0tUby1mU05LYV9ESkJlTUtONk8yOVJkR1Z4eVh1eEFGaWRiSXRtMm1FSDhIZkRSa0JuZkdIdUJHLWx5M0ZqamozMHZtS09wa2hqZ3RmSHk2RHFqQnNwakN3?oc=5"
     },
     {
       "customer": "Broadcom",
@@ -449,16 +439,6 @@
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ZXzREUXhuakNJVzg2Z2h2UU9Tb1Z0eG5obnpkX1Z4SjU5RFJockNLYl9aZFMtaE9ZZjk5ejRsZXM4c3QtN3FxcDZTTEhMU1pQYVNlN2FYNjNfZjYzV0F6aHpGZ015TTZzVFlKVTNQR09QUFhDSzIw?oc=5"
     },
     {
-      "customer": "Infineon",
-      "topic": "Automotive and edge silicon",
-      "title": "India Moves Upstream: How the $141M CUMI-Infineon Silicon Carbide Wafer Manufacturing Deal Reshapes Global Power Electronics - Bisinfotech",
-      "summary": "Bisinfotech reports that India Moves Upstream: How the $141M CUMI-Infineon Silicon Carbide Wafer Manufacturing Deal Reshapes Global Power Electronics. Infineon: automotive and power-semiconductor demand can influence specialty fab loading and mature-node etch utilization.",
-      "impact_score": 62,
-      "date": "2026-12-11",
-      "source": "Bisinfotech",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQV3VhbFFYX1lyand4VXlvaEFwV1Q3X3BKUGVKQ3Vscm1xWmQ3V2ltaGZXbk81ajNNSng4cFZ0dHYwM2NCUVZNbTV0cmJUTjdOMXpEODRvRTBLeUxQOFMyUXEwM0hvODVRNXlBaGpwMVV6M1p4SGFRODRLaXhhZjQyNDh2UTdDU0NWOFdXSTFpZFRFU3ktWW9BWk4xcENJaG9mb0VRcFEtRUFOanpfRTBZRGFFLTNzcWU2TTY4M2tpMUdhUElZYUhsbFcxY3JmZi1LZzNYNGdybmZTSE0yUnRXN25tSmEydw?oc=5"
-    },
-    {
       "customer": "Siemens EDA",
       "topic": "EDA / IP design starts",
       "title": "Siemens Targets Chipmakers' Homegrown Verification Burden with Breker Deal - EE Times",
@@ -467,16 +447,6 @@
       "date": "2026-12-23",
       "source": "EE Times",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUEdIc3hLNjdBU2l3NTdSOEU0a2dIc1V0c25QNWJlQkVFWDdNT1pFdTh2S3hJNm1Jblppd3ByRktNN2NKdU1wcUxLZHA0UVNZOUVocm9hUnpXemJHMi1tYmkzT2EtYjl4YjZxZGVaX1pEVVczXzQwTGRIdWc1Q0VhR1ZFNVJ0Q3dlUHF5UlhfR3NSWFJXS2NOMkdTU3hFbDQ?oc=5"
-    },
-    {
-      "customer": "Renesas",
-      "topic": "Automotive and edge silicon",
-      "title": "Renesas and Sharp Enter into Agreement for Renesas to Acquire Sharp's Kameyama Plant No. 2 and Begin Exploring Collaboration - Renesas",
-      "summary": "Renesas reports that Renesas and Sharp Enter into Agreement for Renesas to Acquire Sharp's Kameyama Plant No. 2 and Begin Exploring Collaboration. Renesas: automotive and power-semiconductor demand can influence specialty fab loading and mature-node etch utilization.",
-      "impact_score": 55,
-      "date": "2026-12-15",
-      "source": "Renesas",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPLTZjTkE3eWNuRGdZQVZHTVRCQllONzlVOFpNZm0wSXVLNkR0dVpWOVdhYkNqYmQzSXJiMjc4dHZOSmNqMmdYWWlZQ1UzZmFQaTI1V0dYYU1oS0FDQUg2SmZqZ05VcWl6OENGZHM5R2l2a0RqODRNVUxIeGV3eHZTZTNHOGJ4bGpzWGZtYlIxUzJ6UHFVZmVJNE40YVVEOGlzcW1WeEtaNGhKUXYyMElnNUVrQ0tOSVJaM0dzd1lzbXlMUFBaSjJBWUNUQ3IzV0dWTEctQ1RB?oc=5"
     }
   ]
 }
